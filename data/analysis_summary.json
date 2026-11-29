@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-11-29 22:45:24",
+    "updated_at_jst": "2026-11-29 23:00:29",
     "date_range": "2026-11-25 〜 2026-11-29",
-    "total_snapshots": 299,
-    "total_valid_delays": 150442,
+    "total_snapshots": 300,
+    "total_valid_delays": 150445,
     "overall_available_rate": 69.7,
     "overall_empty_rate": 4.5,
     "overall_no_port_rate": 25.7
@@ -7952,12 +7952,12 @@
       "stop_name": "緑車庫前",
       "lat": 35.5066759,
       "lon": 139.558312,
-      "delay_count": 207,
+      "delay_count": 208,
       "avg_delay_min": 5.4,
-      "available_count": 183,
+      "available_count": 184,
       "empty_count": 24,
       "no_port_count": 0,
-      "empty_rate": 11.6,
+      "empty_rate": 11.5,
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 221,
       "issue_type": "empty",
@@ -23062,19 +23062,19 @@
     },
     {
       "hour": 23,
-      "delay_count": 348,
+      "delay_count": 351,
       "avg_delay_min": 4.5,
-      "available_count": 224,
+      "available_count": 227,
       "empty_count": 6,
       "no_port_count": 118,
-      "available_rate": 64.4
+      "available_rate": 64.7
     }
   ],
   "route_summary": [
     {
       "route_id": "036",
       "route_name": "036系統",
-      "delay_count": 11256,
+      "delay_count": 11257,
       "avg_delay_min": 6.0,
       "available_rate": 65.2,
       "empty_rate": 11.0,
@@ -23302,7 +23302,7 @@
     {
       "route_id": "065",
       "route_name": "065系統",
-      "delay_count": 2277,
+      "delay_count": 2279,
       "avg_delay_min": 5.0,
       "available_rate": 74.0,
       "empty_rate": 1.0,
@@ -23435,10 +23435,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-11-29 22:45:24",
+        "updated_at_jst": "2026-11-29 23:00:29",
         "date_range": "2026-11-25 〜 2026-11-29",
-        "total_snapshots": 299,
-        "total_valid_delays": 150442,
+        "total_snapshots": 300,
+        "total_valid_delays": 150445,
         "overall_available_rate": 69.7,
         "overall_empty_rate": 4.5,
         "overall_no_port_rate": 25.7
@@ -31387,12 +31387,12 @@
           "stop_name": "緑車庫前",
           "lat": 35.5066759,
           "lon": 139.558312,
-          "delay_count": 207,
+          "delay_count": 208,
           "avg_delay_min": 5.4,
-          "available_count": 183,
+          "available_count": 184,
           "empty_count": 24,
           "no_port_count": 0,
-          "empty_rate": 11.6,
+          "empty_rate": 11.5,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 221,
           "issue_type": "empty",
@@ -46497,19 +46497,19 @@
         },
         {
           "hour": 23,
-          "delay_count": 348,
+          "delay_count": 351,
           "avg_delay_min": 4.5,
-          "available_count": 224,
+          "available_count": 227,
           "empty_count": 6,
           "no_port_count": 118,
-          "available_rate": 64.4
+          "available_rate": 64.7
         }
       ],
       "route_summary": [
         {
           "route_id": "036",
           "route_name": "036系統",
-          "delay_count": 11256,
+          "delay_count": 11257,
           "avg_delay_min": 6.0,
           "available_rate": 65.2,
           "empty_rate": 11.0,
@@ -46737,7 +46737,7 @@
         {
           "route_id": "065",
           "route_name": "065系統",
-          "delay_count": 2277,
+          "delay_count": 2279,
           "avg_delay_min": 5.0,
           "available_rate": 74.0,
           "empty_rate": 1.0,
@@ -46870,7 +46870,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-11-29 22:45:24",
+        "updated_at_jst": "2026-11-29 23:00:29",
         "date_range": "2026-11-25 〜 2026-11-27",
         "total_snapshots": 159,
         "total_valid_delays": 95714,
@@ -68739,10 +68739,10 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-11-29 22:45:24",
+        "updated_at_jst": "2026-11-29 23:00:29",
         "date_range": "2026-11-28 〜 2026-11-29",
-        "total_snapshots": 140,
-        "total_valid_delays": 54728,
+        "total_snapshots": 141,
+        "total_valid_delays": 54731,
         "overall_available_rate": 73.0,
         "overall_empty_rate": 2.9,
         "overall_no_port_rate": 24.1
@@ -71921,9 +71921,9 @@
           "stop_name": "緑車庫前",
           "lat": 35.5066759,
           "lon": 139.558312,
-          "delay_count": 183,
+          "delay_count": 184,
           "avg_delay_min": 5.4,
-          "available_count": 161,
+          "available_count": 162,
           "empty_count": 22,
           "no_port_count": 0,
           "empty_rate": 12.0,
@@ -84619,12 +84619,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 92,
+          "delay_count": 95,
           "avg_delay_min": 4.0,
-          "available_count": 60,
+          "available_count": 63,
           "empty_count": 1,
           "no_port_count": 31,
-          "available_rate": 65.2
+          "available_rate": 66.3
         }
       ],
       "route_summary": [
@@ -84643,7 +84643,7 @@
         {
           "route_id": "036",
           "route_name": "036系統",
-          "delay_count": 4287,
+          "delay_count": 4288,
           "avg_delay_min": 4.9,
           "available_rate": 74.6,
           "empty_rate": 1.5,
@@ -84835,7 +84835,7 @@
         {
           "route_id": "065",
           "route_name": "065系統",
-          "delay_count": 775,
+          "delay_count": 777,
           "avg_delay_min": 4.5,
           "available_rate": 75.4,
           "empty_rate": 2.7,
