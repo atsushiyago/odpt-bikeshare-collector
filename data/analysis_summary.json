@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-11-30 00:15:23",
+    "updated_at_jst": "2026-11-30 00:30:31",
     "date_range": "2026-11-25 〜 2026-11-30",
     "total_snapshots": 301,
     "total_valid_delays": 150448,
@@ -20926,6 +20926,24 @@
       "dest_station_name": "横浜駅西口"
     },
     {
+      "stop_id": "2436_01",
+      "stop_name": "杉田坪呑中央",
+      "lat": 35.377455,
+      "lon": 139.6147128,
+      "delay_count": 36,
+      "avg_delay_min": 5.3,
+      "available_count": 35,
+      "empty_count": 1,
+      "no_port_count": 0,
+      "empty_rate": 2.8,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 60,
+      "issue_type": "empty",
+      "dest_eval_count": 36,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "新杉田駅前"
+    },
+    {
       "stop_id": "0266_02",
       "stop_name": "入江西",
       "lat": 35.4875472,
@@ -21538,6 +21556,24 @@
       "dest_station_name": "鶴見駅前"
     },
     {
+      "stop_id": "0851_02",
+      "stop_name": "大谷第１公園",
+      "lat": 35.3755764,
+      "lon": 139.6164514,
+      "delay_count": 5,
+      "avg_delay_min": 7.2,
+      "available_count": 4,
+      "empty_count": 1,
+      "no_port_count": 0,
+      "empty_rate": 20.0,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 253,
+      "issue_type": "empty",
+      "dest_eval_count": 5,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "新杉田駅前"
+    },
+    {
       "stop_id": "7408_01",
       "stop_name": "遊水池東",
       "lat": 35.5117286,
@@ -21628,6 +21664,24 @@
       "dest_station_name": "桜木町駅前"
     },
     {
+      "stop_id": "2436_03",
+      "stop_name": "杉田坪呑中央",
+      "lat": 35.3772909,
+      "lon": 139.6147645,
+      "delay_count": 3,
+      "avg_delay_min": 8.3,
+      "available_count": 2,
+      "empty_count": 1,
+      "no_port_count": 0,
+      "empty_rate": 33.3,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 66,
+      "issue_type": "empty",
+      "dest_eval_count": 3,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "新杉田駅前"
+    },
+    {
       "stop_id": "5234_02",
       "stop_name": "平台（神奈川区）",
       "lat": 35.4888953,
@@ -21716,6 +21770,24 @@
       "dest_eval_count": 3,
       "dest_full_rate": 33.3,
       "dest_station_name": "鶴見駅西口"
+    },
+    {
+      "stop_id": "0428_02",
+      "stop_name": "内山",
+      "lat": 35.3778711,
+      "lon": 139.6173009,
+      "delay_count": 2,
+      "avg_delay_min": 9.2,
+      "available_count": 1,
+      "empty_count": 1,
+      "no_port_count": 0,
+      "empty_rate": 50.0,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 180,
+      "issue_type": "empty",
+      "dest_eval_count": 2,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "新杉田駅前"
     },
     {
       "stop_id": "3050_02",
@@ -22983,10 +23055,10 @@
       "hour": 14,
       "delay_count": 9895,
       "avg_delay_min": 4.9,
-      "available_count": 7001,
-      "empty_count": 536,
+      "available_count": 6997,
+      "empty_count": 540,
       "no_port_count": 2358,
-      "available_rate": 70.8
+      "available_rate": 70.7
     },
     {
       "hour": 15,
@@ -23435,7 +23507,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-11-30 00:15:23",
+        "updated_at_jst": "2026-11-30 00:30:31",
         "date_range": "2026-11-25 〜 2026-11-30",
         "total_snapshots": 301,
         "total_valid_delays": 150448,
@@ -44361,6 +44433,24 @@
           "dest_station_name": "横浜駅西口"
         },
         {
+          "stop_id": "2436_01",
+          "stop_name": "杉田坪呑中央",
+          "lat": 35.377455,
+          "lon": 139.6147128,
+          "delay_count": 36,
+          "avg_delay_min": 5.3,
+          "available_count": 35,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 2.8,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 60,
+          "issue_type": "empty",
+          "dest_eval_count": 36,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
           "stop_id": "0266_02",
           "stop_name": "入江西",
           "lat": 35.4875472,
@@ -44973,6 +45063,24 @@
           "dest_station_name": "鶴見駅前"
         },
         {
+          "stop_id": "0851_02",
+          "stop_name": "大谷第１公園",
+          "lat": 35.3755764,
+          "lon": 139.6164514,
+          "delay_count": 5,
+          "avg_delay_min": 7.2,
+          "available_count": 4,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 20.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 253,
+          "issue_type": "empty",
+          "dest_eval_count": 5,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
           "stop_id": "7408_01",
           "stop_name": "遊水池東",
           "lat": 35.5117286,
@@ -45063,6 +45171,24 @@
           "dest_station_name": "桜木町駅前"
         },
         {
+          "stop_id": "2436_03",
+          "stop_name": "杉田坪呑中央",
+          "lat": 35.3772909,
+          "lon": 139.6147645,
+          "delay_count": 3,
+          "avg_delay_min": 8.3,
+          "available_count": 2,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 33.3,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 66,
+          "issue_type": "empty",
+          "dest_eval_count": 3,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
           "stop_id": "5234_02",
           "stop_name": "平台（神奈川区）",
           "lat": 35.4888953,
@@ -45151,6 +45277,24 @@
           "dest_eval_count": 3,
           "dest_full_rate": 33.3,
           "dest_station_name": "鶴見駅西口"
+        },
+        {
+          "stop_id": "0428_02",
+          "stop_name": "内山",
+          "lat": 35.3778711,
+          "lon": 139.6173009,
+          "delay_count": 2,
+          "avg_delay_min": 9.2,
+          "available_count": 1,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 50.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 180,
+          "issue_type": "empty",
+          "dest_eval_count": 2,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
         },
         {
           "stop_id": "3050_02",
@@ -46418,10 +46562,10 @@
           "hour": 14,
           "delay_count": 9895,
           "avg_delay_min": 4.9,
-          "available_count": 7001,
-          "empty_count": 536,
+          "available_count": 6997,
+          "empty_count": 540,
           "no_port_count": 2358,
-          "available_rate": 70.8
+          "available_rate": 70.7
         },
         {
           "hour": 15,
@@ -46870,7 +47014,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-11-30 00:15:23",
+        "updated_at_jst": "2026-11-30 00:30:31",
         "date_range": "2026-11-25 〜 2026-11-30",
         "total_snapshots": 159,
         "total_valid_delays": 95714,
@@ -68739,7 +68883,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-11-30 00:15:23",
+        "updated_at_jst": "2026-11-30 00:30:31",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
@@ -83149,6 +83293,24 @@
           "dest_station_name": "三ツ沢上町駅前"
         },
         {
+          "stop_id": "2436_01",
+          "stop_name": "杉田坪呑中央",
+          "lat": 35.377455,
+          "lon": 139.6147128,
+          "delay_count": 5,
+          "avg_delay_min": 5.7,
+          "available_count": 4,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 20.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 60,
+          "issue_type": "empty",
+          "dest_eval_count": 5,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
           "stop_id": "4227_01",
           "stop_name": "西前町",
           "lat": 35.4527497,
@@ -83237,6 +83399,60 @@
           "dest_eval_count": 3,
           "dest_full_rate": 0.0,
           "dest_station_name": "十日市場駅前"
+        },
+        {
+          "stop_id": "0428_02",
+          "stop_name": "内山",
+          "lat": 35.3778711,
+          "lon": 139.6173009,
+          "delay_count": 2,
+          "avg_delay_min": 9.2,
+          "available_count": 1,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 50.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 180,
+          "issue_type": "empty",
+          "dest_eval_count": 2,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
+          "stop_id": "2436_03",
+          "stop_name": "杉田坪呑中央",
+          "lat": 35.3772909,
+          "lon": 139.6147645,
+          "delay_count": 2,
+          "avg_delay_min": 9.2,
+          "available_count": 1,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 50.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 66,
+          "issue_type": "empty",
+          "dest_eval_count": 2,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
+        },
+        {
+          "stop_id": "0851_02",
+          "stop_name": "大谷第１公園",
+          "lat": 35.3755764,
+          "lon": 139.6164514,
+          "delay_count": 2,
+          "avg_delay_min": 9.2,
+          "available_count": 1,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 50.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 253,
+          "issue_type": "empty",
+          "dest_eval_count": 2,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "新杉田駅前"
         },
         {
           "stop_id": "5223_03",
@@ -84540,8 +84756,8 @@
           "hour": 14,
           "delay_count": 4832,
           "avg_delay_min": 5.1,
-          "available_count": 3500,
-          "empty_count": 157,
+          "available_count": 3496,
+          "empty_count": 161,
           "no_port_count": 1175,
           "available_rate": 72.4
         },
