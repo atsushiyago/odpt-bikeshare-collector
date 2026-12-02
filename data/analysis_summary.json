@@ -1,12 +1,12 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-02 23:15:37",
+    "updated_at_jst": "2026-12-02 23:30:30",
     "date_range": "2026-11-25 〜 2026-12-02",
     "total_snapshots": 515,
     "total_valid_delays": 262704,
-    "overall_available_rate": 68.9,
+    "overall_available_rate": 69.2,
     "overall_empty_rate": 4.7,
-    "overall_no_port_rate": 26.4
+    "overall_no_port_rate": 26.1
   },
   "problem_stops": [
     {
@@ -165,7 +165,7 @@
       "no_port_count": 634,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 670,
+      "nearest_port_dist_m": 655,
       "issue_type": "no_port",
       "dest_eval_count": 0,
       "dest_full_rate": null,
@@ -183,7 +183,7 @@
       "no_port_count": 615,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 597,
+      "nearest_port_dist_m": 561,
       "issue_type": "no_port",
       "dest_eval_count": 2,
       "dest_full_rate": 0.0,
@@ -349,24 +349,6 @@
       "issue_type": "no_port",
       "dest_eval_count": 475,
       "dest_full_rate": 23.6,
-      "dest_station_name": "根岸駅前"
-    },
-    {
-      "stop_id": "2037_02",
-      "stop_name": "三の谷",
-      "lat": 35.4216256,
-      "lon": 139.6612714,
-      "delay_count": 444,
-      "avg_delay_min": 5.1,
-      "available_count": 0,
-      "empty_count": 0,
-      "no_port_count": 444,
-      "empty_rate": 0.0,
-      "no_port_rate": 100.0,
-      "nearest_port_dist_m": 590,
-      "issue_type": "no_port",
-      "dest_eval_count": 444,
-      "dest_full_rate": 25.7,
       "dest_station_name": "根岸駅前"
     },
     {
@@ -3232,24 +3214,6 @@
       "dest_station_name": "根岸駅前"
     },
     {
-      "stop_id": "2037_01",
-      "stop_name": "三の谷",
-      "lat": 35.4219075,
-      "lon": 139.6617964,
-      "delay_count": 132,
-      "avg_delay_min": 6.4,
-      "available_count": 0,
-      "empty_count": 0,
-      "no_port_count": 132,
-      "empty_rate": 0.0,
-      "no_port_rate": 100.0,
-      "nearest_port_dist_m": 564,
-      "issue_type": "no_port",
-      "dest_eval_count": 109,
-      "dest_full_rate": 3.7,
-      "dest_station_name": "桜木町駅前"
-    },
-    {
       "stop_id": "1224_02",
       "stop_name": "霧が丘センター前",
       "lat": 35.5129925,
@@ -3405,7 +3369,7 @@
       "no_port_count": 125,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 388,
+      "nearest_port_dist_m": 342,
       "issue_type": "no_port",
       "dest_eval_count": 102,
       "dest_full_rate": 3.9,
@@ -13924,6 +13888,24 @@
       "dest_station_name": "星川駅"
     },
     {
+      "stop_id": "2037_02",
+      "stop_name": "三の谷",
+      "lat": 35.4216256,
+      "lon": 139.6612714,
+      "delay_count": 444,
+      "avg_delay_min": 5.1,
+      "available_count": 430,
+      "empty_count": 14,
+      "no_port_count": 0,
+      "empty_rate": 3.2,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 298,
+      "issue_type": "empty",
+      "dest_eval_count": 444,
+      "dest_full_rate": 25.7,
+      "dest_station_name": "根岸駅前"
+    },
+    {
       "stop_id": "6245_03",
       "stop_name": "宮の下（鶴見区）",
       "lat": 35.5201886,
@@ -17247,7 +17229,7 @@
       "no_port_count": 8,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 549,
+      "nearest_port_dist_m": 466,
       "issue_type": "no_port",
       "dest_eval_count": 5,
       "dest_full_rate": 100.0,
@@ -17974,6 +17956,24 @@
       "dest_station_name": "洋光台駅前"
     },
     {
+      "stop_id": "2037_01",
+      "stop_name": "三の谷",
+      "lat": 35.4219075,
+      "lon": 139.6617964,
+      "delay_count": 132,
+      "avg_delay_min": 6.4,
+      "available_count": 126,
+      "empty_count": 6,
+      "no_port_count": 0,
+      "empty_rate": 4.5,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 294,
+      "issue_type": "empty",
+      "dest_eval_count": 109,
+      "dest_full_rate": 3.7,
+      "dest_station_name": "桜木町駅前"
+    },
+    {
       "stop_id": "6011_03",
       "stop_name": "又口橋",
       "lat": 35.5013428,
@@ -18633,7 +18633,7 @@
       "no_port_count": 6,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 668,
+      "nearest_port_dist_m": 642,
       "issue_type": "no_port",
       "dest_eval_count": 6,
       "dest_full_rate": 0.0,
@@ -25755,154 +25755,154 @@
       "hour": 6,
       "delay_count": 2781,
       "avg_delay_min": 4.1,
-      "available_count": 1956,
+      "available_count": 1961,
       "empty_count": 67,
-      "no_port_count": 758,
-      "available_rate": 70.3
+      "no_port_count": 753,
+      "available_rate": 70.5
     },
     {
       "hour": 7,
       "delay_count": 11282,
       "avg_delay_min": 4.8,
-      "available_count": 7052,
-      "empty_count": 289,
-      "no_port_count": 3941,
-      "available_rate": 62.5
+      "available_count": 7070,
+      "empty_count": 291,
+      "no_port_count": 3921,
+      "available_rate": 62.7
     },
     {
       "hour": 8,
       "delay_count": 23304,
       "avg_delay_min": 5.6,
-      "available_count": 15529,
-      "empty_count": 804,
-      "no_port_count": 6971,
-      "available_rate": 66.6
+      "available_count": 15576,
+      "empty_count": 809,
+      "no_port_count": 6919,
+      "available_rate": 66.8
     },
     {
       "hour": 9,
       "delay_count": 16319,
       "avg_delay_min": 5.3,
-      "available_count": 11517,
-      "empty_count": 642,
-      "no_port_count": 4160,
-      "available_rate": 70.6
+      "available_count": 11548,
+      "empty_count": 643,
+      "no_port_count": 4128,
+      "available_rate": 70.8
     },
     {
       "hour": 10,
       "delay_count": 16334,
       "avg_delay_min": 5.2,
-      "available_count": 11782,
+      "available_count": 11821,
       "empty_count": 818,
-      "no_port_count": 3734,
-      "available_rate": 72.1
+      "no_port_count": 3695,
+      "available_rate": 72.4
     },
     {
       "hour": 11,
       "delay_count": 17391,
       "avg_delay_min": 4.9,
-      "available_count": 12441,
+      "available_count": 12491,
       "empty_count": 955,
-      "no_port_count": 3995,
-      "available_rate": 71.5
+      "no_port_count": 3945,
+      "available_rate": 71.8
     },
     {
       "hour": 12,
       "delay_count": 16725,
       "avg_delay_min": 4.9,
-      "available_count": 11699,
-      "empty_count": 896,
-      "no_port_count": 4130,
-      "available_rate": 69.9
+      "available_count": 11743,
+      "empty_count": 899,
+      "no_port_count": 4083,
+      "available_rate": 70.2
     },
     {
       "hour": 13,
       "delay_count": 14649,
       "avg_delay_min": 5.0,
-      "available_count": 10285,
-      "empty_count": 753,
-      "no_port_count": 3611,
-      "available_rate": 70.2
+      "available_count": 10332,
+      "empty_count": 756,
+      "no_port_count": 3561,
+      "available_rate": 70.5
     },
     {
       "hour": 14,
       "delay_count": 15582,
       "avg_delay_min": 4.9,
-      "available_count": 10971,
+      "available_count": 11011,
       "empty_count": 890,
-      "no_port_count": 3721,
-      "available_rate": 70.4
+      "no_port_count": 3681,
+      "available_rate": 70.7
     },
     {
       "hour": 15,
       "delay_count": 18588,
       "avg_delay_min": 5.2,
-      "available_count": 12789,
-      "empty_count": 1118,
-      "no_port_count": 4681,
-      "available_rate": 68.8
+      "available_count": 12831,
+      "empty_count": 1120,
+      "no_port_count": 4637,
+      "available_rate": 69.0
     },
     {
       "hour": 16,
       "delay_count": 24677,
       "avg_delay_min": 5.2,
-      "available_count": 16876,
+      "available_count": 16926,
       "empty_count": 1466,
-      "no_port_count": 6335,
-      "available_rate": 68.4
+      "no_port_count": 6285,
+      "available_rate": 68.6
     },
     {
       "hour": 17,
       "delay_count": 30943,
       "avg_delay_min": 5.6,
-      "available_count": 20885,
-      "empty_count": 1445,
-      "no_port_count": 8613,
-      "available_rate": 67.5
+      "available_count": 20940,
+      "empty_count": 1446,
+      "no_port_count": 8557,
+      "available_rate": 67.7
     },
     {
       "hour": 18,
       "delay_count": 25509,
       "avg_delay_min": 5.4,
-      "available_count": 17278,
-      "empty_count": 1093,
-      "no_port_count": 7138,
-      "available_rate": 67.7
+      "available_count": 17321,
+      "empty_count": 1094,
+      "no_port_count": 7094,
+      "available_rate": 67.9
     },
     {
       "hour": 19,
       "delay_count": 11974,
       "avg_delay_min": 4.8,
-      "available_count": 8293,
+      "available_count": 8308,
       "empty_count": 525,
-      "no_port_count": 3156,
-      "available_rate": 69.3
+      "no_port_count": 3141,
+      "available_rate": 69.4
     },
     {
       "hour": 20,
       "delay_count": 7249,
       "avg_delay_min": 4.8,
-      "available_count": 5085,
+      "available_count": 5097,
       "empty_count": 293,
-      "no_port_count": 1871,
-      "available_rate": 70.1
+      "no_port_count": 1859,
+      "available_rate": 70.3
     },
     {
       "hour": 21,
       "delay_count": 6035,
       "avg_delay_min": 4.6,
-      "available_count": 4381,
-      "empty_count": 211,
-      "no_port_count": 1443,
-      "available_rate": 72.6
+      "available_count": 4394,
+      "empty_count": 212,
+      "no_port_count": 1429,
+      "available_rate": 72.8
     },
     {
       "hour": 22,
       "delay_count": 2940,
       "avg_delay_min": 5.3,
-      "available_count": 2038,
-      "empty_count": 53,
-      "no_port_count": 849,
-      "available_rate": 69.3
+      "available_count": 2043,
+      "empty_count": 54,
+      "no_port_count": 843,
+      "available_rate": 69.5
     },
     {
       "hour": 23,
@@ -25944,9 +25944,9 @@
       "route_name": "101系統",
       "delay_count": 13202,
       "avg_delay_min": 5.4,
-      "available_rate": 82.1,
+      "available_rate": 84.1,
       "empty_rate": 6.8,
-      "no_port_rate": 11.2,
+      "no_port_rate": 9.1,
       "dest_eval_count": 7414,
       "dest_full_rate": 24.7,
       "dest_station_name": "根岸駅前"
@@ -25956,9 +25956,9 @@
       "route_name": "058系統",
       "delay_count": 11316,
       "avg_delay_min": 5.7,
-      "available_rate": 81.2,
-      "empty_rate": 1.9,
-      "no_port_rate": 16.9,
+      "available_rate": 83.7,
+      "empty_rate": 2.0,
+      "no_port_rate": 14.3,
       "dest_eval_count": 9935,
       "dest_full_rate": 7.8,
       "dest_station_name": "磯子駅前"
@@ -26279,13 +26279,13 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-02 23:15:37",
+        "updated_at_jst": "2026-12-02 23:30:30",
         "date_range": "2026-11-25 〜 2026-12-02",
         "total_snapshots": 515,
         "total_valid_delays": 262704,
-        "overall_available_rate": 68.9,
+        "overall_available_rate": 69.2,
         "overall_empty_rate": 4.7,
-        "overall_no_port_rate": 26.4
+        "overall_no_port_rate": 26.1
       },
       "problem_stops": [
         {
@@ -26444,7 +26444,7 @@
           "no_port_count": 634,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 670,
+          "nearest_port_dist_m": 655,
           "issue_type": "no_port",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -26462,7 +26462,7 @@
           "no_port_count": 615,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 597,
+          "nearest_port_dist_m": 561,
           "issue_type": "no_port",
           "dest_eval_count": 2,
           "dest_full_rate": 0.0,
@@ -26628,24 +26628,6 @@
           "issue_type": "no_port",
           "dest_eval_count": 475,
           "dest_full_rate": 23.6,
-          "dest_station_name": "根岸駅前"
-        },
-        {
-          "stop_id": "2037_02",
-          "stop_name": "三の谷",
-          "lat": 35.4216256,
-          "lon": 139.6612714,
-          "delay_count": 444,
-          "avg_delay_min": 5.1,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 444,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 590,
-          "issue_type": "no_port",
-          "dest_eval_count": 444,
-          "dest_full_rate": 25.7,
           "dest_station_name": "根岸駅前"
         },
         {
@@ -29511,24 +29493,6 @@
           "dest_station_name": "根岸駅前"
         },
         {
-          "stop_id": "2037_01",
-          "stop_name": "三の谷",
-          "lat": 35.4219075,
-          "lon": 139.6617964,
-          "delay_count": 132,
-          "avg_delay_min": 6.4,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 132,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 564,
-          "issue_type": "no_port",
-          "dest_eval_count": 109,
-          "dest_full_rate": 3.7,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "1224_02",
           "stop_name": "霧が丘センター前",
           "lat": 35.5129925,
@@ -29684,7 +29648,7 @@
           "no_port_count": 125,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 388,
+          "nearest_port_dist_m": 342,
           "issue_type": "no_port",
           "dest_eval_count": 102,
           "dest_full_rate": 3.9,
@@ -40203,6 +40167,24 @@
           "dest_station_name": "星川駅"
         },
         {
+          "stop_id": "2037_02",
+          "stop_name": "三の谷",
+          "lat": 35.4216256,
+          "lon": 139.6612714,
+          "delay_count": 444,
+          "avg_delay_min": 5.1,
+          "available_count": 430,
+          "empty_count": 14,
+          "no_port_count": 0,
+          "empty_rate": 3.2,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 298,
+          "issue_type": "empty",
+          "dest_eval_count": 444,
+          "dest_full_rate": 25.7,
+          "dest_station_name": "根岸駅前"
+        },
+        {
           "stop_id": "6245_03",
           "stop_name": "宮の下（鶴見区）",
           "lat": 35.5201886,
@@ -43526,7 +43508,7 @@
           "no_port_count": 8,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 549,
+          "nearest_port_dist_m": 466,
           "issue_type": "no_port",
           "dest_eval_count": 5,
           "dest_full_rate": 100.0,
@@ -44253,6 +44235,24 @@
           "dest_station_name": "洋光台駅前"
         },
         {
+          "stop_id": "2037_01",
+          "stop_name": "三の谷",
+          "lat": 35.4219075,
+          "lon": 139.6617964,
+          "delay_count": 132,
+          "avg_delay_min": 6.4,
+          "available_count": 126,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 4.5,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 294,
+          "issue_type": "empty",
+          "dest_eval_count": 109,
+          "dest_full_rate": 3.7,
+          "dest_station_name": "桜木町駅前"
+        },
+        {
           "stop_id": "6011_03",
           "stop_name": "又口橋",
           "lat": 35.5013428,
@@ -44912,7 +44912,7 @@
           "no_port_count": 6,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 668,
+          "nearest_port_dist_m": 642,
           "issue_type": "no_port",
           "dest_eval_count": 6,
           "dest_full_rate": 0.0,
@@ -52034,154 +52034,154 @@
           "hour": 6,
           "delay_count": 2781,
           "avg_delay_min": 4.1,
-          "available_count": 1956,
+          "available_count": 1961,
           "empty_count": 67,
-          "no_port_count": 758,
-          "available_rate": 70.3
+          "no_port_count": 753,
+          "available_rate": 70.5
         },
         {
           "hour": 7,
           "delay_count": 11282,
           "avg_delay_min": 4.8,
-          "available_count": 7052,
-          "empty_count": 289,
-          "no_port_count": 3941,
-          "available_rate": 62.5
+          "available_count": 7070,
+          "empty_count": 291,
+          "no_port_count": 3921,
+          "available_rate": 62.7
         },
         {
           "hour": 8,
           "delay_count": 23304,
           "avg_delay_min": 5.6,
-          "available_count": 15529,
-          "empty_count": 804,
-          "no_port_count": 6971,
-          "available_rate": 66.6
+          "available_count": 15576,
+          "empty_count": 809,
+          "no_port_count": 6919,
+          "available_rate": 66.8
         },
         {
           "hour": 9,
           "delay_count": 16319,
           "avg_delay_min": 5.3,
-          "available_count": 11517,
-          "empty_count": 642,
-          "no_port_count": 4160,
-          "available_rate": 70.6
+          "available_count": 11548,
+          "empty_count": 643,
+          "no_port_count": 4128,
+          "available_rate": 70.8
         },
         {
           "hour": 10,
           "delay_count": 16334,
           "avg_delay_min": 5.2,
-          "available_count": 11782,
+          "available_count": 11821,
           "empty_count": 818,
-          "no_port_count": 3734,
-          "available_rate": 72.1
+          "no_port_count": 3695,
+          "available_rate": 72.4
         },
         {
           "hour": 11,
           "delay_count": 17391,
           "avg_delay_min": 4.9,
-          "available_count": 12441,
+          "available_count": 12491,
           "empty_count": 955,
-          "no_port_count": 3995,
-          "available_rate": 71.5
+          "no_port_count": 3945,
+          "available_rate": 71.8
         },
         {
           "hour": 12,
           "delay_count": 16725,
           "avg_delay_min": 4.9,
-          "available_count": 11699,
-          "empty_count": 896,
-          "no_port_count": 4130,
-          "available_rate": 69.9
+          "available_count": 11743,
+          "empty_count": 899,
+          "no_port_count": 4083,
+          "available_rate": 70.2
         },
         {
           "hour": 13,
           "delay_count": 14649,
           "avg_delay_min": 5.0,
-          "available_count": 10285,
-          "empty_count": 753,
-          "no_port_count": 3611,
-          "available_rate": 70.2
+          "available_count": 10332,
+          "empty_count": 756,
+          "no_port_count": 3561,
+          "available_rate": 70.5
         },
         {
           "hour": 14,
           "delay_count": 15582,
           "avg_delay_min": 4.9,
-          "available_count": 10971,
+          "available_count": 11011,
           "empty_count": 890,
-          "no_port_count": 3721,
-          "available_rate": 70.4
+          "no_port_count": 3681,
+          "available_rate": 70.7
         },
         {
           "hour": 15,
           "delay_count": 18588,
           "avg_delay_min": 5.2,
-          "available_count": 12789,
-          "empty_count": 1118,
-          "no_port_count": 4681,
-          "available_rate": 68.8
+          "available_count": 12831,
+          "empty_count": 1120,
+          "no_port_count": 4637,
+          "available_rate": 69.0
         },
         {
           "hour": 16,
           "delay_count": 24677,
           "avg_delay_min": 5.2,
-          "available_count": 16876,
+          "available_count": 16926,
           "empty_count": 1466,
-          "no_port_count": 6335,
-          "available_rate": 68.4
+          "no_port_count": 6285,
+          "available_rate": 68.6
         },
         {
           "hour": 17,
           "delay_count": 30943,
           "avg_delay_min": 5.6,
-          "available_count": 20885,
-          "empty_count": 1445,
-          "no_port_count": 8613,
-          "available_rate": 67.5
+          "available_count": 20940,
+          "empty_count": 1446,
+          "no_port_count": 8557,
+          "available_rate": 67.7
         },
         {
           "hour": 18,
           "delay_count": 25509,
           "avg_delay_min": 5.4,
-          "available_count": 17278,
-          "empty_count": 1093,
-          "no_port_count": 7138,
-          "available_rate": 67.7
+          "available_count": 17321,
+          "empty_count": 1094,
+          "no_port_count": 7094,
+          "available_rate": 67.9
         },
         {
           "hour": 19,
           "delay_count": 11974,
           "avg_delay_min": 4.8,
-          "available_count": 8293,
+          "available_count": 8308,
           "empty_count": 525,
-          "no_port_count": 3156,
-          "available_rate": 69.3
+          "no_port_count": 3141,
+          "available_rate": 69.4
         },
         {
           "hour": 20,
           "delay_count": 7249,
           "avg_delay_min": 4.8,
-          "available_count": 5085,
+          "available_count": 5097,
           "empty_count": 293,
-          "no_port_count": 1871,
-          "available_rate": 70.1
+          "no_port_count": 1859,
+          "available_rate": 70.3
         },
         {
           "hour": 21,
           "delay_count": 6035,
           "avg_delay_min": 4.6,
-          "available_count": 4381,
-          "empty_count": 211,
-          "no_port_count": 1443,
-          "available_rate": 72.6
+          "available_count": 4394,
+          "empty_count": 212,
+          "no_port_count": 1429,
+          "available_rate": 72.8
         },
         {
           "hour": 22,
           "delay_count": 2940,
           "avg_delay_min": 5.3,
-          "available_count": 2038,
-          "empty_count": 53,
-          "no_port_count": 849,
-          "available_rate": 69.3
+          "available_count": 2043,
+          "empty_count": 54,
+          "no_port_count": 843,
+          "available_rate": 69.5
         },
         {
           "hour": 23,
@@ -52223,9 +52223,9 @@
           "route_name": "101系統",
           "delay_count": 13202,
           "avg_delay_min": 5.4,
-          "available_rate": 82.1,
+          "available_rate": 84.1,
           "empty_rate": 6.8,
-          "no_port_rate": 11.2,
+          "no_port_rate": 9.1,
           "dest_eval_count": 7414,
           "dest_full_rate": 24.7,
           "dest_station_name": "根岸駅前"
@@ -52235,9 +52235,9 @@
           "route_name": "058系統",
           "delay_count": 11316,
           "avg_delay_min": 5.7,
-          "available_rate": 81.2,
-          "empty_rate": 1.9,
-          "no_port_rate": 16.9,
+          "available_rate": 83.7,
+          "empty_rate": 2.0,
+          "no_port_rate": 14.3,
           "dest_eval_count": 9935,
           "dest_full_rate": 7.8,
           "dest_station_name": "磯子駅前"
@@ -52558,13 +52558,13 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-02 23:15:37",
+        "updated_at_jst": "2026-12-02 23:30:30",
         "date_range": "2026-11-25 〜 2026-12-02",
         "total_snapshots": 373,
         "total_valid_delays": 207970,
-        "overall_available_rate": 68.0,
+        "overall_available_rate": 68.1,
         "overall_empty_rate": 5.1,
-        "overall_no_port_rate": 27.0
+        "overall_no_port_rate": 26.8
       },
       "problem_stops": [
         {
@@ -52741,7 +52741,7 @@
           "no_port_count": 480,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 670,
+          "nearest_port_dist_m": 655,
           "issue_type": "no_port",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -52777,7 +52777,7 @@
           "no_port_count": 468,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 597,
+          "nearest_port_dist_m": 561,
           "issue_type": "no_port",
           "dest_eval_count": 1,
           "dest_full_rate": 0.0,
@@ -53088,24 +53088,6 @@
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
-        },
-        {
-          "stop_id": "2037_02",
-          "stop_name": "三の谷",
-          "lat": 35.4216256,
-          "lon": 139.6612714,
-          "delay_count": 306,
-          "avg_delay_min": 4.9,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 306,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 590,
-          "issue_type": "no_port",
-          "dest_eval_count": 306,
-          "dest_full_rate": 22.5,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "5610_01",
@@ -55844,24 +55826,6 @@
           "dest_station_name": "桜木町駅前"
         },
         {
-          "stop_id": "2037_01",
-          "stop_name": "三の谷",
-          "lat": 35.4219075,
-          "lon": 139.6617964,
-          "delay_count": 104,
-          "avg_delay_min": 7.0,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 104,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 564,
-          "issue_type": "no_port",
-          "dest_eval_count": 85,
-          "dest_full_rate": 3.5,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "0833_02",
           "stop_name": "表谷戸",
           "lat": 35.524952,
@@ -56017,7 +55981,7 @@
           "no_port_count": 99,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 388,
+          "nearest_port_dist_m": 342,
           "issue_type": "no_port",
           "dest_eval_count": 80,
           "dest_full_rate": 3.8,
@@ -65600,6 +65564,24 @@
           "dest_station_name": "上大岡駅前"
         },
         {
+          "stop_id": "2037_02",
+          "stop_name": "三の谷",
+          "lat": 35.4216256,
+          "lon": 139.6612714,
+          "delay_count": 306,
+          "avg_delay_min": 4.9,
+          "available_count": 292,
+          "empty_count": 14,
+          "no_port_count": 0,
+          "empty_rate": 4.6,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 298,
+          "issue_type": "empty",
+          "dest_eval_count": 306,
+          "dest_full_rate": 22.5,
+          "dest_station_name": "根岸駅前"
+        },
+        {
           "stop_id": "2611_01",
           "stop_name": "浅間下",
           "lat": 35.4650392,
@@ -69470,6 +69452,24 @@
           "dest_station_name": "洋光台駅前"
         },
         {
+          "stop_id": "2037_01",
+          "stop_name": "三の谷",
+          "lat": 35.4219075,
+          "lon": 139.6617964,
+          "delay_count": 104,
+          "avg_delay_min": 7.0,
+          "available_count": 98,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 5.8,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 294,
+          "issue_type": "empty",
+          "dest_eval_count": 85,
+          "dest_full_rate": 3.5,
+          "dest_station_name": "桜木町駅前"
+        },
+        {
           "stop_id": "6011_03",
           "stop_name": "又口橋",
           "lat": 35.5013428,
@@ -70255,7 +70255,7 @@
           "no_port_count": 6,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 549,
+          "nearest_port_dist_m": 466,
           "issue_type": "no_port",
           "dest_eval_count": 4,
           "dest_full_rate": 100.0,
@@ -75061,7 +75061,7 @@
           "no_port_count": 2,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 668,
+          "nearest_port_dist_m": 642,
           "issue_type": "no_port",
           "dest_eval_count": 2,
           "dest_full_rate": 0.0,
@@ -77503,154 +77503,154 @@
           "hour": 6,
           "delay_count": 2176,
           "avg_delay_min": 4.1,
-          "available_count": 1519,
+          "available_count": 1521,
           "empty_count": 48,
-          "no_port_count": 609,
-          "available_rate": 69.8
+          "no_port_count": 607,
+          "available_rate": 69.9
         },
         {
           "hour": 7,
           "delay_count": 10259,
           "avg_delay_min": 4.8,
-          "available_count": 6286,
-          "empty_count": 268,
-          "no_port_count": 3705,
-          "available_rate": 61.3
+          "available_count": 6301,
+          "empty_count": 270,
+          "no_port_count": 3688,
+          "available_rate": 61.4
         },
         {
           "hour": 8,
           "delay_count": 21189,
           "avg_delay_min": 5.7,
-          "available_count": 14032,
-          "empty_count": 739,
-          "no_port_count": 6418,
-          "available_rate": 66.2
+          "available_count": 14070,
+          "empty_count": 744,
+          "no_port_count": 6375,
+          "available_rate": 66.4
         },
         {
           "hour": 9,
           "delay_count": 13464,
           "avg_delay_min": 5.4,
-          "available_count": 9294,
-          "empty_count": 566,
-          "no_port_count": 3604,
-          "available_rate": 69.0
+          "available_count": 9320,
+          "empty_count": 567,
+          "no_port_count": 3577,
+          "available_rate": 69.2
         },
         {
           "hour": 10,
           "delay_count": 12316,
           "avg_delay_min": 5.2,
-          "available_count": 8789,
+          "available_count": 8817,
           "empty_count": 736,
-          "no_port_count": 2791,
-          "available_rate": 71.4
+          "no_port_count": 2763,
+          "available_rate": 71.6
         },
         {
           "hour": 11,
           "delay_count": 13045,
           "avg_delay_min": 5.0,
-          "available_count": 9251,
+          "available_count": 9287,
           "empty_count": 800,
-          "no_port_count": 2994,
-          "available_rate": 70.9
+          "no_port_count": 2958,
+          "available_rate": 71.2
         },
         {
           "hour": 12,
           "delay_count": 12315,
           "avg_delay_min": 5.0,
-          "available_count": 8471,
-          "empty_count": 728,
-          "no_port_count": 3116,
-          "available_rate": 68.8
+          "available_count": 8500,
+          "empty_count": 731,
+          "no_port_count": 3084,
+          "available_rate": 69.0
         },
         {
           "hour": 13,
           "delay_count": 10053,
           "avg_delay_min": 4.9,
-          "available_count": 6934,
-          "empty_count": 604,
-          "no_port_count": 2515,
-          "available_rate": 69.0
+          "available_count": 6957,
+          "empty_count": 607,
+          "no_port_count": 2489,
+          "available_rate": 69.2
         },
         {
           "hour": 14,
           "delay_count": 10750,
           "avg_delay_min": 4.9,
-          "available_count": 7484,
+          "available_count": 7511,
           "empty_count": 721,
-          "no_port_count": 2545,
-          "available_rate": 69.6
+          "no_port_count": 2518,
+          "available_rate": 69.9
         },
         {
           "hour": 15,
           "delay_count": 13794,
           "avg_delay_min": 5.1,
-          "available_count": 9338,
-          "empty_count": 948,
-          "no_port_count": 3508,
-          "available_rate": 67.7
+          "available_count": 9364,
+          "empty_count": 950,
+          "no_port_count": 3480,
+          "available_rate": 67.9
         },
         {
           "hour": 16,
           "delay_count": 19046,
           "avg_delay_min": 5.2,
-          "available_count": 12822,
+          "available_count": 12856,
           "empty_count": 1247,
-          "no_port_count": 4977,
-          "available_rate": 67.3
+          "no_port_count": 4943,
+          "available_rate": 67.5
         },
         {
           "hour": 17,
           "delay_count": 24350,
           "avg_delay_min": 5.7,
-          "available_count": 16232,
-          "empty_count": 1188,
-          "no_port_count": 6930,
-          "available_rate": 66.7
+          "available_count": 16275,
+          "empty_count": 1189,
+          "no_port_count": 6886,
+          "available_rate": 66.8
         },
         {
           "hour": 18,
           "delay_count": 21972,
           "avg_delay_min": 5.4,
-          "available_count": 14677,
-          "empty_count": 1014,
-          "no_port_count": 6281,
-          "available_rate": 66.8
+          "available_count": 14710,
+          "empty_count": 1015,
+          "no_port_count": 6247,
+          "available_rate": 66.9
         },
         {
           "hour": 19,
           "delay_count": 9677,
           "avg_delay_min": 4.9,
-          "available_count": 6648,
+          "available_count": 6659,
           "empty_count": 483,
-          "no_port_count": 2546,
-          "available_rate": 68.7
+          "no_port_count": 2535,
+          "available_rate": 68.8
         },
         {
           "hour": 20,
           "delay_count": 5879,
           "avg_delay_min": 5.0,
-          "available_count": 4113,
+          "available_count": 4123,
           "empty_count": 260,
-          "no_port_count": 1506,
-          "available_rate": 70.0
+          "no_port_count": 1496,
+          "available_rate": 70.1
         },
         {
           "hour": 21,
           "delay_count": 5051,
           "avg_delay_min": 4.6,
-          "available_count": 3650,
-          "empty_count": 190,
-          "no_port_count": 1211,
-          "available_rate": 72.3
+          "available_count": 3657,
+          "empty_count": 191,
+          "no_port_count": 1203,
+          "available_rate": 72.4
         },
         {
           "hour": 22,
           "delay_count": 2310,
           "avg_delay_min": 5.5,
-          "available_count": 1583,
-          "empty_count": 44,
-          "no_port_count": 683,
-          "available_rate": 68.5
+          "available_count": 1585,
+          "empty_count": 45,
+          "no_port_count": 680,
+          "available_rate": 68.6
         },
         {
           "hour": 23,
@@ -77692,9 +77692,9 @@
           "route_name": "101系統",
           "delay_count": 9546,
           "avg_delay_min": 5.3,
-          "available_rate": 82.5,
+          "available_rate": 84.4,
           "empty_rate": 6.7,
-          "no_port_rate": 10.8,
+          "no_port_rate": 8.8,
           "dest_eval_count": 5172,
           "dest_full_rate": 20.6,
           "dest_station_name": "根岸駅前"
@@ -77716,9 +77716,9 @@
           "route_name": "058系統",
           "delay_count": 8583,
           "avg_delay_min": 5.8,
-          "available_rate": 81.1,
-          "empty_rate": 2.0,
-          "no_port_rate": 16.8,
+          "available_rate": 83.4,
+          "empty_rate": 2.2,
+          "no_port_rate": 14.4,
           "dest_eval_count": 7500,
           "dest_full_rate": 8.6,
           "dest_station_name": "磯子駅前"
@@ -78027,13 +78027,13 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-02 23:15:37",
+        "updated_at_jst": "2026-12-02 23:30:30",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
-        "overall_available_rate": 72.7,
+        "overall_available_rate": 73.0,
         "overall_empty_rate": 3.2,
-        "overall_no_port_rate": 24.1
+        "overall_no_port_rate": 23.8
       },
       "problem_stops": [
         {
@@ -78192,7 +78192,7 @@
           "no_port_count": 154,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 670,
+          "nearest_port_dist_m": 655,
           "issue_type": "no_port",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -78210,7 +78210,7 @@
           "no_port_count": 147,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 597,
+          "nearest_port_dist_m": 561,
           "issue_type": "no_port",
           "dest_eval_count": 1,
           "dest_full_rate": 0.0,
@@ -78251,24 +78251,6 @@
           "dest_eval_count": 139,
           "dest_full_rate": 1.4,
           "dest_station_name": "鶴見駅西口"
-        },
-        {
-          "stop_id": "2037_02",
-          "stop_name": "三の谷",
-          "lat": 35.4216256,
-          "lon": 139.6612714,
-          "delay_count": 138,
-          "avg_delay_min": 5.5,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 138,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 590,
-          "issue_type": "no_port",
-          "dest_eval_count": 138,
-          "dest_full_rate": 32.6,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "1233_01",
@@ -80665,24 +80647,6 @@
           "dest_station_name": "横浜駅前"
         },
         {
-          "stop_id": "2037_01",
-          "stop_name": "三の谷",
-          "lat": 35.4219075,
-          "lon": 139.6617964,
-          "delay_count": 28,
-          "avg_delay_min": 4.1,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 28,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 564,
-          "issue_type": "no_port",
-          "dest_eval_count": 24,
-          "dest_full_rate": 4.2,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "4023_01",
           "stop_name": "仲之町",
           "lat": 35.4190736,
@@ -80910,7 +80874,7 @@
           "no_port_count": 26,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 388,
+          "nearest_port_dist_m": 342,
           "issue_type": "no_port",
           "dest_eval_count": 22,
           "dest_full_rate": 4.5,
@@ -88398,7 +88362,7 @@
           "no_port_count": 4,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 668,
+          "nearest_port_dist_m": 642,
           "issue_type": "no_port",
           "dest_eval_count": 4,
           "dest_full_rate": 0.0,
@@ -91872,7 +91836,7 @@
           "no_port_count": 2,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 549,
+          "nearest_port_dist_m": 466,
           "issue_type": "no_port",
           "dest_eval_count": 1,
           "dest_full_rate": 100.0,
@@ -93828,154 +93792,154 @@
           "hour": 6,
           "delay_count": 605,
           "avg_delay_min": 4.2,
-          "available_count": 437,
+          "available_count": 440,
           "empty_count": 19,
-          "no_port_count": 149,
-          "available_rate": 72.2
+          "no_port_count": 146,
+          "available_rate": 72.7
         },
         {
           "hour": 7,
           "delay_count": 1023,
           "avg_delay_min": 4.9,
-          "available_count": 766,
+          "available_count": 769,
           "empty_count": 21,
-          "no_port_count": 236,
-          "available_rate": 74.9
+          "no_port_count": 233,
+          "available_rate": 75.2
         },
         {
           "hour": 8,
           "delay_count": 2115,
           "avg_delay_min": 4.5,
-          "available_count": 1497,
+          "available_count": 1506,
           "empty_count": 65,
-          "no_port_count": 553,
-          "available_rate": 70.8
+          "no_port_count": 544,
+          "available_rate": 71.2
         },
         {
           "hour": 9,
           "delay_count": 2855,
           "avg_delay_min": 4.7,
-          "available_count": 2223,
+          "available_count": 2228,
           "empty_count": 76,
-          "no_port_count": 556,
-          "available_rate": 77.9
+          "no_port_count": 551,
+          "available_rate": 78.0
         },
         {
           "hour": 10,
           "delay_count": 4018,
           "avg_delay_min": 4.9,
-          "available_count": 2993,
+          "available_count": 3004,
           "empty_count": 82,
-          "no_port_count": 943,
-          "available_rate": 74.5
+          "no_port_count": 932,
+          "available_rate": 74.8
         },
         {
           "hour": 11,
           "delay_count": 4346,
           "avg_delay_min": 4.7,
-          "available_count": 3190,
+          "available_count": 3204,
           "empty_count": 155,
-          "no_port_count": 1001,
-          "available_rate": 73.4
+          "no_port_count": 987,
+          "available_rate": 73.7
         },
         {
           "hour": 12,
           "delay_count": 4410,
           "avg_delay_min": 4.8,
-          "available_count": 3228,
+          "available_count": 3243,
           "empty_count": 168,
-          "no_port_count": 1014,
-          "available_rate": 73.2
+          "no_port_count": 999,
+          "available_rate": 73.5
         },
         {
           "hour": 13,
           "delay_count": 4596,
           "avg_delay_min": 5.1,
-          "available_count": 3351,
+          "available_count": 3375,
           "empty_count": 149,
-          "no_port_count": 1096,
-          "available_rate": 72.9
+          "no_port_count": 1072,
+          "available_rate": 73.4
         },
         {
           "hour": 14,
           "delay_count": 4832,
           "avg_delay_min": 5.1,
-          "available_count": 3487,
+          "available_count": 3500,
           "empty_count": 169,
-          "no_port_count": 1176,
-          "available_rate": 72.2
+          "no_port_count": 1163,
+          "available_rate": 72.4
         },
         {
           "hour": 15,
           "delay_count": 4794,
           "avg_delay_min": 5.6,
-          "available_count": 3451,
+          "available_count": 3467,
           "empty_count": 170,
-          "no_port_count": 1173,
-          "available_rate": 72.0
+          "no_port_count": 1157,
+          "available_rate": 72.3
         },
         {
           "hour": 16,
           "delay_count": 5631,
           "avg_delay_min": 5.2,
-          "available_count": 4054,
+          "available_count": 4070,
           "empty_count": 219,
-          "no_port_count": 1358,
-          "available_rate": 72.0
+          "no_port_count": 1342,
+          "available_rate": 72.3
         },
         {
           "hour": 17,
           "delay_count": 6593,
           "avg_delay_min": 5.4,
-          "available_count": 4653,
+          "available_count": 4665,
           "empty_count": 257,
-          "no_port_count": 1683,
-          "available_rate": 70.6
+          "no_port_count": 1671,
+          "available_rate": 70.8
         },
         {
           "hour": 18,
           "delay_count": 3537,
           "avg_delay_min": 5.2,
-          "available_count": 2601,
+          "available_count": 2611,
           "empty_count": 79,
-          "no_port_count": 857,
-          "available_rate": 73.5
+          "no_port_count": 847,
+          "available_rate": 73.8
         },
         {
           "hour": 19,
           "delay_count": 2297,
           "avg_delay_min": 4.3,
-          "available_count": 1645,
+          "available_count": 1649,
           "empty_count": 42,
-          "no_port_count": 610,
-          "available_rate": 71.6
+          "no_port_count": 606,
+          "available_rate": 71.8
         },
         {
           "hour": 20,
           "delay_count": 1370,
           "avg_delay_min": 4.3,
-          "available_count": 972,
+          "available_count": 974,
           "empty_count": 33,
-          "no_port_count": 365,
-          "available_rate": 70.9
+          "no_port_count": 363,
+          "available_rate": 71.1
         },
         {
           "hour": 21,
           "delay_count": 984,
           "avg_delay_min": 4.4,
-          "available_count": 731,
+          "available_count": 737,
           "empty_count": 21,
-          "no_port_count": 232,
-          "available_rate": 74.3
+          "no_port_count": 226,
+          "available_rate": 74.9
         },
         {
           "hour": 22,
           "delay_count": 630,
           "avg_delay_min": 4.2,
-          "available_count": 455,
+          "available_count": 458,
           "empty_count": 9,
-          "no_port_count": 166,
-          "available_rate": 72.2
+          "no_port_count": 163,
+          "available_rate": 72.7
         },
         {
           "hour": 23,
@@ -94017,9 +93981,9 @@
           "route_name": "101系統",
           "delay_count": 3656,
           "avg_delay_min": 5.7,
-          "available_rate": 80.8,
+          "available_rate": 83.2,
           "empty_rate": 7.0,
-          "no_port_rate": 12.2,
+          "no_port_rate": 9.8,
           "dest_eval_count": 2242,
           "dest_full_rate": 34.1,
           "dest_station_name": "根岸駅前"
@@ -94029,9 +93993,9 @@
           "route_name": "058系統",
           "delay_count": 2733,
           "avg_delay_min": 5.3,
-          "available_rate": 81.4,
+          "available_rate": 84.3,
           "empty_rate": 1.5,
-          "no_port_rate": 17.0,
+          "no_port_rate": 14.2,
           "dest_eval_count": 2435,
           "dest_full_rate": 5.4,
           "dest_station_name": "磯子駅前"
