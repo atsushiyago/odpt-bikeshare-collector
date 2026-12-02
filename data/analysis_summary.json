@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-02 22:45:29",
+    "updated_at_jst": "2026-12-02 23:00:38",
     "date_range": "2026-11-25 〜 2026-12-02",
-    "total_snapshots": 513,
-    "total_valid_delays": 262692,
+    "total_snapshots": 514,
+    "total_valid_delays": 262700,
     "overall_available_rate": 68.9,
     "overall_empty_rate": 4.7,
     "overall_no_port_rate": 26.4
@@ -17924,9 +17924,9 @@
       "stop_name": "根岸橋",
       "lat": 35.4220639,
       "lon": 139.6248078,
-      "delay_count": 346,
+      "delay_count": 347,
       "avg_delay_min": 4.5,
-      "available_count": 340,
+      "available_count": 341,
       "empty_count": 6,
       "no_port_count": 0,
       "empty_rate": 1.7,
@@ -22082,9 +22082,9 @@
       "stop_name": "滝頭",
       "lat": 35.4195022,
       "lon": 139.625302,
-      "delay_count": 373,
+      "delay_count": 374,
       "avg_delay_min": 4.6,
-      "available_count": 371,
+      "available_count": 372,
       "empty_count": 2,
       "no_port_count": 0,
       "empty_rate": 0.5,
@@ -25906,12 +25906,12 @@
     },
     {
       "hour": 23,
-      "delay_count": 410,
-      "avg_delay_min": 4.6,
-      "available_count": 257,
+      "delay_count": 418,
+      "avg_delay_min": 4.7,
+      "available_count": 265,
       "empty_count": 6,
       "no_port_count": 147,
-      "available_rate": 62.7
+      "available_rate": 63.4
     }
   ],
   "route_summary": [
@@ -26026,12 +26026,12 @@
     {
       "route_id": "104",
       "route_name": "104系統",
-      "delay_count": 7121,
+      "delay_count": 7125,
       "avg_delay_min": 4.8,
-      "available_rate": 71.4,
+      "available_rate": 71.5,
       "empty_rate": 6.1,
       "no_port_rate": 22.5,
-      "dest_eval_count": 6483,
+      "dest_eval_count": 6486,
       "dest_full_rate": 1.6,
       "dest_station_name": "鶴見駅西口"
     },
@@ -26182,7 +26182,7 @@
     {
       "route_id": "102",
       "route_name": "102系統",
-      "delay_count": 3197,
+      "delay_count": 3201,
       "avg_delay_min": 4.0,
       "available_rate": 87.0,
       "empty_rate": 5.6,
@@ -26279,10 +26279,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-02 22:45:29",
+        "updated_at_jst": "2026-12-02 23:00:38",
         "date_range": "2026-11-25 〜 2026-12-02",
-        "total_snapshots": 513,
-        "total_valid_delays": 262692,
+        "total_snapshots": 514,
+        "total_valid_delays": 262700,
         "overall_available_rate": 68.9,
         "overall_empty_rate": 4.7,
         "overall_no_port_rate": 26.4
@@ -44203,9 +44203,9 @@
           "stop_name": "根岸橋",
           "lat": 35.4220639,
           "lon": 139.6248078,
-          "delay_count": 346,
+          "delay_count": 347,
           "avg_delay_min": 4.5,
-          "available_count": 340,
+          "available_count": 341,
           "empty_count": 6,
           "no_port_count": 0,
           "empty_rate": 1.7,
@@ -48361,9 +48361,9 @@
           "stop_name": "滝頭",
           "lat": 35.4195022,
           "lon": 139.625302,
-          "delay_count": 373,
+          "delay_count": 374,
           "avg_delay_min": 4.6,
-          "available_count": 371,
+          "available_count": 372,
           "empty_count": 2,
           "no_port_count": 0,
           "empty_rate": 0.5,
@@ -52185,12 +52185,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 410,
-          "avg_delay_min": 4.6,
-          "available_count": 257,
+          "delay_count": 418,
+          "avg_delay_min": 4.7,
+          "available_count": 265,
           "empty_count": 6,
           "no_port_count": 147,
-          "available_rate": 62.7
+          "available_rate": 63.4
         }
       ],
       "route_summary": [
@@ -52305,12 +52305,12 @@
         {
           "route_id": "104",
           "route_name": "104系統",
-          "delay_count": 7121,
+          "delay_count": 7125,
           "avg_delay_min": 4.8,
-          "available_rate": 71.4,
+          "available_rate": 71.5,
           "empty_rate": 6.1,
           "no_port_rate": 22.5,
-          "dest_eval_count": 6483,
+          "dest_eval_count": 6486,
           "dest_full_rate": 1.6,
           "dest_station_name": "鶴見駅西口"
         },
@@ -52461,7 +52461,7 @@
         {
           "route_id": "102",
           "route_name": "102系統",
-          "delay_count": 3197,
+          "delay_count": 3201,
           "avg_delay_min": 4.0,
           "available_rate": 87.0,
           "empty_rate": 5.6,
@@ -52558,10 +52558,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-02 22:45:29",
+        "updated_at_jst": "2026-12-02 23:00:38",
         "date_range": "2026-11-25 〜 2026-12-02",
-        "total_snapshots": 371,
-        "total_valid_delays": 207958,
+        "total_snapshots": 372,
+        "total_valid_delays": 207966,
         "overall_available_rate": 68.0,
         "overall_empty_rate": 5.1,
         "overall_no_port_rate": 27.0
@@ -69420,9 +69420,9 @@
           "stop_name": "根岸橋",
           "lat": 35.4220639,
           "lon": 139.6248078,
-          "delay_count": 289,
+          "delay_count": 290,
           "avg_delay_min": 4.6,
-          "available_count": 283,
+          "available_count": 284,
           "empty_count": 6,
           "no_port_count": 0,
           "empty_rate": 2.1,
@@ -73668,9 +73668,9 @@
           "stop_name": "滝頭",
           "lat": 35.4195022,
           "lon": 139.625302,
-          "delay_count": 314,
-          "avg_delay_min": 4.7,
-          "available_count": 312,
+          "delay_count": 315,
+          "avg_delay_min": 4.8,
+          "available_count": 313,
           "empty_count": 2,
           "no_port_count": 0,
           "empty_rate": 0.6,
@@ -77654,12 +77654,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 312,
+          "delay_count": 320,
           "avg_delay_min": 4.9,
-          "available_count": 194,
+          "available_count": 202,
           "empty_count": 5,
           "no_port_count": 113,
-          "available_rate": 62.2
+          "available_rate": 63.1
         }
       ],
       "route_summary": [
@@ -77774,12 +77774,12 @@
         {
           "route_id": "104",
           "route_name": "104系統",
-          "delay_count": 5242,
+          "delay_count": 5246,
           "avg_delay_min": 4.7,
           "available_rate": 71.8,
           "empty_rate": 6.3,
           "no_port_rate": 21.9,
-          "dest_eval_count": 4760,
+          "dest_eval_count": 4763,
           "dest_full_rate": 2.2,
           "dest_station_name": "鶴見駅西口"
         },
@@ -77930,11 +77930,11 @@
         {
           "route_id": "102",
           "route_name": "102系統",
-          "delay_count": 2663,
+          "delay_count": 2667,
           "avg_delay_min": 4.1,
           "available_rate": 86.6,
           "empty_rate": 6.4,
-          "no_port_rate": 7.1,
+          "no_port_rate": 7.0,
           "dest_eval_count": 1292,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅前"
@@ -78027,7 +78027,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-02 22:45:29",
+        "updated_at_jst": "2026-12-02 23:00:38",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
