@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-03 23:30:34",
+    "updated_at_jst": "2026-12-03 23:45:33",
     "date_range": "2026-11-25 〜 2026-12-03",
-    "total_snapshots": 586,
-    "total_valid_delays": 298504,
+    "total_snapshots": 587,
+    "total_valid_delays": 298506,
     "overall_available_rate": 69.3,
     "overall_empty_rate": 4.7,
     "overall_no_port_rate": 26.1
@@ -14,11 +14,11 @@
       "stop_name": "横浜本牧駅",
       "lat": 35.41832,
       "lon": 139.6704939,
-      "delay_count": 1472,
+      "delay_count": 1473,
       "avg_delay_min": 5.6,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1472,
+      "no_port_count": 1473,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 844,
@@ -68,11 +68,11 @@
       "stop_name": "本牧車庫前",
       "lat": 35.4162943,
       "lon": 139.6676179,
-      "delay_count": 854,
+      "delay_count": 855,
       "avg_delay_min": 5.5,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 854,
+      "no_port_count": 855,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 875,
@@ -26338,12 +26338,12 @@
     },
     {
       "hour": 23,
-      "delay_count": 474,
-      "avg_delay_min": 4.6,
+      "delay_count": 476,
+      "avg_delay_min": 4.7,
       "available_count": 302,
       "empty_count": 9,
-      "no_port_count": 163,
-      "available_rate": 63.7
+      "no_port_count": 165,
+      "available_rate": 63.4
     }
   ],
   "route_summary": [
@@ -26422,7 +26422,7 @@
     {
       "route_id": "105",
       "route_name": "105系統",
-      "delay_count": 10085,
+      "delay_count": 10087,
       "avg_delay_min": 5.3,
       "available_rate": 71.7,
       "empty_rate": 3.9,
@@ -26711,10 +26711,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:30:34",
+        "updated_at_jst": "2026-12-03 23:45:33",
         "date_range": "2026-11-25 〜 2026-12-03",
-        "total_snapshots": 586,
-        "total_valid_delays": 298504,
+        "total_snapshots": 587,
+        "total_valid_delays": 298506,
         "overall_available_rate": 69.3,
         "overall_empty_rate": 4.7,
         "overall_no_port_rate": 26.1
@@ -26725,11 +26725,11 @@
           "stop_name": "横浜本牧駅",
           "lat": 35.41832,
           "lon": 139.6704939,
-          "delay_count": 1472,
+          "delay_count": 1473,
           "avg_delay_min": 5.6,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1472,
+          "no_port_count": 1473,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 844,
@@ -26779,11 +26779,11 @@
           "stop_name": "本牧車庫前",
           "lat": 35.4162943,
           "lon": 139.6676179,
-          "delay_count": 854,
+          "delay_count": 855,
           "avg_delay_min": 5.5,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 854,
+          "no_port_count": 855,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 875,
@@ -53049,12 +53049,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 474,
-          "avg_delay_min": 4.6,
+          "delay_count": 476,
+          "avg_delay_min": 4.7,
           "available_count": 302,
           "empty_count": 9,
-          "no_port_count": 163,
-          "available_rate": 63.7
+          "no_port_count": 165,
+          "available_rate": 63.4
         }
       ],
       "route_summary": [
@@ -53133,7 +53133,7 @@
         {
           "route_id": "105",
           "route_name": "105系統",
-          "delay_count": 10085,
+          "delay_count": 10087,
           "avg_delay_min": 5.3,
           "available_rate": 71.7,
           "empty_rate": 3.9,
@@ -53422,10 +53422,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:30:34",
+        "updated_at_jst": "2026-12-03 23:45:33",
         "date_range": "2026-11-25 〜 2026-12-03",
-        "total_snapshots": 444,
-        "total_valid_delays": 243770,
+        "total_snapshots": 445,
+        "total_valid_delays": 243772,
         "overall_available_rate": 68.4,
         "overall_empty_rate": 5.0,
         "overall_no_port_rate": 26.6
@@ -53436,11 +53436,11 @@
           "stop_name": "横浜本牧駅",
           "lat": 35.41832,
           "lon": 139.6704939,
-          "delay_count": 1179,
+          "delay_count": 1180,
           "avg_delay_min": 5.6,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1179,
+          "no_port_count": 1180,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 844,
@@ -53490,11 +53490,11 @@
           "stop_name": "本牧車庫前",
           "lat": 35.4162943,
           "lon": 139.6676179,
-          "delay_count": 683,
+          "delay_count": 684,
           "avg_delay_min": 5.5,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 683,
+          "no_port_count": 684,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 875,
@@ -79040,12 +79040,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 376,
+          "delay_count": 378,
           "avg_delay_min": 4.8,
           "available_count": 239,
           "empty_count": 8,
-          "no_port_count": 129,
-          "available_rate": 63.6
+          "no_port_count": 131,
+          "available_rate": 63.2
         }
       ],
       "route_summary": [
@@ -79136,11 +79136,11 @@
         {
           "route_id": "105",
           "route_name": "105系統",
-          "delay_count": 7818,
+          "delay_count": 7820,
           "avg_delay_min": 5.3,
           "available_rate": 71.5,
           "empty_rate": 4.1,
-          "no_port_rate": 24.4,
+          "no_port_rate": 24.5,
           "dest_eval_count": 3392,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅前"
@@ -79413,7 +79413,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:30:34",
+        "updated_at_jst": "2026-12-03 23:45:33",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
