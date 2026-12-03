@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-03 23:15:30",
+    "updated_at_jst": "2026-12-03 23:30:34",
     "date_range": "2026-11-25 〜 2026-12-03",
-    "total_snapshots": 585,
-    "total_valid_delays": 298500,
+    "total_snapshots": 586,
+    "total_valid_delays": 298504,
     "overall_available_rate": 69.3,
     "overall_empty_rate": 4.7,
     "overall_no_port_rate": 26.1
@@ -26338,12 +26338,12 @@
     },
     {
       "hour": 23,
-      "delay_count": 470,
+      "delay_count": 474,
       "avg_delay_min": 4.6,
-      "available_count": 298,
+      "available_count": 302,
       "empty_count": 9,
       "no_port_count": 163,
-      "available_rate": 63.4
+      "available_rate": 63.7
     }
   ],
   "route_summary": [
@@ -26362,12 +26362,12 @@
     {
       "route_id": "041",
       "route_name": "041系統",
-      "delay_count": 20661,
+      "delay_count": 20663,
       "avg_delay_min": 5.1,
       "available_rate": 73.7,
       "empty_rate": 4.7,
       "no_port_rate": 21.6,
-      "dest_eval_count": 17353,
+      "dest_eval_count": 17354,
       "dest_full_rate": 5.5,
       "dest_station_name": "鶴見駅西口"
     },
@@ -26458,12 +26458,12 @@
     {
       "route_id": "104",
       "route_name": "104系統",
-      "delay_count": 8012,
+      "delay_count": 8014,
       "avg_delay_min": 4.7,
       "available_rate": 71.8,
       "empty_rate": 5.8,
       "no_port_rate": 22.4,
-      "dest_eval_count": 7297,
+      "dest_eval_count": 7298,
       "dest_full_rate": 2.1,
       "dest_station_name": "鶴見駅西口"
     },
@@ -26711,10 +26711,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:15:30",
+        "updated_at_jst": "2026-12-03 23:30:34",
         "date_range": "2026-11-25 〜 2026-12-03",
-        "total_snapshots": 585,
-        "total_valid_delays": 298500,
+        "total_snapshots": 586,
+        "total_valid_delays": 298504,
         "overall_available_rate": 69.3,
         "overall_empty_rate": 4.7,
         "overall_no_port_rate": 26.1
@@ -53049,12 +53049,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 470,
+          "delay_count": 474,
           "avg_delay_min": 4.6,
-          "available_count": 298,
+          "available_count": 302,
           "empty_count": 9,
           "no_port_count": 163,
-          "available_rate": 63.4
+          "available_rate": 63.7
         }
       ],
       "route_summary": [
@@ -53073,12 +53073,12 @@
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 20661,
+          "delay_count": 20663,
           "avg_delay_min": 5.1,
           "available_rate": 73.7,
           "empty_rate": 4.7,
           "no_port_rate": 21.6,
-          "dest_eval_count": 17353,
+          "dest_eval_count": 17354,
           "dest_full_rate": 5.5,
           "dest_station_name": "鶴見駅西口"
         },
@@ -53169,12 +53169,12 @@
         {
           "route_id": "104",
           "route_name": "104系統",
-          "delay_count": 8012,
+          "delay_count": 8014,
           "avg_delay_min": 4.7,
           "available_rate": 71.8,
           "empty_rate": 5.8,
           "no_port_rate": 22.4,
-          "dest_eval_count": 7297,
+          "dest_eval_count": 7298,
           "dest_full_rate": 2.1,
           "dest_station_name": "鶴見駅西口"
         },
@@ -53422,10 +53422,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:15:30",
+        "updated_at_jst": "2026-12-03 23:30:34",
         "date_range": "2026-11-25 〜 2026-12-03",
-        "total_snapshots": 443,
-        "total_valid_delays": 243766,
+        "total_snapshots": 444,
+        "total_valid_delays": 243770,
         "overall_available_rate": 68.4,
         "overall_empty_rate": 5.0,
         "overall_no_port_rate": 26.6
@@ -79040,12 +79040,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 372,
+          "delay_count": 376,
           "avg_delay_min": 4.8,
-          "available_count": 235,
+          "available_count": 239,
           "empty_count": 8,
           "no_port_count": 129,
-          "available_rate": 63.2
+          "available_rate": 63.6
         }
       ],
       "route_summary": [
@@ -79064,12 +79064,12 @@
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 16264,
+          "delay_count": 16266,
           "avg_delay_min": 5.1,
           "available_rate": 73.0,
           "empty_rate": 5.3,
           "no_port_rate": 21.7,
-          "dest_eval_count": 13621,
+          "dest_eval_count": 13622,
           "dest_full_rate": 6.7,
           "dest_station_name": "鶴見駅西口"
         },
@@ -79160,12 +79160,12 @@
         {
           "route_id": "104",
           "route_name": "104系統",
-          "delay_count": 6133,
+          "delay_count": 6135,
           "avg_delay_min": 4.6,
           "available_rate": 72.1,
           "empty_rate": 5.9,
           "no_port_rate": 21.9,
-          "dest_eval_count": 5574,
+          "dest_eval_count": 5575,
           "dest_full_rate": 2.7,
           "dest_station_name": "鶴見駅西口"
         },
@@ -79413,7 +79413,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-03 23:15:30",
+        "updated_at_jst": "2026-12-03 23:30:34",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
