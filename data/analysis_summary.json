@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-04 02:15:29",
+    "updated_at_jst": "2026-12-04 02:30:33",
     "date_range": "2026-11-25 〜 2026-12-04",
     "total_snapshots": 587,
     "total_valid_delays": 298506,
@@ -24789,7 +24789,7 @@
       "no_port_count": 0,
       "empty_rate": 4.3,
       "no_port_rate": 0.0,
-      "nearest_port_dist_m": 51,
+      "nearest_port_dist_m": 87,
       "issue_type": "empty",
       "dest_eval_count": 0,
       "dest_full_rate": null,
@@ -26711,7 +26711,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-04 02:15:29",
+        "updated_at_jst": "2026-12-04 02:30:33",
         "date_range": "2026-11-25 〜 2026-12-04",
         "total_snapshots": 587,
         "total_valid_delays": 298506,
@@ -51500,7 +51500,7 @@
           "no_port_count": 0,
           "empty_rate": 4.3,
           "no_port_rate": 0.0,
-          "nearest_port_dist_m": 51,
+          "nearest_port_dist_m": 87,
           "issue_type": "empty",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -53422,7 +53422,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-04 02:15:29",
+        "updated_at_jst": "2026-12-04 02:30:33",
         "date_range": "2026-11-25 〜 2026-12-04",
         "total_snapshots": 445,
         "total_valid_delays": 243772,
@@ -77437,7 +77437,7 @@
           "no_port_count": 0,
           "empty_rate": 4.5,
           "no_port_rate": 0.0,
-          "nearest_port_dist_m": 51,
+          "nearest_port_dist_m": 87,
           "issue_type": "empty",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -79413,7 +79413,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-04 02:15:29",
+        "updated_at_jst": "2026-12-04 02:30:33",
         "date_range": "2026-11-28 〜 2026-11-29",
         "total_snapshots": 142,
         "total_valid_delays": 54734,
