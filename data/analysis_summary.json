@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-06 00:15:33",
+    "updated_at_jst": "2026-12-06 00:30:36",
     "date_range": "2026-11-25 〜 2026-12-06",
     "total_snapshots": 731,
     "total_valid_delays": 385761,
@@ -10360,6 +10360,24 @@
       "dest_station_name": "鶴見駅前"
     },
     {
+      "stop_id": "2611_01",
+      "stop_name": "浅間下",
+      "lat": 35.4650392,
+      "lon": 139.6129214,
+      "delay_count": 394,
+      "avg_delay_min": 5.5,
+      "available_count": 353,
+      "empty_count": 41,
+      "no_port_count": 0,
+      "empty_rate": 10.4,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 186,
+      "issue_type": "empty",
+      "dest_eval_count": 394,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "横浜駅西口"
+    },
+    {
       "stop_id": "5238_01",
       "stop_name": "平台（都筑区）",
       "lat": 35.5365956,
@@ -13834,6 +13852,24 @@
       "dest_station_name": "センター南駅"
     },
     {
+      "stop_id": "0826_02",
+      "stop_name": "岡野町",
+      "lat": 35.463837,
+      "lon": 139.6146472,
+      "delay_count": 712,
+      "avg_delay_min": 6.1,
+      "available_count": 690,
+      "empty_count": 22,
+      "no_port_count": 0,
+      "empty_rate": 3.1,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 69,
+      "issue_type": "empty",
+      "dest_eval_count": 48,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "横浜駅西口"
+    },
+    {
       "stop_id": "4201_02",
       "stop_name": "西菅田団地入口",
       "lat": 35.500507,
@@ -14228,24 +14264,6 @@
       "dest_eval_count": 129,
       "dest_full_rate": 13.2,
       "dest_station_name": "保土ケ谷駅東口"
-    },
-    {
-      "stop_id": "2611_01",
-      "stop_name": "浅間下",
-      "lat": 35.4650392,
-      "lon": 139.6129214,
-      "delay_count": 394,
-      "avg_delay_min": 5.5,
-      "available_count": 374,
-      "empty_count": 20,
-      "no_port_count": 0,
-      "empty_rate": 5.1,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 186,
-      "issue_type": "empty",
-      "dest_eval_count": 394,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "横浜駅西口"
     },
     {
       "stop_id": "1413_02",
@@ -16858,24 +16876,6 @@
       "dest_station_name": "横浜駅前"
     },
     {
-      "stop_id": "0826_02",
-      "stop_name": "岡野町",
-      "lat": 35.463837,
-      "lon": 139.6146472,
-      "delay_count": 712,
-      "avg_delay_min": 6.1,
-      "available_count": 700,
-      "empty_count": 12,
-      "no_port_count": 0,
-      "empty_rate": 1.7,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 69,
-      "issue_type": "empty",
-      "dest_eval_count": 48,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "横浜駅西口"
-    },
-    {
       "stop_id": "2406_01",
       "stop_name": "水道道",
       "lat": 35.4527214,
@@ -18890,6 +18890,24 @@
       "dest_eval_count": 0,
       "dest_full_rate": null,
       "dest_station_name": null
+    },
+    {
+      "stop_id": "2611_02",
+      "stop_name": "浅間下",
+      "lat": 35.4651203,
+      "lon": 139.6127703,
+      "delay_count": 46,
+      "avg_delay_min": 4.4,
+      "available_count": 38,
+      "empty_count": 8,
+      "no_port_count": 0,
+      "empty_rate": 17.4,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 200,
+      "issue_type": "empty",
+      "dest_eval_count": 46,
+      "dest_full_rate": 41.3,
+      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "7805_01",
@@ -21032,24 +21050,6 @@
       "dest_eval_count": 39,
       "dest_full_rate": 10.3,
       "dest_station_name": "中山駅前"
-    },
-    {
-      "stop_id": "2611_02",
-      "stop_name": "浅間下",
-      "lat": 35.4651203,
-      "lon": 139.6127703,
-      "delay_count": 46,
-      "avg_delay_min": 4.4,
-      "available_count": 41,
-      "empty_count": 5,
-      "no_port_count": 0,
-      "empty_rate": 10.9,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 200,
-      "issue_type": "empty",
-      "dest_eval_count": 46,
-      "dest_full_rate": 41.3,
-      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "0017_01",
@@ -23840,6 +23840,24 @@
       "dest_eval_count": 94,
       "dest_full_rate": 0.0,
       "dest_station_name": "伊勢佐木長者町駅前"
+    },
+    {
+      "stop_id": "0826_03",
+      "stop_name": "岡野町",
+      "lat": 35.4631889,
+      "lon": 139.6162897,
+      "delay_count": 76,
+      "avg_delay_min": 4.5,
+      "available_count": 74,
+      "empty_count": 2,
+      "no_port_count": 0,
+      "empty_rate": 2.6,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 85,
+      "issue_type": "empty",
+      "dest_eval_count": 76,
+      "dest_full_rate": 32.9,
+      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "1836_03",
@@ -26655,8 +26673,8 @@
       "hour": 6,
       "delay_count": 3897,
       "avg_delay_min": 4.1,
-      "available_count": 2775,
-      "empty_count": 94,
+      "available_count": 2773,
+      "empty_count": 96,
       "no_port_count": 1028,
       "available_rate": 71.2
     },
@@ -26664,8 +26682,8 @@
       "hour": 7,
       "delay_count": 15813,
       "avg_delay_min": 4.7,
-      "available_count": 9820,
-      "empty_count": 422,
+      "available_count": 9818,
+      "empty_count": 424,
       "no_port_count": 5571,
       "available_rate": 62.1
     },
@@ -26673,8 +26691,8 @@
       "hour": 8,
       "delay_count": 32396,
       "avg_delay_min": 5.4,
-      "available_count": 21672,
-      "empty_count": 1227,
+      "available_count": 21658,
+      "empty_count": 1241,
       "no_port_count": 9497,
       "available_rate": 66.9
     },
@@ -26682,8 +26700,8 @@
       "hour": 9,
       "delay_count": 22842,
       "avg_delay_min": 5.2,
-      "available_count": 16224,
-      "empty_count": 909,
+      "available_count": 16218,
+      "empty_count": 915,
       "no_port_count": 5709,
       "available_rate": 71.0
     },
@@ -26691,8 +26709,8 @@
       "hour": 10,
       "delay_count": 24102,
       "avg_delay_min": 5.1,
-      "available_count": 17522,
-      "empty_count": 1094,
+      "available_count": 17514,
+      "empty_count": 1102,
       "no_port_count": 5486,
       "available_rate": 72.7
     },
@@ -26709,8 +26727,8 @@
       "hour": 12,
       "delay_count": 25380,
       "avg_delay_min": 5.0,
-      "available_count": 18092,
-      "empty_count": 1218,
+      "available_count": 18090,
+      "empty_count": 1220,
       "no_port_count": 6070,
       "available_rate": 71.3
     },
@@ -26718,8 +26736,8 @@
       "hour": 13,
       "delay_count": 23517,
       "avg_delay_min": 5.1,
-      "available_count": 16778,
-      "empty_count": 1146,
+      "available_count": 16776,
+      "empty_count": 1148,
       "no_port_count": 5593,
       "available_rate": 71.3
     },
@@ -27108,8 +27126,8 @@
       "route_name": "050系統",
       "delay_count": 4526,
       "avg_delay_min": 5.2,
-      "available_rate": 80.6,
-      "empty_rate": 8.5,
+      "available_rate": 80.3,
+      "empty_rate": 8.7,
       "no_port_rate": 11.0,
       "dest_eval_count": 2207,
       "dest_full_rate": 0.1,
@@ -27179,7 +27197,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-06 00:15:33",
+        "updated_at_jst": "2026-12-06 00:30:36",
         "date_range": "2026-11-25 〜 2026-12-06",
         "total_snapshots": 731,
         "total_valid_delays": 385761,
@@ -37539,6 +37557,24 @@
           "dest_station_name": "鶴見駅前"
         },
         {
+          "stop_id": "2611_01",
+          "stop_name": "浅間下",
+          "lat": 35.4650392,
+          "lon": 139.6129214,
+          "delay_count": 394,
+          "avg_delay_min": 5.5,
+          "available_count": 353,
+          "empty_count": 41,
+          "no_port_count": 0,
+          "empty_rate": 10.4,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 186,
+          "issue_type": "empty",
+          "dest_eval_count": 394,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
+        },
+        {
           "stop_id": "5238_01",
           "stop_name": "平台（都筑区）",
           "lat": 35.5365956,
@@ -41013,6 +41049,24 @@
           "dest_station_name": "センター南駅"
         },
         {
+          "stop_id": "0826_02",
+          "stop_name": "岡野町",
+          "lat": 35.463837,
+          "lon": 139.6146472,
+          "delay_count": 712,
+          "avg_delay_min": 6.1,
+          "available_count": 690,
+          "empty_count": 22,
+          "no_port_count": 0,
+          "empty_rate": 3.1,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 69,
+          "issue_type": "empty",
+          "dest_eval_count": 48,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
+        },
+        {
           "stop_id": "4201_02",
           "stop_name": "西菅田団地入口",
           "lat": 35.500507,
@@ -41407,24 +41461,6 @@
           "dest_eval_count": 129,
           "dest_full_rate": 13.2,
           "dest_station_name": "保土ケ谷駅東口"
-        },
-        {
-          "stop_id": "2611_01",
-          "stop_name": "浅間下",
-          "lat": 35.4650392,
-          "lon": 139.6129214,
-          "delay_count": 394,
-          "avg_delay_min": 5.5,
-          "available_count": 374,
-          "empty_count": 20,
-          "no_port_count": 0,
-          "empty_rate": 5.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 186,
-          "issue_type": "empty",
-          "dest_eval_count": 394,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅西口"
         },
         {
           "stop_id": "1413_02",
@@ -44037,24 +44073,6 @@
           "dest_station_name": "横浜駅前"
         },
         {
-          "stop_id": "0826_02",
-          "stop_name": "岡野町",
-          "lat": 35.463837,
-          "lon": 139.6146472,
-          "delay_count": 712,
-          "avg_delay_min": 6.1,
-          "available_count": 700,
-          "empty_count": 12,
-          "no_port_count": 0,
-          "empty_rate": 1.7,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 69,
-          "issue_type": "empty",
-          "dest_eval_count": 48,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅西口"
-        },
-        {
           "stop_id": "2406_01",
           "stop_name": "水道道",
           "lat": 35.4527214,
@@ -46069,6 +46087,24 @@
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
+        },
+        {
+          "stop_id": "2611_02",
+          "stop_name": "浅間下",
+          "lat": 35.4651203,
+          "lon": 139.6127703,
+          "delay_count": 46,
+          "avg_delay_min": 4.4,
+          "available_count": 38,
+          "empty_count": 8,
+          "no_port_count": 0,
+          "empty_rate": 17.4,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 200,
+          "issue_type": "empty",
+          "dest_eval_count": 46,
+          "dest_full_rate": 41.3,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "7805_01",
@@ -48211,24 +48247,6 @@
           "dest_eval_count": 39,
           "dest_full_rate": 10.3,
           "dest_station_name": "中山駅前"
-        },
-        {
-          "stop_id": "2611_02",
-          "stop_name": "浅間下",
-          "lat": 35.4651203,
-          "lon": 139.6127703,
-          "delay_count": 46,
-          "avg_delay_min": 4.4,
-          "available_count": 41,
-          "empty_count": 5,
-          "no_port_count": 0,
-          "empty_rate": 10.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 200,
-          "issue_type": "empty",
-          "dest_eval_count": 46,
-          "dest_full_rate": 41.3,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "0017_01",
@@ -51019,6 +51037,24 @@
           "dest_eval_count": 94,
           "dest_full_rate": 0.0,
           "dest_station_name": "伊勢佐木長者町駅前"
+        },
+        {
+          "stop_id": "0826_03",
+          "stop_name": "岡野町",
+          "lat": 35.4631889,
+          "lon": 139.6162897,
+          "delay_count": 76,
+          "avg_delay_min": 4.5,
+          "available_count": 74,
+          "empty_count": 2,
+          "no_port_count": 0,
+          "empty_rate": 2.6,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 85,
+          "issue_type": "empty",
+          "dest_eval_count": 76,
+          "dest_full_rate": 32.9,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "1836_03",
@@ -53834,8 +53870,8 @@
           "hour": 6,
           "delay_count": 3897,
           "avg_delay_min": 4.1,
-          "available_count": 2775,
-          "empty_count": 94,
+          "available_count": 2773,
+          "empty_count": 96,
           "no_port_count": 1028,
           "available_rate": 71.2
         },
@@ -53843,8 +53879,8 @@
           "hour": 7,
           "delay_count": 15813,
           "avg_delay_min": 4.7,
-          "available_count": 9820,
-          "empty_count": 422,
+          "available_count": 9818,
+          "empty_count": 424,
           "no_port_count": 5571,
           "available_rate": 62.1
         },
@@ -53852,8 +53888,8 @@
           "hour": 8,
           "delay_count": 32396,
           "avg_delay_min": 5.4,
-          "available_count": 21672,
-          "empty_count": 1227,
+          "available_count": 21658,
+          "empty_count": 1241,
           "no_port_count": 9497,
           "available_rate": 66.9
         },
@@ -53861,8 +53897,8 @@
           "hour": 9,
           "delay_count": 22842,
           "avg_delay_min": 5.2,
-          "available_count": 16224,
-          "empty_count": 909,
+          "available_count": 16218,
+          "empty_count": 915,
           "no_port_count": 5709,
           "available_rate": 71.0
         },
@@ -53870,8 +53906,8 @@
           "hour": 10,
           "delay_count": 24102,
           "avg_delay_min": 5.1,
-          "available_count": 17522,
-          "empty_count": 1094,
+          "available_count": 17514,
+          "empty_count": 1102,
           "no_port_count": 5486,
           "available_rate": 72.7
         },
@@ -53888,8 +53924,8 @@
           "hour": 12,
           "delay_count": 25380,
           "avg_delay_min": 5.0,
-          "available_count": 18092,
-          "empty_count": 1218,
+          "available_count": 18090,
+          "empty_count": 1220,
           "no_port_count": 6070,
           "available_rate": 71.3
         },
@@ -53897,8 +53933,8 @@
           "hour": 13,
           "delay_count": 23517,
           "avg_delay_min": 5.1,
-          "available_count": 16778,
-          "empty_count": 1146,
+          "available_count": 16776,
+          "empty_count": 1148,
           "no_port_count": 5593,
           "available_rate": 71.3
         },
@@ -54287,8 +54323,8 @@
           "route_name": "050系統",
           "delay_count": 4526,
           "avg_delay_min": 5.2,
-          "available_rate": 80.6,
-          "empty_rate": 8.5,
+          "available_rate": 80.3,
+          "empty_rate": 8.7,
           "no_port_rate": 11.0,
           "dest_eval_count": 2207,
           "dest_full_rate": 0.1,
@@ -54358,7 +54394,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-06 00:15:33",
+        "updated_at_jst": "2026-12-06 00:30:36",
         "date_range": "2026-11-25 〜 2026-12-04",
         "total_snapshots": 517,
         "total_valid_delays": 290319,
@@ -65564,6 +65600,24 @@
           "dest_station_name": "大口駅前"
         },
         {
+          "stop_id": "2611_01",
+          "stop_name": "浅間下",
+          "lat": 35.4650392,
+          "lon": 139.6129214,
+          "delay_count": 306,
+          "avg_delay_min": 5.3,
+          "available_count": 279,
+          "empty_count": 27,
+          "no_port_count": 0,
+          "empty_rate": 8.8,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 186,
+          "issue_type": "empty",
+          "dest_eval_count": 306,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
+        },
+        {
           "stop_id": "5813_04",
           "stop_name": "法隆寺前",
           "lat": 35.5076434,
@@ -67310,24 +67364,6 @@
           "dest_station_name": "横浜駅西口"
         },
         {
-          "stop_id": "2611_01",
-          "stop_name": "浅間下",
-          "lat": 35.4650392,
-          "lon": 139.6129214,
-          "delay_count": 306,
-          "avg_delay_min": 5.3,
-          "available_count": 286,
-          "empty_count": 20,
-          "no_port_count": 0,
-          "empty_rate": 6.5,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 186,
-          "issue_type": "empty",
-          "dest_eval_count": 306,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅西口"
-        },
-        {
           "stop_id": "1413_02",
           "stop_name": "栗田谷",
           "lat": 35.4793109,
@@ -67848,6 +67884,24 @@
           "dest_eval_count": 19,
           "dest_full_rate": 0.0,
           "dest_station_name": "新杉田駅前"
+        },
+        {
+          "stop_id": "0826_02",
+          "stop_name": "岡野町",
+          "lat": 35.463837,
+          "lon": 139.6146472,
+          "delay_count": 516,
+          "avg_delay_min": 5.9,
+          "available_count": 498,
+          "empty_count": 18,
+          "no_port_count": 0,
+          "empty_rate": 3.5,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 69,
+          "issue_type": "empty",
+          "dest_eval_count": 38,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
         },
         {
           "stop_id": "1818_02",
@@ -70206,24 +70260,6 @@
           "dest_eval_count": 12,
           "dest_full_rate": 0.0,
           "dest_station_name": "新杉田駅前"
-        },
-        {
-          "stop_id": "0826_02",
-          "stop_name": "岡野町",
-          "lat": 35.463837,
-          "lon": 139.6146472,
-          "delay_count": 516,
-          "avg_delay_min": 5.9,
-          "available_count": 505,
-          "empty_count": 11,
-          "no_port_count": 0,
-          "empty_rate": 2.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 69,
-          "issue_type": "empty",
-          "dest_eval_count": 38,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅西口"
         },
         {
           "stop_id": "3018_03",
@@ -78722,6 +78758,24 @@
           "dest_station_name": "鶴見駅西口"
         },
         {
+          "stop_id": "0826_03",
+          "stop_name": "岡野町",
+          "lat": 35.4631889,
+          "lon": 139.6162897,
+          "delay_count": 49,
+          "avg_delay_min": 4.5,
+          "available_count": 48,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 2.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 85,
+          "issue_type": "empty",
+          "dest_eval_count": 49,
+          "dest_full_rate": 42.9,
+          "dest_station_name": "根岸駅前"
+        },
+        {
           "stop_id": "1033_02",
           "stop_name": "金井",
           "lat": 35.3820936,
@@ -80266,8 +80320,8 @@
           "hour": 7,
           "delay_count": 14337,
           "avg_delay_min": 4.7,
-          "available_count": 8699,
-          "empty_count": 396,
+          "available_count": 8698,
+          "empty_count": 397,
           "no_port_count": 5242,
           "available_rate": 60.7
         },
@@ -80275,17 +80329,17 @@
           "hour": 8,
           "delay_count": 29110,
           "avg_delay_min": 5.5,
-          "available_count": 19319,
-          "empty_count": 1136,
+          "available_count": 19308,
+          "empty_count": 1147,
           "no_port_count": 8655,
-          "available_rate": 66.4
+          "available_rate": 66.3
         },
         {
           "hour": 9,
           "delay_count": 18222,
           "avg_delay_min": 5.3,
-          "available_count": 12689,
-          "empty_count": 784,
+          "available_count": 12686,
+          "empty_count": 787,
           "no_port_count": 4749,
           "available_rate": 69.6
         },
@@ -80698,8 +80752,8 @@
           "route_name": "050系統",
           "delay_count": 3465,
           "avg_delay_min": 5.2,
-          "available_rate": 79.4,
-          "empty_rate": 9.8,
+          "available_rate": 79.3,
+          "empty_rate": 10.0,
           "no_port_rate": 10.7,
           "dest_eval_count": 1683,
           "dest_full_rate": 0.0,
@@ -80781,12 +80835,12 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-06 00:15:33",
+        "updated_at_jst": "2026-12-06 00:30:36",
         "date_range": "2026-11-28 〜 2026-12-06",
         "total_snapshots": 214,
         "total_valid_delays": 95442,
         "overall_available_rate": 73.2,
-        "overall_empty_rate": 3.4,
+        "overall_empty_rate": 3.5,
         "overall_no_port_rate": 23.4
       },
       "problem_stops": [
@@ -87991,6 +88045,24 @@
           "dest_station_name": "鶴見駅西口"
         },
         {
+          "stop_id": "2611_01",
+          "stop_name": "浅間下",
+          "lat": 35.4650392,
+          "lon": 139.6129214,
+          "delay_count": 88,
+          "avg_delay_min": 6.1,
+          "available_count": 74,
+          "empty_count": 14,
+          "no_port_count": 0,
+          "empty_rate": 15.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 186,
+          "issue_type": "empty",
+          "dest_eval_count": 88,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
+        },
+        {
           "stop_id": "3609_02",
           "stop_name": "天神前",
           "lat": 35.4179564,
@@ -93679,6 +93751,24 @@
           "dest_station_name": "新横浜駅前"
         },
         {
+          "stop_id": "0826_02",
+          "stop_name": "岡野町",
+          "lat": 35.463837,
+          "lon": 139.6146472,
+          "delay_count": 196,
+          "avg_delay_min": 6.3,
+          "available_count": 192,
+          "empty_count": 4,
+          "no_port_count": 0,
+          "empty_rate": 2.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 69,
+          "issue_type": "empty",
+          "dest_eval_count": 10,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "横浜駅西口"
+        },
+        {
           "stop_id": "1013_01",
           "stop_name": "片倉町",
           "lat": 35.4897436,
@@ -94757,6 +94847,24 @@
           "dest_eval_count": 1,
           "dest_full_rate": 0.0,
           "dest_station_name": "中山駅北口"
+        },
+        {
+          "stop_id": "2611_02",
+          "stop_name": "浅間下",
+          "lat": 35.4651203,
+          "lon": 139.6127703,
+          "delay_count": 17,
+          "avg_delay_min": 4.5,
+          "available_count": 14,
+          "empty_count": 3,
+          "no_port_count": 0,
+          "empty_rate": 17.6,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 200,
+          "issue_type": "empty",
+          "dest_eval_count": 17,
+          "dest_full_rate": 23.5,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "1821_02",
@@ -97549,24 +97657,6 @@
           "dest_station_name": "西谷駅前"
         },
         {
-          "stop_id": "0826_02",
-          "stop_name": "岡野町",
-          "lat": 35.463837,
-          "lon": 139.6146472,
-          "delay_count": 196,
-          "avg_delay_min": 6.3,
-          "available_count": 195,
-          "empty_count": 1,
-          "no_port_count": 0,
-          "empty_rate": 0.5,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 69,
-          "issue_type": "empty",
-          "dest_eval_count": 10,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅西口"
-        },
-        {
           "stop_id": "7822_01",
           "stop_name": "横浜女子短期大学前",
           "lat": 35.371022,
@@ -97763,6 +97853,24 @@
           "dest_eval_count": 12,
           "dest_full_rate": 50.0,
           "dest_station_name": "鴨居駅前"
+        },
+        {
+          "stop_id": "0826_03",
+          "stop_name": "岡野町",
+          "lat": 35.4631889,
+          "lon": 139.6162897,
+          "delay_count": 27,
+          "avg_delay_min": 4.5,
+          "available_count": 26,
+          "empty_count": 1,
+          "no_port_count": 0,
+          "empty_rate": 3.7,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 85,
+          "issue_type": "empty",
+          "dest_eval_count": 27,
+          "dest_full_rate": 14.8,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "2239_02",
@@ -99498,17 +99606,17 @@
           "hour": 6,
           "delay_count": 861,
           "avg_delay_min": 4.3,
-          "available_count": 643,
-          "empty_count": 26,
+          "available_count": 641,
+          "empty_count": 28,
           "no_port_count": 192,
-          "available_rate": 74.7
+          "available_rate": 74.4
         },
         {
           "hour": 7,
           "delay_count": 1476,
           "avg_delay_min": 4.7,
-          "available_count": 1121,
-          "empty_count": 26,
+          "available_count": 1120,
+          "empty_count": 27,
           "no_port_count": 329,
           "available_rate": 75.9
         },
@@ -99516,17 +99624,17 @@
           "hour": 8,
           "delay_count": 3286,
           "avg_delay_min": 4.4,
-          "available_count": 2353,
-          "empty_count": 91,
+          "available_count": 2350,
+          "empty_count": 94,
           "no_port_count": 842,
-          "available_rate": 71.6
+          "available_rate": 71.5
         },
         {
           "hour": 9,
           "delay_count": 4620,
           "avg_delay_min": 4.7,
-          "available_count": 3535,
-          "empty_count": 125,
+          "available_count": 3532,
+          "empty_count": 128,
           "no_port_count": 960,
           "available_rate": 76.5
         },
@@ -99534,10 +99642,10 @@
           "hour": 10,
           "delay_count": 6903,
           "avg_delay_min": 5.0,
-          "available_count": 5140,
-          "empty_count": 152,
+          "available_count": 5132,
+          "empty_count": 160,
           "no_port_count": 1611,
-          "available_rate": 74.5
+          "available_rate": 74.3
         },
         {
           "hour": 11,
@@ -99552,8 +99660,8 @@
           "hour": 12,
           "delay_count": 8457,
           "avg_delay_min": 5.2,
-          "available_count": 6210,
-          "empty_count": 316,
+          "available_count": 6208,
+          "empty_count": 318,
           "no_port_count": 1931,
           "available_rate": 73.4
         },
@@ -99561,8 +99669,8 @@
           "hour": 13,
           "delay_count": 8685,
           "avg_delay_min": 5.5,
-          "available_count": 6358,
-          "empty_count": 338,
+          "available_count": 6356,
+          "empty_count": 340,
           "no_port_count": 1989,
           "available_rate": 73.2
         },
@@ -99687,8 +99795,8 @@
           "route_name": "101系統",
           "delay_count": 6331,
           "avg_delay_min": 6.0,
-          "available_rate": 84.8,
-          "empty_rate": 5.5,
+          "available_rate": 84.7,
+          "empty_rate": 5.6,
           "no_port_rate": 9.7,
           "dest_eval_count": 3902,
           "dest_full_rate": 21.7,
@@ -99927,8 +100035,8 @@
           "route_name": "050系統",
           "delay_count": 1061,
           "avg_delay_min": 5.0,
-          "available_rate": 84.4,
-          "empty_rate": 4.0,
+          "available_rate": 83.6,
+          "empty_rate": 4.7,
           "no_port_rate": 11.7,
           "dest_eval_count": 524,
           "dest_full_rate": 0.4,
