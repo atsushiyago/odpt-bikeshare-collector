@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-07 01:45:38",
+    "updated_at_jst": "2026-12-07 02:00:37",
     "date_range": "2026-11-25 〜 2026-12-07",
     "total_snapshots": 798,
     "total_valid_delays": 404789,
@@ -11386,24 +11386,6 @@
       "dest_station_name": "鴨居駅前"
     },
     {
-      "stop_id": "0215_02",
-      "stop_name": "石川町５丁目",
-      "lat": 35.4366906,
-      "lon": 139.6377611,
-      "delay_count": 179,
-      "avg_delay_min": 4.7,
-      "available_count": 144,
-      "empty_count": 35,
-      "no_port_count": 0,
-      "empty_rate": 19.6,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 67,
-      "issue_type": "empty",
-      "dest_eval_count": 18,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "根岸駅前"
-    },
-    {
       "stop_id": "3013_01",
       "stop_name": "大黒町通",
       "lat": 35.4852386,
@@ -11852,6 +11834,24 @@
       "dest_eval_count": 422,
       "dest_full_rate": 5.5,
       "dest_station_name": "鴨居駅前"
+    },
+    {
+      "stop_id": "0215_02",
+      "stop_name": "石川町５丁目",
+      "lat": 35.4366906,
+      "lon": 139.6377611,
+      "delay_count": 179,
+      "avg_delay_min": 4.7,
+      "available_count": 147,
+      "empty_count": 32,
+      "no_port_count": 0,
+      "empty_rate": 17.9,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 67,
+      "issue_type": "empty",
+      "dest_eval_count": 18,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "1035_02",
@@ -25653,7 +25653,7 @@
       "no_port_count": 0,
       "empty_rate": 2.9,
       "no_port_rate": 0.0,
-      "nearest_port_dist_m": 87,
+      "nearest_port_dist_m": 51,
       "issue_type": "empty",
       "dest_eval_count": 0,
       "dest_full_rate": null,
@@ -26952,8 +26952,8 @@
       "hour": 11,
       "delay_count": 26832,
       "avg_delay_min": 5.1,
-      "available_count": 19528,
-      "empty_count": 1307,
+      "available_count": 19530,
+      "empty_count": 1305,
       "no_port_count": 5997,
       "available_rate": 72.8
     },
@@ -26961,8 +26961,8 @@
       "hour": 12,
       "delay_count": 26979,
       "avg_delay_min": 5.0,
-      "available_count": 19323,
-      "empty_count": 1248,
+      "available_count": 19324,
+      "empty_count": 1247,
       "no_port_count": 6408,
       "available_rate": 71.6
     },
@@ -27276,7 +27276,7 @@
       "route_name": "103系統",
       "delay_count": 6997,
       "avg_delay_min": 4.8,
-      "available_rate": 82.4,
+      "available_rate": 82.5,
       "empty_rate": 5.9,
       "no_port_rate": 11.6,
       "dest_eval_count": 3602,
@@ -27431,7 +27431,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-07 01:45:38",
+        "updated_at_jst": "2026-12-07 02:00:37",
         "date_range": "2026-11-25 〜 2026-12-07",
         "total_snapshots": 798,
         "total_valid_delays": 404789,
@@ -38817,24 +38817,6 @@
           "dest_station_name": "鴨居駅前"
         },
         {
-          "stop_id": "0215_02",
-          "stop_name": "石川町５丁目",
-          "lat": 35.4366906,
-          "lon": 139.6377611,
-          "delay_count": 179,
-          "avg_delay_min": 4.7,
-          "available_count": 144,
-          "empty_count": 35,
-          "no_port_count": 0,
-          "empty_rate": 19.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 67,
-          "issue_type": "empty",
-          "dest_eval_count": 18,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "3013_01",
           "stop_name": "大黒町通",
           "lat": 35.4852386,
@@ -39283,6 +39265,24 @@
           "dest_eval_count": 422,
           "dest_full_rate": 5.5,
           "dest_station_name": "鴨居駅前"
+        },
+        {
+          "stop_id": "0215_02",
+          "stop_name": "石川町５丁目",
+          "lat": 35.4366906,
+          "lon": 139.6377611,
+          "delay_count": 179,
+          "avg_delay_min": 4.7,
+          "available_count": 147,
+          "empty_count": 32,
+          "no_port_count": 0,
+          "empty_rate": 17.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 67,
+          "issue_type": "empty",
+          "dest_eval_count": 18,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "1035_02",
@@ -53084,7 +53084,7 @@
           "no_port_count": 0,
           "empty_rate": 2.9,
           "no_port_rate": 0.0,
-          "nearest_port_dist_m": 87,
+          "nearest_port_dist_m": 51,
           "issue_type": "empty",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -54383,8 +54383,8 @@
           "hour": 11,
           "delay_count": 26832,
           "avg_delay_min": 5.1,
-          "available_count": 19528,
-          "empty_count": 1307,
+          "available_count": 19530,
+          "empty_count": 1305,
           "no_port_count": 5997,
           "available_rate": 72.8
         },
@@ -54392,8 +54392,8 @@
           "hour": 12,
           "delay_count": 26979,
           "avg_delay_min": 5.0,
-          "available_count": 19323,
-          "empty_count": 1248,
+          "available_count": 19324,
+          "empty_count": 1247,
           "no_port_count": 6408,
           "available_rate": 71.6
         },
@@ -54707,7 +54707,7 @@
           "route_name": "103系統",
           "delay_count": 6997,
           "avg_delay_min": 4.8,
-          "available_rate": 82.4,
+          "available_rate": 82.5,
           "empty_rate": 5.9,
           "no_port_rate": 11.6,
           "dest_eval_count": 3602,
@@ -54862,7 +54862,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-07 01:45:38",
+        "updated_at_jst": "2026-12-07 02:00:37",
         "date_range": "2026-11-25 〜 2026-12-07",
         "total_snapshots": 517,
         "total_valid_delays": 290319,
@@ -64592,24 +64592,6 @@
           "dest_station_name": "鴨居駅前"
         },
         {
-          "stop_id": "0215_02",
-          "stop_name": "石川町５丁目",
-          "lat": 35.4366906,
-          "lon": 139.6377611,
-          "delay_count": 115,
-          "avg_delay_min": 4.6,
-          "available_count": 80,
-          "empty_count": 35,
-          "no_port_count": 0,
-          "empty_rate": 30.4,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 67,
-          "issue_type": "empty",
-          "dest_eval_count": 11,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "1209_02",
           "stop_name": "岸根谷戸",
           "lat": 35.49887,
@@ -65220,6 +65202,24 @@
           "dest_eval_count": 254,
           "dest_full_rate": 2.8,
           "dest_station_name": "鴨居駅前"
+        },
+        {
+          "stop_id": "0215_02",
+          "stop_name": "石川町５丁目",
+          "lat": 35.4366906,
+          "lon": 139.6377611,
+          "delay_count": 115,
+          "avg_delay_min": 4.6,
+          "available_count": 83,
+          "empty_count": 32,
+          "no_port_count": 0,
+          "empty_rate": 27.8,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 67,
+          "issue_type": "empty",
+          "dest_eval_count": 11,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "1204_02",
@@ -79417,7 +79417,7 @@
           "no_port_count": 0,
           "empty_rate": 3.2,
           "no_port_rate": 0.0,
-          "nearest_port_dist_m": 87,
+          "nearest_port_dist_m": 51,
           "issue_type": "empty",
           "dest_eval_count": 0,
           "dest_full_rate": null,
@@ -80806,8 +80806,8 @@
           "hour": 11,
           "delay_count": 17800,
           "avg_delay_min": 5.1,
-          "available_count": 12685,
-          "empty_count": 1038,
+          "available_count": 12687,
+          "empty_count": 1036,
           "no_port_count": 4077,
           "available_rate": 71.3
         },
@@ -80815,8 +80815,8 @@
           "hour": 12,
           "delay_count": 16923,
           "avg_delay_min": 5.0,
-          "available_count": 11881,
-          "empty_count": 903,
+          "available_count": 11882,
+          "empty_count": 902,
           "no_port_count": 4139,
           "available_rate": 70.2
         },
@@ -81118,8 +81118,8 @@
           "route_name": "103系統",
           "delay_count": 4840,
           "avg_delay_min": 4.8,
-          "available_rate": 80.9,
-          "empty_rate": 7.3,
+          "available_rate": 81.0,
+          "empty_rate": 7.2,
           "no_port_rate": 11.8,
           "dest_eval_count": 2506,
           "dest_full_rate": 0.0,
@@ -81285,7 +81285,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-07 01:45:38",
+        "updated_at_jst": "2026-12-07 02:00:37",
         "date_range": "2026-11-28 〜 2026-12-06",
         "total_snapshots": 281,
         "total_valid_delays": 114470,
