@@ -25,7 +25,7 @@
     "name": "K1-28.鵜の木特別出張所",
     "lat": 35.574886,
     "lon": 139.685122,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "10476",
@@ -46,7 +46,7 @@
     "name": "K1-47.NTT雪ヶ谷ビル",
     "lat": 35.598601,
     "lon": 139.684747,
-    "capacity": 10
+    "capacity": 11
   },
   {
     "station_id": "10605",
@@ -105,25 +105,18 @@
     "capacity": 0
   },
   {
-    "station_id": "1077",
-    "name": "【S-001】瀬谷駅北口駐輪場",
-    "lat": 35.47044,
-    "lon": 139.480976,
-    "capacity": 8
-  },
-  {
     "station_id": "1078",
     "name": "KG-003.三ツ沢上町駅駐輪場",
     "lat": 35.476324,
     "lon": 139.60171,
-    "capacity": 5
+    "capacity": 4
   },
   {
     "station_id": "1079",
     "name": "136.GRC 横浜ベイリサーチパーク",
     "lat": 35.481445,
     "lon": 139.64434,
-    "capacity": 7
+    "capacity": 6
   },
   {
     "station_id": "10987",
@@ -228,7 +221,7 @@
     "name": "H-007.イオン天王町ショッピングセンター",
     "lat": 35.458237,
     "lon": 139.600342,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "1291",
@@ -438,7 +431,7 @@
     "name": "148.セブン-イレブン京急ST戸部店",
     "lat": 35.457443,
     "lon": 139.61921,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "1714",
@@ -536,7 +529,7 @@
     "name": "153.キリン園",
     "lat": 35.435101,
     "lon": 139.653245,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "1958",
@@ -550,14 +543,14 @@
     "name": "155.千歳公園",
     "lat": 35.437421,
     "lon": 139.633259,
-    "capacity": 7
+    "capacity": 8
   },
   {
     "station_id": "1960",
     "name": "156.羽衣街庭",
     "lat": 35.443062,
     "lon": 139.632781,
-    "capacity": 25
+    "capacity": 24
   },
   {
     "station_id": "1961",
@@ -627,7 +620,7 @@
     "name": "001.関内駅",
     "lat": 35.444105,
     "lon": 139.636138,
-    "capacity": 26
+    "capacity": 28
   },
   {
     "station_id": "2001",
@@ -641,7 +634,7 @@
     "name": "003.桜木町駅駐輪場",
     "lat": 35.449408,
     "lon": 139.632103,
-    "capacity": 21
+    "capacity": 20
   },
   {
     "station_id": "2003",
@@ -676,14 +669,14 @@
     "name": "010.横浜赤レンガ倉庫",
     "lat": 35.453626,
     "lon": 139.642432,
-    "capacity": 29
+    "capacity": 30
   },
   {
     "station_id": "201",
     "name": "K1-102.上池台四丁目公園",
     "lat": 35.595119,
     "lon": 139.6996,
-    "capacity": 7
+    "capacity": 6
   },
   {
     "station_id": "2010",
@@ -711,14 +704,14 @@
     "name": "019.りそな銀行",
     "lat": 35.44666,
     "lon": 139.635458,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "2017",
     "name": "020.美術の広場前",
     "lat": 35.456437,
     "lon": 139.631672,
-    "capacity": 23
+    "capacity": 22
   },
   {
     "station_id": "2018",
@@ -746,14 +739,14 @@
     "name": "027.アミティ横浜",
     "lat": 35.468955,
     "lon": 139.632614,
-    "capacity": 7
+    "capacity": 6
   },
   {
     "station_id": "2023",
     "name": "028.横浜ワールドポーターズ",
     "lat": 35.453891,
     "lon": 139.6383,
-    "capacity": 12
+    "capacity": 10
   },
   {
     "station_id": "2024",
@@ -767,7 +760,7 @@
     "name": "030.クイーンズパーク",
     "lat": 35.456143,
     "lon": 139.634437,
-    "capacity": 16
+    "capacity": 17
   },
   {
     "station_id": "2026",
@@ -795,14 +788,14 @@
     "name": "035.KDX横浜みなとみらいタワー",
     "lat": 35.455912,
     "lon": 139.629498,
-    "capacity": 22
+    "capacity": 21
   },
   {
     "station_id": "2030",
     "name": "036.紅葉坂下",
     "lat": 35.452491,
     "lon": 139.629408,
-    "capacity": 30
+    "capacity": 36
   },
   {
     "station_id": "2031",
@@ -844,14 +837,14 @@
     "name": "044.高島中央公園",
     "lat": 35.462117,
     "lon": 139.629987,
-    "capacity": 24
+    "capacity": 23
   },
   {
     "station_id": "2038",
     "name": "069.横浜野村ビル",
     "lat": 35.459342,
     "lon": 139.627792,
-    "capacity": 9
+    "capacity": 8
   },
   {
     "station_id": "2040",
@@ -886,21 +879,21 @@
     "name": "052.伊勢佐木長者町駅駐輪場",
     "lat": 35.440582,
     "lon": 139.632243,
-    "capacity": 8
+    "capacity": 7
   },
   {
     "station_id": "2046",
     "name": "055.マリン&ウォークヨコハマ",
     "lat": 35.454987,
     "lon": 139.641577,
-    "capacity": 6
+    "capacity": 5
   },
   {
     "station_id": "2047",
     "name": "056.開港広場公園",
     "lat": 35.447165,
     "lon": 139.644265,
-    "capacity": 46
+    "capacity": 47
   },
   {
     "station_id": "2048",
@@ -935,7 +928,7 @@
     "name": "061.三菱重工ポートサイドビル−２",
     "lat": 35.468179,
     "lon": 139.631114,
-    "capacity": 13
+    "capacity": 14
   },
   {
     "station_id": "2053",
@@ -977,14 +970,14 @@
     "name": "096.SPORTIVO横浜元町（スポルティーヴォ横浜元町）",
     "lat": 35.43817,
     "lon": 139.661251,
-    "capacity": 40
+    "capacity": 43
   },
   {
     "station_id": "2060",
     "name": "071.D-Parking 横浜中華街第1",
     "lat": 35.441812,
     "lon": 139.643342,
-    "capacity": 7
+    "capacity": 8
   },
   {
     "station_id": "2061",
@@ -1019,7 +1012,7 @@
     "name": "076.高島交番横",
     "lat": 35.459558,
     "lon": 139.623183,
-    "capacity": 8
+    "capacity": 7
   },
   {
     "station_id": "2066",
@@ -1033,7 +1026,7 @@
     "name": "116.横浜駅西口第２駐車場",
     "lat": 35.468406,
     "lon": 139.619251,
-    "capacity": 3
+    "capacity": 2
   },
   {
     "station_id": "2068",
@@ -1047,28 +1040,28 @@
     "name": "081.西区役所",
     "lat": 35.453819,
     "lon": 139.616845,
-    "capacity": 31
+    "capacity": 33
   },
   {
     "station_id": "2071",
     "name": "082.掃部山公園",
     "lat": 35.453037,
     "lon": 139.625986,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "2072",
     "name": "086.HOMMOKU BASE",
     "lat": 35.431584,
     "lon": 139.658211,
-    "capacity": 1
+    "capacity": 0
   },
   {
     "station_id": "2073",
     "name": "084.美濃屋あられ製造本舗",
     "lat": 35.433045,
     "lon": 139.663724,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "2074",
@@ -1096,7 +1089,7 @@
     "name": "089.イオン本牧店前",
     "lat": 35.425196,
     "lon": 139.666541,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "2078",
@@ -1145,7 +1138,7 @@
     "name": "097.BeGood西戸部",
     "lat": 35.45211,
     "lon": 139.6193,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "2087",
@@ -1173,7 +1166,7 @@
     "name": "104.カップヌードルミュージアムパーク",
     "lat": 35.455152,
     "lon": 139.640658,
-    "capacity": 73
+    "capacity": 75
   },
   {
     "station_id": "2093",
@@ -1187,7 +1180,7 @@
     "name": "108.横浜北仲ノット",
     "lat": 35.45129,
     "lon": 139.63549,
-    "capacity": 13
+    "capacity": 12
   },
   {
     "station_id": "2095",
@@ -1201,7 +1194,7 @@
     "name": "112.横浜スカイビル前-2",
     "lat": 35.464396,
     "lon": 139.62415,
-    "capacity": 7
+    "capacity": 6
   },
   {
     "station_id": "2099",
@@ -1229,7 +1222,7 @@
     "name": "120.アソビル",
     "lat": 35.463607,
     "lon": 139.622196,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "2114",
@@ -1439,7 +1432,7 @@
     "name": "169.みなと赤十字病院",
     "lat": 35.437611,
     "lon": 139.663722,
-    "capacity": 14
+    "capacity": 12
   },
   {
     "station_id": "2739",
@@ -1502,7 +1495,7 @@
     "name": "171.横浜ブルーアベニュー",
     "lat": 35.459844,
     "lon": 139.62692,
-    "capacity": 12
+    "capacity": 13
   },
   {
     "station_id": "2924",
@@ -1516,7 +1509,7 @@
     "name": "173.コットンハーバータワーズ第１",
     "lat": 35.469542,
     "lon": 139.637715,
-    "capacity": 7
+    "capacity": 8
   },
   {
     "station_id": "301",
@@ -1530,7 +1523,7 @@
     "name": "124.クリオ レジダンス横濱 ベイサイド",
     "lat": 35.471425,
     "lon": 139.638634,
-    "capacity": 13
+    "capacity": 12
   },
   {
     "station_id": "3077",
@@ -1607,7 +1600,7 @@
     "name": "181.トレゾ横浜",
     "lat": 35.468783,
     "lon": 139.622833,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "354",
@@ -1635,7 +1628,7 @@
     "name": "【I-017】しらゆり公園前",
     "lat": 35.411509,
     "lon": 139.514793,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "3678",
@@ -1670,7 +1663,7 @@
     "name": "【I-022】領家三丁目交差点",
     "lat": 35.418202,
     "lon": 139.523156,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "3705",
@@ -1698,7 +1691,7 @@
     "name": "【A-040】鶴ヶ峰駅南口タクシー乗り場横",
     "lat": 35.474605,
     "lon": 139.548942,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "3715",
@@ -1712,7 +1705,7 @@
     "name": "H-018.西原団地",
     "lat": 35.467718,
     "lon": 139.561962,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "3717",
@@ -1803,14 +1796,14 @@
     "name": "【A-037】左近山小学校付近（階段上）",
     "lat": 35.462724,
     "lon": 139.550579,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "3730",
     "name": "【M-016】梅田バス停前",
     "lat": 35.506891,
     "lon": 139.517708,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "3731",
@@ -1831,7 +1824,7 @@
     "name": "【A-028】都岡前交差点付近",
     "lat": 35.486334,
     "lon": 139.52136,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "3734",
@@ -1880,7 +1873,7 @@
     "name": "【I-018】和泉町4843地先",
     "lat": 35.421116,
     "lon": 139.485177,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "3741",
@@ -1929,7 +1922,7 @@
     "name": "K1-117.安詳寺",
     "lat": 35.581798,
     "lon": 139.695222,
-    "capacity": 1
+    "capacity": 0
   },
   {
     "station_id": "376",
@@ -2013,7 +2006,7 @@
     "name": "183.ファンケルビル",
     "lat": 35.445258,
     "lon": 139.643187,
-    "capacity": 3
+    "capacity": 2
   },
   {
     "station_id": "4190",
@@ -2139,7 +2132,7 @@
     "name": "KG004.ユーコープ神大寺前",
     "lat": 35.48679,
     "lon": 139.6149,
-    "capacity": 6
+    "capacity": 5
   },
   {
     "station_id": "4278",
@@ -2223,13 +2216,6 @@
     "name": "【TR003】馬場町公園",
     "lat": 35.50815,
     "lon": 139.6576,
-    "capacity": 0
-  },
-  {
-    "station_id": "4290",
-    "name": "【IS009】杉田ふれあい散歩道",
-    "lat": 35.38064,
-    "lon": 139.6237,
     "capacity": 0
   },
   {
@@ -2328,7 +2314,7 @@
     "name": "【TR007】鶴見駅東口第5自転車駐車場",
     "lat": 35.506197,
     "lon": 139.679259,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "4306",
@@ -2356,7 +2342,7 @@
     "name": "186.タイムズ北幸第6",
     "lat": 35.466609,
     "lon": 139.616962,
-    "capacity": 29
+    "capacity": 28
   },
   {
     "station_id": "4397",
@@ -2440,7 +2426,7 @@
     "name": "9006.関内南仲通（横浜振興前）",
     "lat": 35.447591,
     "lon": 139.63968,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "4515",
@@ -2524,7 +2510,7 @@
     "name": "MN006.セレーノ井土ヶ谷",
     "lat": 35.43893,
     "lon": 139.5981,
-    "capacity": 5
+    "capacity": 4
   },
   {
     "station_id": "4558",
@@ -2671,7 +2657,7 @@
     "name": "H-027.星天qlay Bゾーン",
     "lat": 35.457903,
     "lon": 139.595527,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "4745",
@@ -2727,7 +2713,7 @@
     "name": "【TZ011】川向町2002付近",
     "lat": 35.516173,
     "lon": 139.586445,
-    "capacity": 1
+    "capacity": 0
   },
   {
     "station_id": "4822",
@@ -2762,7 +2748,7 @@
     "name": "【AO017】アートフォーラムあざみ野",
     "lat": 35.565258,
     "lon": 139.553764,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "4827",
@@ -2776,14 +2762,14 @@
     "name": "【KH003】新羽町1678-12地先",
     "lat": 35.528276,
     "lon": 139.613142,
-    "capacity": 13
+    "capacity": 12
   },
   {
     "station_id": "4829",
     "name": "【KH004】北新横浜一丁目3-16",
     "lat": 35.518684,
     "lon": 139.613079,
-    "capacity": 8
+    "capacity": 7
   },
   {
     "station_id": "4830",
@@ -2804,7 +2790,7 @@
     "name": "【KH007】新横浜三丁目4-4地先",
     "lat": 35.510147,
     "lon": 139.619285,
-    "capacity": 0
+    "capacity": 2
   },
   {
     "station_id": "4834",
@@ -2818,7 +2804,7 @@
     "name": "【AO016】高津公園(北側)",
     "lat": 35.573854,
     "lon": 139.56623,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "4836",
@@ -2860,7 +2846,7 @@
     "name": "【AO013】桂台2-40-24地先",
     "lat": 35.551393,
     "lon": 139.49701,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "4843",
@@ -3021,7 +3007,7 @@
     "name": "【KH017】小机駅自転車駐車場3階",
     "lat": 35.508128,
     "lon": 139.600177,
-    "capacity": 3
+    "capacity": 2
   },
   {
     "station_id": "4866",
@@ -3147,7 +3133,7 @@
     "name": "【A9003】リパーク横浜市沢町",
     "lat": 35.462658,
     "lon": 139.559149,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "5091",
@@ -3189,7 +3175,7 @@
     "name": "【AO022】パルテ青葉台（青葉台駅前）",
     "lat": 35.543434,
     "lon": 139.514426,
-    "capacity": 16
+    "capacity": 15
   },
   {
     "station_id": "5097",
@@ -3343,7 +3329,7 @@
     "name": "KG025.ザ・パークハビオ 横浜白楽",
     "lat": 35.487198,
     "lon": 139.62555,
-    "capacity": 9
+    "capacity": 7
   },
   {
     "station_id": "5121",
@@ -3364,7 +3350,7 @@
     "name": "【KH025】横浜銀行菊名支店",
     "lat": 35.511309,
     "lon": 139.631872,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "5124",
@@ -3406,7 +3392,7 @@
     "name": "【KH031】Tsunashima SST",
     "lat": 35.541955,
     "lon": 139.64143,
-    "capacity": 7
+    "capacity": 6
   },
   {
     "station_id": "5130",
@@ -3448,14 +3434,14 @@
     "name": "【KH037】コンドミニアムメイ大倉山B棟",
     "lat": 35.51992,
     "lon": 139.635096,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "5136",
     "name": "【KH038】プリマガーデン妙蓮寺",
     "lat": 35.500011,
     "lon": 139.62708,
-    "capacity": 8
+    "capacity": 7
   },
   {
     "station_id": "5137",
@@ -3483,7 +3469,7 @@
     "name": "【KH042】スギ薬局 菊名駅南店",
     "lat": 35.509468,
     "lon": 139.62997,
-    "capacity": 5
+    "capacity": 6
   },
   {
     "station_id": "5141",
@@ -3511,7 +3497,7 @@
     "name": "【M9004】市川パーキングⅡ",
     "lat": 35.510337,
     "lon": 139.580007,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "5145",
@@ -3546,7 +3532,7 @@
     "name": "MN011.三春ビル",
     "lat": 35.426434,
     "lon": 139.596,
-    "capacity": 1
+    "capacity": 0
   },
   {
     "station_id": "5150",
@@ -3651,7 +3637,7 @@
     "name": "【TZ019】セル デ ベルデュール",
     "lat": 35.54626,
     "lon": 139.560758,
-    "capacity": 1
+    "capacity": 0
   },
   {
     "station_id": "5165",
@@ -3721,7 +3707,7 @@
     "name": "KG-005.ハローテニスクラブ",
     "lat": 35.491325,
     "lon": 139.576027,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "5189",
@@ -3735,7 +3721,7 @@
     "name": "【M-018】鴨居駅北口",
     "lat": 35.511498,
     "lon": 139.566961,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "5191",
@@ -3770,7 +3756,7 @@
     "name": "【A-052】二俣川駅南口ロータリー横",
     "lat": 35.462121,
     "lon": 139.531904,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "5201",
@@ -3868,7 +3854,7 @@
     "name": "【KN008】港南台駅自転車駐車場（屋上）",
     "lat": 35.375542,
     "lon": 139.576619,
-    "capacity": 14
+    "capacity": 13
   },
   {
     "station_id": "5259",
@@ -4078,28 +4064,28 @@
     "name": "【SK002】横浜市栄スポーツセンター",
     "lat": 35.362907,
     "lon": 139.553385,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "5289",
     "name": "【SK003】大船駅笠間口歩道橋下",
     "lat": 35.35463,
     "lon": 139.53242,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "5290",
     "name": "【SK004】笠間住宅付近",
     "lat": 35.358114,
     "lon": 139.533785,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "5291",
     "name": "【SK005】はま寿司横浜上郷店付近",
     "lat": 35.364459,
     "lon": 139.569233,
-    "capacity": 1
+    "capacity": 2
   },
   {
     "station_id": "5292",
@@ -4288,7 +4274,7 @@
     "name": "199.京急東神奈川駅前モビリティステーション",
     "lat": 35.477059,
     "lon": 139.634354,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "5475",
@@ -4323,7 +4309,7 @@
     "name": "KG026.菅田地区センター・菅田地域ケアプラザ",
     "lat": 35.501577,
     "lon": 139.585292,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "5485",
@@ -4337,7 +4323,7 @@
     "name": "KG027.白楽駅自転車駐車場(1)(2)",
     "lat": 35.487129,
     "lon": 139.626564,
-    "capacity": 2
+    "capacity": 3
   },
   {
     "station_id": "5488",
@@ -4442,7 +4428,7 @@
     "name": "【A-054】市沢地区センター",
     "lat": 35.464562,
     "lon": 139.558147,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "5518",
@@ -4505,7 +4491,7 @@
     "name": "【KN019】リパーク横浜丸山台1丁目",
     "lat": 35.40227,
     "lon": 139.57329,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "5726",
@@ -4666,7 +4652,7 @@
     "name": "MN012.ロアール横浜南",
     "lat": 35.433417,
     "lon": 139.6192,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "5751",
@@ -4862,7 +4848,7 @@
     "name": "131.横浜みなと第一生命ビル",
     "lat": 35.468676,
     "lon": 139.625838,
-    "capacity": 16
+    "capacity": 15
   },
   {
     "station_id": "644",
@@ -4883,7 +4869,7 @@
     "name": "132.デュフレ横浜石川町",
     "lat": 35.4389,
     "lon": 139.64037,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "652",
@@ -4960,7 +4946,7 @@
     "name": "208.リヴシティ横濱関内弐番館",
     "lat": 35.437895,
     "lon": 139.635556,
-    "capacity": 3
+    "capacity": 4
   },
   {
     "station_id": "7417",
@@ -4995,7 +4981,7 @@
     "name": "【KH046】新羽車両基地",
     "lat": 35.519701,
     "lon": 139.614988,
-    "capacity": 0
+    "capacity": 1
   },
   {
     "station_id": "7423",
@@ -5009,7 +4995,7 @@
     "name": "209.吉浜町公園前",
     "lat": 35.438814,
     "lon": 139.641376,
-    "capacity": 6
+    "capacity": 7
   },
   {
     "station_id": "7435",
@@ -5198,7 +5184,7 @@
     "name": "【A-061】ローソン旭善部町店",
     "lat": 35.451376,
     "lon": 139.518641,
-    "capacity": 5
+    "capacity": 7
   },
   {
     "station_id": "7568",
@@ -5254,7 +5240,7 @@
     "name": "【I-001】TSUTAYA BOOKSTORE 弥生台",
     "lat": 35.428665,
     "lon": 139.506861,
-    "capacity": 4
+    "capacity": 5
   },
   {
     "station_id": "795",
@@ -5275,7 +5261,7 @@
     "name": "【T-002】東戸塚駅西口駐輪場",
     "lat": 35.430289,
     "lon": 139.555123,
-    "capacity": 4
+    "capacity": 3
   },
   {
     "station_id": "799",
@@ -5345,7 +5331,7 @@
     "name": "【I-004】立場駅駐輪場",
     "lat": 35.414361,
     "lon": 139.500978,
-    "capacity": 2
+    "capacity": 1
   },
   {
     "station_id": "837",
@@ -5387,7 +5373,7 @@
     "name": "【M-002】NTT長津田ビル",
     "lat": 35.530251,
     "lon": 139.500037,
-    "capacity": 5
+    "capacity": 4
   },
   {
     "station_id": "865",
@@ -5492,6 +5478,6 @@
     "name": "K1-134.東調布公園",
     "lat": 35.588363,
     "lon": 139.69042,
-    "capacity": 3
+    "capacity": 4
   }
 ]
