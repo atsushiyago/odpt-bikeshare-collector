@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-10 23:30:42",
+    "updated_at_jst": "2026-12-10 23:45:36",
     "date_range": "2026-11-25 〜 2026-12-10",
-    "total_snapshots": 1083,
-    "total_valid_delays": 597513,
+    "total_snapshots": 1084,
+    "total_valid_delays": 597514,
     "overall_available_rate": 70.0,
     "overall_empty_rate": 4.1,
     "overall_no_port_rate": 25.9
@@ -86,11 +86,11 @@
       "stop_name": "本牧車庫前",
       "lat": 35.4162943,
       "lon": 139.6676179,
-      "delay_count": 1588,
+      "delay_count": 1589,
       "avg_delay_min": 5.7,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1588,
+      "no_port_count": 1589,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 875,
@@ -28534,12 +28534,12 @@
     },
     {
       "hour": 23,
-      "delay_count": 959,
+      "delay_count": 960,
       "avg_delay_min": 4.7,
       "available_count": 627,
       "empty_count": 17,
-      "no_port_count": 315,
-      "available_rate": 65.4
+      "no_port_count": 316,
+      "available_rate": 65.3
     }
   ],
   "route_summary": [
@@ -28618,7 +28618,7 @@
     {
       "route_id": "105",
       "route_name": "105系統",
-      "delay_count": 19753,
+      "delay_count": 19754,
       "avg_delay_min": 5.3,
       "available_rate": 73.8,
       "empty_rate": 2.7,
@@ -28907,10 +28907,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-10 23:30:42",
+        "updated_at_jst": "2026-12-10 23:45:36",
         "date_range": "2026-11-25 〜 2026-12-10",
-        "total_snapshots": 1083,
-        "total_valid_delays": 597513,
+        "total_snapshots": 1084,
+        "total_valid_delays": 597514,
         "overall_available_rate": 70.0,
         "overall_empty_rate": 4.1,
         "overall_no_port_rate": 25.9
@@ -28993,11 +28993,11 @@
           "stop_name": "本牧車庫前",
           "lat": 35.4162943,
           "lon": 139.6676179,
-          "delay_count": 1588,
+          "delay_count": 1589,
           "avg_delay_min": 5.7,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1588,
+          "no_port_count": 1589,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 875,
@@ -57441,12 +57441,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 959,
+          "delay_count": 960,
           "avg_delay_min": 4.7,
           "available_count": 627,
           "empty_count": 17,
-          "no_port_count": 315,
-          "available_rate": 65.4
+          "no_port_count": 316,
+          "available_rate": 65.3
         }
       ],
       "route_summary": [
@@ -57525,7 +57525,7 @@
         {
           "route_id": "105",
           "route_name": "105系統",
-          "delay_count": 19753,
+          "delay_count": 19754,
           "avg_delay_min": 5.3,
           "available_rate": 73.8,
           "empty_rate": 2.7,
@@ -57814,10 +57814,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-10 23:30:42",
+        "updated_at_jst": "2026-12-10 23:45:36",
         "date_range": "2026-11-25 〜 2026-12-10",
-        "total_snapshots": 802,
-        "total_valid_delays": 483043,
+        "total_snapshots": 803,
+        "total_valid_delays": 483044,
         "overall_available_rate": 69.2,
         "overall_empty_rate": 4.3,
         "overall_no_port_rate": 26.5
@@ -57900,11 +57900,11 @@
           "stop_name": "本牧車庫前",
           "lat": 35.4162943,
           "lon": 139.6676179,
-          "delay_count": 1266,
+          "delay_count": 1267,
           "avg_delay_min": 5.7,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1266,
+          "no_port_count": 1267,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 875,
@@ -85628,12 +85628,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 795,
+          "delay_count": 796,
           "avg_delay_min": 4.7,
           "available_count": 512,
           "empty_count": 14,
-          "no_port_count": 269,
-          "available_rate": 64.4
+          "no_port_count": 270,
+          "available_rate": 64.3
         }
       ],
       "route_summary": [
@@ -85724,7 +85724,7 @@
         {
           "route_id": "105",
           "route_name": "105系統",
-          "delay_count": 15399,
+          "delay_count": 15400,
           "avg_delay_min": 5.3,
           "available_rate": 73.7,
           "empty_rate": 2.7,
@@ -86001,7 +86001,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-10 23:30:42",
+        "updated_at_jst": "2026-12-10 23:45:36",
         "date_range": "2026-11-28 〜 2026-12-06",
         "total_snapshots": 281,
         "total_valid_delays": 114470,
