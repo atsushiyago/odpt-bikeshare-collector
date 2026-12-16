@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-16 23:00:53",
+    "updated_at_jst": "2026-12-16 23:15:49",
     "date_range": "2026-11-25 〜 2026-12-16",
-    "total_snapshots": 1511,
-    "total_valid_delays": 855978,
+    "total_snapshots": 1512,
+    "total_valid_delays": 855992,
     "overall_available_rate": 70.2,
     "overall_empty_rate": 4.2,
     "overall_no_port_rate": 25.6
@@ -3128,16 +3128,16 @@
       "stop_name": "山元町",
       "lat": 35.4323365,
       "lon": 139.6391932,
-      "delay_count": 411,
+      "delay_count": 412,
       "avg_delay_min": 4.9,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 411,
+      "no_port_count": 412,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 330,
       "issue_type": "no_port",
-      "dest_eval_count": 55,
+      "dest_eval_count": 56,
       "dest_full_rate": 0.0,
       "dest_station_name": "根岸駅前"
     },
@@ -9284,9 +9284,9 @@
       "stop_name": "新菊名橋",
       "lat": 35.5161506,
       "lon": 139.6277839,
-      "delay_count": 1880,
+      "delay_count": 1881,
       "avg_delay_min": 5.3,
-      "available_count": 1772,
+      "available_count": 1773,
       "empty_count": 108,
       "no_port_count": 0,
       "empty_rate": 5.7,
@@ -14846,9 +14846,9 @@
       "stop_name": "大豆戸交差点",
       "lat": 35.5174634,
       "lon": 139.6320617,
-      "delay_count": 1262,
+      "delay_count": 1263,
       "avg_delay_min": 4.9,
-      "available_count": 1224,
+      "available_count": 1225,
       "empty_count": 38,
       "no_port_count": 0,
       "empty_rate": 3.0,
@@ -29308,12 +29308,12 @@
     },
     {
       "hour": 23,
-      "delay_count": 1348,
+      "delay_count": 1362,
       "avg_delay_min": 4.7,
-      "available_count": 886,
+      "available_count": 899,
       "empty_count": 41,
-      "no_port_count": 421,
-      "available_rate": 65.7
+      "no_port_count": 422,
+      "available_rate": 66.0
     }
   ],
   "route_summary": [
@@ -29332,7 +29332,7 @@
     {
       "route_id": "041",
       "route_name": "041系統",
-      "delay_count": 61989,
+      "delay_count": 61993,
       "avg_delay_min": 5.3,
       "available_rate": 73.7,
       "empty_rate": 4.8,
@@ -29548,12 +29548,12 @@
     {
       "route_id": "103",
       "route_name": "103系統",
-      "delay_count": 13897,
+      "delay_count": 13907,
       "avg_delay_min": 4.9,
       "available_rate": 84.3,
       "empty_rate": 4.4,
       "no_port_rate": 11.3,
-      "dest_eval_count": 7424,
+      "dest_eval_count": 7433,
       "dest_full_rate": 0.0,
       "dest_station_name": "横浜駅前"
     },
@@ -29681,10 +29681,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-16 23:00:53",
+        "updated_at_jst": "2026-12-16 23:15:49",
         "date_range": "2026-11-25 〜 2026-12-16",
-        "total_snapshots": 1511,
-        "total_valid_delays": 855978,
+        "total_snapshots": 1512,
+        "total_valid_delays": 855992,
         "overall_available_rate": 70.2,
         "overall_empty_rate": 4.2,
         "overall_no_port_rate": 25.6
@@ -32809,16 +32809,16 @@
           "stop_name": "山元町",
           "lat": 35.4323365,
           "lon": 139.6391932,
-          "delay_count": 411,
+          "delay_count": 412,
           "avg_delay_min": 4.9,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 411,
+          "no_port_count": 412,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 330,
           "issue_type": "no_port",
-          "dest_eval_count": 55,
+          "dest_eval_count": 56,
           "dest_full_rate": 0.0,
           "dest_station_name": "根岸駅前"
         },
@@ -38965,9 +38965,9 @@
           "stop_name": "新菊名橋",
           "lat": 35.5161506,
           "lon": 139.6277839,
-          "delay_count": 1880,
+          "delay_count": 1881,
           "avg_delay_min": 5.3,
-          "available_count": 1772,
+          "available_count": 1773,
           "empty_count": 108,
           "no_port_count": 0,
           "empty_rate": 5.7,
@@ -44527,9 +44527,9 @@
           "stop_name": "大豆戸交差点",
           "lat": 35.5174634,
           "lon": 139.6320617,
-          "delay_count": 1262,
+          "delay_count": 1263,
           "avg_delay_min": 4.9,
-          "available_count": 1224,
+          "available_count": 1225,
           "empty_count": 38,
           "no_port_count": 0,
           "empty_rate": 3.0,
@@ -58989,12 +58989,12 @@
         },
         {
           "hour": 23,
-          "delay_count": 1348,
+          "delay_count": 1362,
           "avg_delay_min": 4.7,
-          "available_count": 886,
+          "available_count": 899,
           "empty_count": 41,
-          "no_port_count": 421,
-          "available_rate": 65.7
+          "no_port_count": 422,
+          "available_rate": 66.0
         }
       ],
       "route_summary": [
@@ -59013,7 +59013,7 @@
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 61989,
+          "delay_count": 61993,
           "avg_delay_min": 5.3,
           "available_rate": 73.7,
           "empty_rate": 4.8,
@@ -59229,12 +59229,12 @@
         {
           "route_id": "103",
           "route_name": "103系統",
-          "delay_count": 13897,
+          "delay_count": 13907,
           "avg_delay_min": 4.9,
           "available_rate": 84.3,
           "empty_rate": 4.4,
           "no_port_rate": 11.3,
-          "dest_eval_count": 7424,
+          "dest_eval_count": 7433,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅前"
         },
@@ -59362,10 +59362,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-16 23:00:53",
+        "updated_at_jst": "2026-12-16 23:15:49",
         "date_range": "2026-11-25 〜 2026-12-16",
-        "total_snapshots": 1088,
-        "total_valid_delays": 674202,
+        "total_snapshots": 1089,
+        "total_valid_delays": 674216,
         "overall_available_rate": 69.2,
         "overall_empty_rate": 4.4,
         "overall_no_port_rate": 26.4
@@ -62990,6 +62990,24 @@
           "dest_station_name": "新横浜駅前"
         },
         {
+          "stop_id": "7014_04",
+          "stop_name": "山元町",
+          "lat": 35.4323365,
+          "lon": 139.6391932,
+          "delay_count": 288,
+          "avg_delay_min": 4.9,
+          "available_count": 0,
+          "empty_count": 0,
+          "no_port_count": 288,
+          "empty_rate": 0.0,
+          "no_port_rate": 100.0,
+          "nearest_port_dist_m": 330,
+          "issue_type": "no_port",
+          "dest_eval_count": 36,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "根岸駅前"
+        },
+        {
           "stop_id": "8801_02",
           "stop_name": "六角橋北町",
           "lat": 35.4940872,
@@ -63006,24 +63024,6 @@
           "dest_eval_count": 287,
           "dest_full_rate": 7.0,
           "dest_station_name": "鴨居駅前"
-        },
-        {
-          "stop_id": "7014_04",
-          "stop_name": "山元町",
-          "lat": 35.4323365,
-          "lon": 139.6391932,
-          "delay_count": 287,
-          "avg_delay_min": 4.9,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 287,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 330,
-          "issue_type": "no_port",
-          "dest_eval_count": 35,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "4217_01",
@@ -69690,9 +69690,9 @@
           "stop_name": "新菊名橋",
           "lat": 35.5161506,
           "lon": 139.6277839,
-          "delay_count": 1478,
+          "delay_count": 1479,
           "avg_delay_min": 5.2,
-          "available_count": 1403,
+          "available_count": 1404,
           "empty_count": 75,
           "no_port_count": 0,
           "empty_rate": 5.1,
@@ -73236,9 +73236,9 @@
           "stop_name": "大豆戸交差点",
           "lat": 35.5174634,
           "lon": 139.6320617,
-          "delay_count": 1011,
+          "delay_count": 1012,
           "avg_delay_min": 4.8,
-          "available_count": 973,
+          "available_count": 974,
           "empty_count": 38,
           "no_port_count": 0,
           "empty_rate": 3.8,
@@ -88004,19 +88004,19 @@
         },
         {
           "hour": 23,
-          "delay_count": 1082,
+          "delay_count": 1096,
           "avg_delay_min": 4.7,
-          "available_count": 701,
+          "available_count": 714,
           "empty_count": 31,
-          "no_port_count": 350,
-          "available_rate": 64.8
+          "no_port_count": 351,
+          "available_rate": 65.1
         }
       ],
       "route_summary": [
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 50059,
+          "delay_count": 50063,
           "avg_delay_min": 5.3,
           "available_rate": 73.1,
           "empty_rate": 5.3,
@@ -88244,12 +88244,12 @@
         {
           "route_id": "103",
           "route_name": "103系統",
-          "delay_count": 10352,
+          "delay_count": 10362,
           "avg_delay_min": 4.8,
           "available_rate": 84.0,
           "empty_rate": 4.6,
           "no_port_rate": 11.4,
-          "dest_eval_count": 5533,
+          "dest_eval_count": 5542,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅前"
         },
@@ -88377,7 +88377,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-16 23:00:53",
+        "updated_at_jst": "2026-12-16 23:15:49",
         "date_range": "2026-11-28 〜 2026-12-13",
         "total_snapshots": 423,
         "total_valid_delays": 181776,
