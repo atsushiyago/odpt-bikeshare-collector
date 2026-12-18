@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-19 04:45:49",
+    "updated_at_jst": "2026-12-19 05:00:59",
     "date_range": "2026-11-25 〜 2026-12-19",
     "total_snapshots": 1657,
     "total_valid_delays": 962677,
@@ -27064,24 +27064,6 @@
       "dest_station_name": "根岸駅前"
     },
     {
-      "stop_id": "0832_03",
-      "stop_name": "尾上町",
-      "lat": 35.4466911,
-      "lon": 139.6364081,
-      "delay_count": 996,
-      "avg_delay_min": 5.1,
-      "available_count": 994,
-      "empty_count": 2,
-      "no_port_count": 0,
-      "empty_rate": 0.2,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 86,
-      "issue_type": "empty",
-      "dest_eval_count": 996,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "桜木町駅前"
-    },
-    {
       "stop_id": "4219_02",
       "stop_name": "二反田",
       "lat": 35.5053578,
@@ -29931,8 +29913,8 @@
       "hour": 8,
       "delay_count": 90201,
       "avg_delay_min": 5.6,
-      "available_count": 61553,
-      "empty_count": 2818,
+      "available_count": 61554,
+      "empty_count": 2817,
       "no_port_count": 25830,
       "available_rate": 68.2
     },
@@ -30012,8 +29994,8 @@
       "hour": 17,
       "delay_count": 115031,
       "avg_delay_min": 5.7,
-      "available_count": 79445,
-      "empty_count": 4984,
+      "available_count": 79446,
+      "empty_count": 4983,
       "no_port_count": 30602,
       "available_rate": 69.1
     },
@@ -30437,7 +30419,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-19 04:45:49",
+        "updated_at_jst": "2026-12-19 05:00:59",
         "date_range": "2026-11-25 〜 2026-12-19",
         "total_snapshots": 1657,
         "total_valid_delays": 962677,
@@ -57501,24 +57483,6 @@
           "dest_station_name": "根岸駅前"
         },
         {
-          "stop_id": "0832_03",
-          "stop_name": "尾上町",
-          "lat": 35.4466911,
-          "lon": 139.6364081,
-          "delay_count": 996,
-          "avg_delay_min": 5.1,
-          "available_count": 994,
-          "empty_count": 2,
-          "no_port_count": 0,
-          "empty_rate": 0.2,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 86,
-          "issue_type": "empty",
-          "dest_eval_count": 996,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "4219_02",
           "stop_name": "二反田",
           "lat": 35.5053578,
@@ -60368,8 +60332,8 @@
           "hour": 8,
           "delay_count": 90201,
           "avg_delay_min": 5.6,
-          "available_count": 61553,
-          "empty_count": 2818,
+          "available_count": 61554,
+          "empty_count": 2817,
           "no_port_count": 25830,
           "available_rate": 68.2
         },
@@ -60449,8 +60413,8 @@
           "hour": 17,
           "delay_count": 115031,
           "avg_delay_min": 5.7,
-          "available_count": 79445,
-          "empty_count": 4984,
+          "available_count": 79446,
+          "empty_count": 4983,
           "no_port_count": 30602,
           "available_rate": 69.1
         },
@@ -60874,7 +60838,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-19 04:45:49",
+        "updated_at_jst": "2026-12-19 05:00:59",
         "date_range": "2026-11-25 〜 2026-12-18",
         "total_snapshots": 1234,
         "total_valid_delays": 780901,
@@ -88424,24 +88388,6 @@
           "dest_station_name": "横浜駅西口"
         },
         {
-          "stop_id": "0832_03",
-          "stop_name": "尾上町",
-          "lat": 35.4466911,
-          "lon": 139.6364081,
-          "delay_count": 863,
-          "avg_delay_min": 5.1,
-          "available_count": 862,
-          "empty_count": 1,
-          "no_port_count": 0,
-          "empty_rate": 0.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 86,
-          "issue_type": "empty",
-          "dest_eval_count": 863,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "3207_02",
           "stop_name": "貯木場前",
           "lat": 35.4395281,
@@ -90328,8 +90274,8 @@
           "hour": 17,
           "delay_count": 91271,
           "avg_delay_min": 5.6,
-          "available_count": 62181,
-          "empty_count": 4029,
+          "available_count": 62182,
+          "empty_count": 4028,
           "no_port_count": 25061,
           "available_rate": 68.1
         },
@@ -90753,7 +90699,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-19 04:45:49",
+        "updated_at_jst": "2026-12-19 05:00:59",
         "date_range": "2026-11-28 〜 2026-12-19",
         "total_snapshots": 423,
         "total_valid_delays": 181776,
@@ -110041,24 +109987,6 @@
           "dest_station_name": "鴨居駅前"
         },
         {
-          "stop_id": "0832_03",
-          "stop_name": "尾上町",
-          "lat": 35.4466911,
-          "lon": 139.6364081,
-          "delay_count": 133,
-          "avg_delay_min": 4.6,
-          "available_count": 132,
-          "empty_count": 1,
-          "no_port_count": 0,
-          "empty_rate": 0.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 86,
-          "issue_type": "empty",
-          "dest_eval_count": 133,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "3605_01",
           "stop_name": "天王町",
           "lat": 35.4556045,
@@ -112314,8 +112242,8 @@
           "hour": 8,
           "delay_count": 5742,
           "avg_delay_min": 4.4,
-          "available_count": 4146,
-          "empty_count": 161,
+          "available_count": 4147,
+          "empty_count": 160,
           "no_port_count": 1435,
           "available_rate": 72.2
         },
