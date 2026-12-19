@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-20 03:31:00",
+    "updated_at_jst": "2026-12-20 03:45:40",
     "date_range": "2026-11-25 〜 2026-12-20",
     "total_snapshots": 1729,
     "total_valid_delays": 1011980,
@@ -4107,7 +4107,7 @@
       "no_port_count": 364,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
-      "nearest_port_dist_m": 334,
+      "nearest_port_dist_m": 328,
       "issue_type": "no_port",
       "dest_eval_count": 364,
       "dest_full_rate": 0.0,
@@ -22456,24 +22456,6 @@
       "dest_station_name": null
     },
     {
-      "stop_id": "0206_01",
-      "stop_name": "井土ケ谷下町",
-      "lat": 35.4333575,
-      "lon": 139.6071009,
-      "delay_count": 11,
-      "avg_delay_min": 5.3,
-      "available_count": 0,
-      "empty_count": 0,
-      "no_port_count": 11,
-      "empty_rate": 0.0,
-      "no_port_rate": 100.0,
-      "nearest_port_dist_m": 375,
-      "issue_type": "no_port",
-      "dest_eval_count": 11,
-      "dest_full_rate": 54.5,
-      "dest_station_name": "井土ケ谷駅前"
-    },
-    {
       "stop_id": "1073_01",
       "stop_name": "川和高校前",
       "lat": 35.5388717,
@@ -30156,10 +30138,10 @@
       "hour": 7,
       "delay_count": 43899,
       "avg_delay_min": 4.8,
-      "available_count": 28291,
+      "available_count": 28298,
       "empty_count": 1037,
-      "no_port_count": 14571,
-      "available_rate": 64.4
+      "no_port_count": 14564,
+      "available_rate": 64.5
     },
     {
       "hour": 8,
@@ -30246,9 +30228,9 @@
       "hour": 17,
       "delay_count": 121432,
       "avg_delay_min": 5.8,
-      "available_count": 84063,
+      "available_count": 84067,
       "empty_count": 5187,
-      "no_port_count": 32182,
+      "no_port_count": 32178,
       "available_rate": 69.2
     },
     {
@@ -30432,7 +30414,7 @@
       "route_name": "079系統",
       "delay_count": 22426,
       "avg_delay_min": 4.7,
-      "available_rate": 74.3,
+      "available_rate": 74.4,
       "empty_rate": 3.9,
       "no_port_rate": 21.7,
       "dest_eval_count": 10398,
@@ -30671,7 +30653,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-20 03:31:00",
+        "updated_at_jst": "2026-12-20 03:45:40",
         "date_range": "2026-11-25 〜 2026-12-20",
         "total_snapshots": 1729,
         "total_valid_delays": 1011980,
@@ -34778,7 +34760,7 @@
           "no_port_count": 364,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 334,
+          "nearest_port_dist_m": 328,
           "issue_type": "no_port",
           "dest_eval_count": 364,
           "dest_full_rate": 0.0,
@@ -53127,24 +53109,6 @@
           "dest_station_name": null
         },
         {
-          "stop_id": "0206_01",
-          "stop_name": "井土ケ谷下町",
-          "lat": 35.4333575,
-          "lon": 139.6071009,
-          "delay_count": 11,
-          "avg_delay_min": 5.3,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 11,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 375,
-          "issue_type": "no_port",
-          "dest_eval_count": 11,
-          "dest_full_rate": 54.5,
-          "dest_station_name": "井土ケ谷駅前"
-        },
-        {
           "stop_id": "1073_01",
           "stop_name": "川和高校前",
           "lat": 35.5388717,
@@ -60827,10 +60791,10 @@
           "hour": 7,
           "delay_count": 43899,
           "avg_delay_min": 4.8,
-          "available_count": 28291,
+          "available_count": 28298,
           "empty_count": 1037,
-          "no_port_count": 14571,
-          "available_rate": 64.4
+          "no_port_count": 14564,
+          "available_rate": 64.5
         },
         {
           "hour": 8,
@@ -60917,9 +60881,9 @@
           "hour": 17,
           "delay_count": 121432,
           "avg_delay_min": 5.8,
-          "available_count": 84063,
+          "available_count": 84067,
           "empty_count": 5187,
-          "no_port_count": 32182,
+          "no_port_count": 32178,
           "available_rate": 69.2
         },
         {
@@ -61103,7 +61067,7 @@
           "route_name": "079系統",
           "delay_count": 22426,
           "avg_delay_min": 4.7,
-          "available_rate": 74.3,
+          "available_rate": 74.4,
           "empty_rate": 3.9,
           "no_port_rate": 21.7,
           "dest_eval_count": 10398,
@@ -61342,7 +61306,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-20 03:31:00",
+        "updated_at_jst": "2026-12-20 03:45:40",
         "date_range": "2026-11-25 〜 2026-12-18",
         "total_snapshots": 1234,
         "total_valid_delays": 780901,
@@ -65647,7 +65611,7 @@
           "no_port_count": 271,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 334,
+          "nearest_port_dist_m": 328,
           "issue_type": "no_port",
           "dest_eval_count": 271,
           "dest_full_rate": 0.0,
@@ -84644,24 +84608,6 @@
           "dest_station_name": null
         },
         {
-          "stop_id": "0206_01",
-          "stop_name": "井土ケ谷下町",
-          "lat": 35.4333575,
-          "lon": 139.6071009,
-          "delay_count": 7,
-          "avg_delay_min": 4.1,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 7,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 375,
-          "issue_type": "no_port",
-          "dest_eval_count": 7,
-          "dest_full_rate": 57.1,
-          "dest_station_name": "井土ケ谷駅前"
-        },
-        {
           "stop_id": "1614_01",
           "stop_name": "源東院",
           "lat": 35.5274661,
@@ -90706,10 +90652,10 @@
           "hour": 7,
           "delay_count": 40778,
           "avg_delay_min": 4.9,
-          "available_count": 25908,
+          "available_count": 25915,
           "empty_count": 984,
-          "no_port_count": 13886,
-          "available_rate": 63.5
+          "no_port_count": 13879,
+          "available_rate": 63.6
         },
         {
           "hour": 8,
@@ -90994,9 +90940,9 @@
           "route_name": "079系統",
           "delay_count": 16880,
           "avg_delay_min": 4.7,
-          "available_rate": 74.2,
+          "available_rate": 74.3,
           "empty_rate": 4.2,
-          "no_port_rate": 21.6,
+          "no_port_rate": 21.5,
           "dest_eval_count": 7875,
           "dest_full_rate": 5.9,
           "dest_station_name": "日本大通り駅県庁前"
@@ -91221,7 +91167,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-20 03:31:00",
+        "updated_at_jst": "2026-12-20 03:45:40",
         "date_range": "2026-11-28 〜 2026-12-20",
         "total_snapshots": 495,
         "total_valid_delays": 231079,
@@ -94410,7 +94356,7 @@
           "no_port_count": 93,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
-          "nearest_port_dist_m": 334,
+          "nearest_port_dist_m": 328,
           "issue_type": "no_port",
           "dest_eval_count": 93,
           "dest_full_rate": 0.0,
@@ -108493,24 +108439,6 @@
           "dest_station_name": "新杉田駅前"
         },
         {
-          "stop_id": "0206_01",
-          "stop_name": "井土ケ谷下町",
-          "lat": 35.4333575,
-          "lon": 139.6071009,
-          "delay_count": 4,
-          "avg_delay_min": 7.4,
-          "available_count": 0,
-          "empty_count": 0,
-          "no_port_count": 4,
-          "empty_rate": 0.0,
-          "no_port_rate": 100.0,
-          "nearest_port_dist_m": 375,
-          "issue_type": "no_port",
-          "dest_eval_count": 4,
-          "dest_full_rate": 50.0,
-          "dest_station_name": "井土ケ谷駅前"
-        },
-        {
           "stop_id": "7012_01",
           "stop_name": "藪根",
           "lat": 35.5196231,
@@ -113925,10 +113853,10 @@
           "hour": 17,
           "delay_count": 30161,
           "avg_delay_min": 6.3,
-          "available_count": 21881,
+          "available_count": 21885,
           "empty_count": 1159,
-          "no_port_count": 7121,
-          "available_rate": 72.5
+          "no_port_count": 7117,
+          "available_rate": 72.6
         },
         {
           "hour": 18,
@@ -114101,7 +114029,7 @@
           "avg_delay_min": 4.7,
           "available_rate": 74.6,
           "empty_rate": 3.1,
-          "no_port_rate": 22.3,
+          "no_port_rate": 22.2,
           "dest_eval_count": 2523,
           "dest_full_rate": 11.0,
           "dest_station_name": "地下鉄関内駅"
