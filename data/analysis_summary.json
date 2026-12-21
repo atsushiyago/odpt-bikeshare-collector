@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-21 23:45:44",
-    "date_range": "2026-11-25 〜 2026-12-21",
+    "updated_at_jst": "2026-12-22 00:00:49",
+    "date_range": "2026-11-25 〜 2026-12-22",
     "total_snapshots": 1868,
     "total_valid_delays": 1075166,
     "overall_available_rate": 70.7,
@@ -24580,24 +24580,6 @@
       "dest_station_name": "保土ケ谷駅西口"
     },
     {
-      "stop_id": "0226_02",
-      "stop_name": "一の瀬",
-      "lat": 35.5312289,
-      "lon": 139.6486217,
-      "delay_count": 651,
-      "avg_delay_min": 4.5,
-      "available_count": 645,
-      "empty_count": 6,
-      "no_port_count": 0,
-      "empty_rate": 0.9,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 192,
-      "issue_type": "empty",
-      "dest_eval_count": 352,
-      "dest_full_rate": 0.3,
-      "dest_station_name": "綱島駅入口"
-    },
-    {
       "stop_id": "1041_01",
       "stop_name": "上中里橋",
       "lat": 35.3769928,
@@ -30309,8 +30291,8 @@
       "hour": 16,
       "delay_count": 99547,
       "avg_delay_min": 5.5,
-      "available_count": 69427,
-      "empty_count": 4450,
+      "available_count": 69428,
+      "empty_count": 4449,
       "no_port_count": 25670,
       "available_rate": 69.7
     },
@@ -30318,8 +30300,8 @@
       "hour": 17,
       "delay_count": 127559,
       "avg_delay_min": 5.8,
-      "available_count": 88506,
-      "empty_count": 5298,
+      "available_count": 88511,
+      "empty_count": 5293,
       "no_port_count": 33755,
       "available_rate": 69.4
     },
@@ -30517,7 +30499,7 @@
       "delay_count": 22176,
       "avg_delay_min": 5.0,
       "available_rate": 74.1,
-      "empty_rate": 11.4,
+      "empty_rate": 11.3,
       "no_port_rate": 14.5,
       "dest_eval_count": 17756,
       "dest_full_rate": 1.7,
@@ -30743,8 +30725,8 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-21 23:45:44",
-        "date_range": "2026-11-25 〜 2026-12-21",
+        "updated_at_jst": "2026-12-22 00:00:49",
+        "date_range": "2026-11-25 〜 2026-12-22",
         "total_snapshots": 1868,
         "total_valid_delays": 1075166,
         "overall_available_rate": 70.7,
@@ -55323,24 +55305,6 @@
           "dest_station_name": "保土ケ谷駅西口"
         },
         {
-          "stop_id": "0226_02",
-          "stop_name": "一の瀬",
-          "lat": 35.5312289,
-          "lon": 139.6486217,
-          "delay_count": 651,
-          "avg_delay_min": 4.5,
-          "available_count": 645,
-          "empty_count": 6,
-          "no_port_count": 0,
-          "empty_rate": 0.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 192,
-          "issue_type": "empty",
-          "dest_eval_count": 352,
-          "dest_full_rate": 0.3,
-          "dest_station_name": "綱島駅入口"
-        },
-        {
           "stop_id": "1041_01",
           "stop_name": "上中里橋",
           "lat": 35.3769928,
@@ -61052,8 +61016,8 @@
           "hour": 16,
           "delay_count": 99547,
           "avg_delay_min": 5.5,
-          "available_count": 69427,
-          "empty_count": 4450,
+          "available_count": 69428,
+          "empty_count": 4449,
           "no_port_count": 25670,
           "available_rate": 69.7
         },
@@ -61061,8 +61025,8 @@
           "hour": 17,
           "delay_count": 127559,
           "avg_delay_min": 5.8,
-          "available_count": 88506,
-          "empty_count": 5298,
+          "available_count": 88511,
+          "empty_count": 5293,
           "no_port_count": 33755,
           "available_rate": 69.4
         },
@@ -61260,7 +61224,7 @@
           "delay_count": 22176,
           "avg_delay_min": 5.0,
           "available_rate": 74.1,
-          "empty_rate": 11.4,
+          "empty_rate": 11.3,
           "no_port_rate": 14.5,
           "dest_eval_count": 17756,
           "dest_full_rate": 1.7,
@@ -61486,8 +61450,8 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-21 23:45:44",
-        "date_range": "2026-11-25 〜 2026-12-21",
+        "updated_at_jst": "2026-12-22 00:00:49",
+        "date_range": "2026-11-25 〜 2026-12-22",
         "total_snapshots": 1304,
         "total_valid_delays": 818527,
         "overall_available_rate": 69.7,
@@ -85040,24 +85004,6 @@
           "dest_station_name": "洋光台駅前"
         },
         {
-          "stop_id": "0226_02",
-          "stop_name": "一の瀬",
-          "lat": 35.5312289,
-          "lon": 139.6486217,
-          "delay_count": 501,
-          "avg_delay_min": 4.5,
-          "available_count": 495,
-          "empty_count": 6,
-          "no_port_count": 0,
-          "empty_rate": 1.2,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 192,
-          "issue_type": "empty",
-          "dest_eval_count": 264,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "綱島駅入口"
-        },
-        {
           "stop_id": "3802_02",
           "stop_name": "戸部駅前",
           "lat": 35.4570075,
@@ -91021,8 +90967,8 @@
           "hour": 16,
           "delay_count": 71943,
           "avg_delay_min": 5.4,
-          "available_count": 49307,
-          "empty_count": 3499,
+          "available_count": 49308,
+          "empty_count": 3498,
           "no_port_count": 19137,
           "available_rate": 68.5
         },
@@ -91030,8 +90976,8 @@
           "hour": 17,
           "delay_count": 95493,
           "avg_delay_min": 5.6,
-          "available_count": 65209,
-          "empty_count": 4121,
+          "available_count": 65214,
+          "empty_count": 4116,
           "no_port_count": 26163,
           "available_rate": 68.3
         },
@@ -91253,7 +91199,7 @@
           "delay_count": 16440,
           "avg_delay_min": 4.9,
           "available_rate": 74.7,
-          "empty_rate": 10.9,
+          "empty_rate": 10.8,
           "no_port_rate": 14.5,
           "dest_eval_count": 12995,
           "dest_full_rate": 1.9,
@@ -91455,7 +91401,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-21 23:45:44",
+        "updated_at_jst": "2026-12-22 00:00:49",
         "date_range": "2026-11-28 〜 2026-12-20",
         "total_snapshots": 564,
         "total_valid_delays": 256639,
