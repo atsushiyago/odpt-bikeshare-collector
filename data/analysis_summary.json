@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-22 02:16:01",
+    "updated_at_jst": "2026-12-22 02:31:06",
     "date_range": "2026-11-25 〜 2026-12-22",
     "total_snapshots": 1868,
     "total_valid_delays": 1075166,
-    "overall_available_rate": 70.6,
-    "overall_empty_rate": 4.0,
+    "overall_available_rate": 70.7,
+    "overall_empty_rate": 3.8,
     "overall_no_port_rate": 25.4
   },
   "problem_stops": [
@@ -2744,24 +2744,6 @@
       "dest_eval_count": 1197,
       "dest_full_rate": 5.3,
       "dest_station_name": "鴨居駅前"
-    },
-    {
-      "stop_id": "5836_02",
-      "stop_name": "本牧原",
-      "lat": 35.4231536,
-      "lon": 139.6660031,
-      "delay_count": 3797,
-      "avg_delay_min": 5.6,
-      "available_count": 3210,
-      "empty_count": 587,
-      "no_port_count": 0,
-      "empty_rate": 15.5,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 232,
-      "issue_type": "empty",
-      "dest_eval_count": 1622,
-      "dest_full_rate": 18.9,
-      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "0014_02",
@@ -6076,24 +6058,6 @@
       "dest_station_name": "上大岡駅前"
     },
     {
-      "stop_id": "5836_03",
-      "stop_name": "本牧原",
-      "lat": 35.4235756,
-      "lon": 139.666605,
-      "delay_count": 1429,
-      "avg_delay_min": 5.6,
-      "available_count": 1188,
-      "empty_count": 241,
-      "no_port_count": 0,
-      "empty_rate": 16.9,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 180,
-      "issue_type": "empty",
-      "dest_eval_count": 0,
-      "dest_full_rate": null,
-      "dest_station_name": null
-    },
-    {
       "stop_id": "0242_02",
       "stop_name": "岩井町",
       "lat": 35.4439472,
@@ -6650,24 +6614,6 @@
       "dest_eval_count": 53,
       "dest_full_rate": 1.9,
       "dest_station_name": "センター南駅"
-    },
-    {
-      "stop_id": "5851_02",
-      "stop_name": "本牧宮原",
-      "lat": 35.4273903,
-      "lon": 139.6658184,
-      "delay_count": 4431,
-      "avg_delay_min": 5.5,
-      "available_count": 4221,
-      "empty_count": 210,
-      "no_port_count": 0,
-      "empty_rate": 4.7,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 91,
-      "issue_type": "empty",
-      "dest_eval_count": 1451,
-      "dest_full_rate": 18.2,
-      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "2262_01",
@@ -7766,24 +7712,6 @@
       "dest_eval_count": 18,
       "dest_full_rate": 16.7,
       "dest_station_name": "磯子駅前"
-    },
-    {
-      "stop_id": "9007_04",
-      "stop_name": "和田山口",
-      "lat": 35.4255392,
-      "lon": 139.6661784,
-      "delay_count": 3363,
-      "avg_delay_min": 5.6,
-      "available_count": 3193,
-      "empty_count": 170,
-      "no_port_count": 0,
-      "empty_rate": 5.1,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 50,
-      "issue_type": "empty",
-      "dest_eval_count": 0,
-      "dest_full_rate": null,
-      "dest_station_name": null
     },
     {
       "stop_id": "0030_01",
@@ -12124,24 +12052,6 @@
       "dest_station_name": "横浜駅西口"
     },
     {
-      "stop_id": "5836_01",
-      "stop_name": "本牧原",
-      "lat": 35.4238411,
-      "lon": 139.6659131,
-      "delay_count": 607,
-      "avg_delay_min": 5.7,
-      "available_count": 528,
-      "empty_count": 79,
-      "no_port_count": 0,
-      "empty_rate": 13.0,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 161,
-      "issue_type": "empty",
-      "dest_eval_count": 487,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "桜木町駅前"
-    },
-    {
       "stop_id": "2262_02",
       "stop_name": "白幡",
       "lat": 35.5015461,
@@ -13384,21 +13294,21 @@
       "dest_station_name": null
     },
     {
-      "stop_id": "9007_03",
-      "stop_name": "和田山口",
-      "lat": 35.425352,
-      "lon": 139.6661847,
-      "delay_count": 1598,
-      "avg_delay_min": 5.4,
-      "available_count": 1536,
+      "stop_id": "5851_02",
+      "stop_name": "本牧宮原",
+      "lat": 35.4273903,
+      "lon": 139.6658184,
+      "delay_count": 4431,
+      "avg_delay_min": 5.5,
+      "available_count": 4369,
       "empty_count": 62,
       "no_port_count": 0,
-      "empty_rate": 3.9,
+      "empty_rate": 1.4,
       "no_port_rate": 0.0,
-      "nearest_port_dist_m": 37,
+      "nearest_port_dist_m": 91,
       "issue_type": "empty",
-      "dest_eval_count": 1585,
-      "dest_full_rate": 18.3,
+      "dest_eval_count": 1451,
+      "dest_full_rate": 18.2,
       "dest_station_name": "根岸駅前"
     },
     {
@@ -13490,6 +13400,24 @@
       "dest_eval_count": 27,
       "dest_full_rate": 3.7,
       "dest_station_name": "鴨居駅前"
+    },
+    {
+      "stop_id": "5836_02",
+      "stop_name": "本牧原",
+      "lat": 35.4231536,
+      "lon": 139.6660031,
+      "delay_count": 3797,
+      "avg_delay_min": 5.6,
+      "available_count": 3736,
+      "empty_count": 61,
+      "no_port_count": 0,
+      "empty_rate": 1.6,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 232,
+      "issue_type": "empty",
+      "dest_eval_count": 1622,
+      "dest_full_rate": 18.9,
+      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "5232_01",
@@ -14246,6 +14174,24 @@
       "dest_eval_count": 52,
       "dest_full_rate": 9.6,
       "dest_station_name": "上大岡駅前"
+    },
+    {
+      "stop_id": "9007_04",
+      "stop_name": "和田山口",
+      "lat": 35.4255392,
+      "lon": 139.6661784,
+      "delay_count": 3363,
+      "avg_delay_min": 5.6,
+      "available_count": 3312,
+      "empty_count": 51,
+      "no_port_count": 0,
+      "empty_rate": 1.5,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 50,
+      "issue_type": "empty",
+      "dest_eval_count": 0,
+      "dest_full_rate": null,
+      "dest_station_name": null
     },
     {
       "stop_id": "1836_04",
@@ -16367,6 +16313,24 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 380,
       "issue_type": "no_port",
+      "dest_eval_count": 0,
+      "dest_full_rate": null,
+      "dest_station_name": null
+    },
+    {
+      "stop_id": "5836_03",
+      "stop_name": "本牧原",
+      "lat": 35.4235756,
+      "lon": 139.666605,
+      "delay_count": 1429,
+      "avg_delay_min": 5.6,
+      "available_count": 1394,
+      "empty_count": 35,
+      "no_port_count": 0,
+      "empty_rate": 2.4,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 180,
+      "issue_type": "empty",
       "dest_eval_count": 0,
       "dest_full_rate": null,
       "dest_station_name": null
@@ -19432,24 +19396,6 @@
       "dest_station_name": null
     },
     {
-      "stop_id": "9007_02",
-      "stop_name": "和田山口",
-      "lat": 35.4253584,
-      "lon": 139.6658459,
-      "delay_count": 515,
-      "avg_delay_min": 5.8,
-      "available_count": 495,
-      "empty_count": 20,
-      "no_port_count": 0,
-      "empty_rate": 3.9,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 66,
-      "issue_type": "empty",
-      "dest_eval_count": 421,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "桜木町駅前"
-    },
-    {
       "stop_id": "6011_03",
       "stop_name": "又口橋",
       "lat": 35.5013428,
@@ -20204,6 +20150,24 @@
       "dest_eval_count": 12,
       "dest_full_rate": 0.0,
       "dest_station_name": "センター南駅"
+    },
+    {
+      "stop_id": "9007_03",
+      "stop_name": "和田山口",
+      "lat": 35.425352,
+      "lon": 139.6661847,
+      "delay_count": 1598,
+      "avg_delay_min": 5.4,
+      "available_count": 1581,
+      "empty_count": 17,
+      "no_port_count": 0,
+      "empty_rate": 1.1,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 37,
+      "issue_type": "empty",
+      "dest_eval_count": 1585,
+      "dest_full_rate": 18.3,
+      "dest_station_name": "根岸駅前"
     },
     {
       "stop_id": "0401_01",
@@ -23176,6 +23140,24 @@
       "dest_station_name": "港南台駅前"
     },
     {
+      "stop_id": "5836_01",
+      "stop_name": "本牧原",
+      "lat": 35.4238411,
+      "lon": 139.6659131,
+      "delay_count": 607,
+      "avg_delay_min": 5.7,
+      "available_count": 598,
+      "empty_count": 9,
+      "no_port_count": 0,
+      "empty_rate": 1.5,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 161,
+      "issue_type": "empty",
+      "dest_eval_count": 487,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "桜木町駅前"
+    },
+    {
       "stop_id": "2264_02",
       "stop_name": "篠原池",
       "lat": 35.496412,
@@ -23750,24 +23732,6 @@
       "dest_eval_count": 276,
       "dest_full_rate": 0.0,
       "dest_station_name": "伊勢佐木長者町駅前"
-    },
-    {
-      "stop_id": "9007_01",
-      "stop_name": "和田山口",
-      "lat": 35.4255334,
-      "lon": 139.6658414,
-      "delay_count": 231,
-      "avg_delay_min": 4.5,
-      "available_count": 223,
-      "empty_count": 8,
-      "no_port_count": 0,
-      "empty_rate": 3.5,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 74,
-      "issue_type": "empty",
-      "dest_eval_count": 154,
-      "dest_full_rate": 0.6,
-      "dest_station_name": "桜木町駅前"
     },
     {
       "stop_id": "0007_03",
@@ -24650,6 +24614,24 @@
       "dest_eval_count": 539,
       "dest_full_rate": 2.4,
       "dest_station_name": "センター南駅"
+    },
+    {
+      "stop_id": "9007_02",
+      "stop_name": "和田山口",
+      "lat": 35.4253584,
+      "lon": 139.6658459,
+      "delay_count": 515,
+      "avg_delay_min": 5.8,
+      "available_count": 509,
+      "empty_count": 6,
+      "no_port_count": 0,
+      "empty_rate": 1.2,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 66,
+      "issue_type": "empty",
+      "dest_eval_count": 421,
+      "dest_full_rate": 0.0,
+      "dest_station_name": "桜木町駅前"
     },
     {
       "stop_id": "3213_02",
@@ -25966,24 +25948,6 @@
       "dest_station_name": "星川駅"
     },
     {
-      "stop_id": "0813_01",
-      "stop_name": "大鳥中学校裏",
-      "lat": 35.426745,
-      "lon": 139.6691142,
-      "delay_count": 52,
-      "avg_delay_min": 4.7,
-      "available_count": 48,
-      "empty_count": 4,
-      "no_port_count": 0,
-      "empty_rate": 7.7,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 272,
-      "issue_type": "empty",
-      "dest_eval_count": 52,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "根岸駅前"
-    },
-    {
       "stop_id": "1616_02",
       "stop_name": "けやき公園",
       "lat": 35.4569956,
@@ -26736,24 +26700,6 @@
       "nearest_port_dist_m": 60,
       "issue_type": "empty",
       "dest_eval_count": 40,
-      "dest_full_rate": 0.0,
-      "dest_station_name": "横浜駅前"
-    },
-    {
-      "stop_id": "5852_01",
-      "stop_name": "本牧原南公園前",
-      "lat": 35.4232672,
-      "lon": 139.6674578,
-      "delay_count": 29,
-      "avg_delay_min": 6.2,
-      "available_count": 26,
-      "empty_count": 3,
-      "no_port_count": 0,
-      "empty_rate": 10.3,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 230,
-      "issue_type": "empty",
-      "dest_eval_count": 29,
       "dest_full_rate": 0.0,
       "dest_station_name": "横浜駅前"
     },
@@ -27584,6 +27530,24 @@
       "dest_eval_count": 296,
       "dest_full_rate": 20.6,
       "dest_station_name": "洋光台駅前"
+    },
+    {
+      "stop_id": "9007_01",
+      "stop_name": "和田山口",
+      "lat": 35.4255334,
+      "lon": 139.6658414,
+      "delay_count": 231,
+      "avg_delay_min": 4.5,
+      "available_count": 229,
+      "empty_count": 2,
+      "no_port_count": 0,
+      "empty_rate": 0.9,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 74,
+      "issue_type": "empty",
+      "dest_eval_count": 154,
+      "dest_full_rate": 0.6,
+      "dest_station_name": "桜木町駅前"
     },
     {
       "stop_id": "0826_03",
@@ -30237,17 +30201,17 @@
       "hour": 6,
       "delay_count": 12471,
       "avg_delay_min": 4.4,
-      "available_count": 8885,
-      "empty_count": 314,
+      "available_count": 8887,
+      "empty_count": 312,
       "no_port_count": 3272,
-      "available_rate": 71.2
+      "available_rate": 71.3
     },
     {
       "hour": 7,
       "delay_count": 46815,
       "avg_delay_min": 4.8,
-      "available_count": 30387,
-      "empty_count": 1080,
+      "available_count": 30394,
+      "empty_count": 1073,
       "no_port_count": 15348,
       "available_rate": 64.9
     },
@@ -30255,17 +30219,17 @@
       "hour": 8,
       "delay_count": 96102,
       "avg_delay_min": 5.6,
-      "available_count": 65941,
-      "empty_count": 2933,
+      "available_count": 65981,
+      "empty_count": 2893,
       "no_port_count": 27228,
-      "available_rate": 68.6
+      "available_rate": 68.7
     },
     {
       "hour": 9,
       "delay_count": 63480,
       "avg_delay_min": 5.3,
-      "available_count": 46153,
-      "empty_count": 2156,
+      "available_count": 46181,
+      "empty_count": 2128,
       "no_port_count": 15171,
       "available_rate": 72.7
     },
@@ -30273,8 +30237,8 @@
       "hour": 10,
       "delay_count": 62517,
       "avg_delay_min": 5.1,
-      "available_count": 45891,
-      "empty_count": 2427,
+      "available_count": 45910,
+      "empty_count": 2408,
       "no_port_count": 14199,
       "available_rate": 73.4
     },
@@ -30282,8 +30246,8 @@
       "hour": 11,
       "delay_count": 66803,
       "avg_delay_min": 5.2,
-      "available_count": 48683,
-      "empty_count": 2719,
+      "available_count": 48704,
+      "empty_count": 2698,
       "no_port_count": 15401,
       "available_rate": 72.9
     },
@@ -30291,109 +30255,109 @@
       "hour": 12,
       "delay_count": 68828,
       "avg_delay_min": 5.2,
-      "available_count": 49652,
-      "empty_count": 2886,
+      "available_count": 49684,
+      "empty_count": 2854,
       "no_port_count": 16290,
-      "available_rate": 72.1
+      "available_rate": 72.2
     },
     {
       "hour": 13,
       "delay_count": 64728,
       "avg_delay_min": 5.2,
-      "available_count": 47040,
-      "empty_count": 2709,
+      "available_count": 47097,
+      "empty_count": 2652,
       "no_port_count": 14979,
-      "available_rate": 72.7
+      "available_rate": 72.8
     },
     {
       "hour": 14,
       "delay_count": 64799,
       "avg_delay_min": 5.2,
-      "available_count": 46709,
-      "empty_count": 2831,
+      "available_count": 46811,
+      "empty_count": 2729,
       "no_port_count": 15259,
-      "available_rate": 72.1
+      "available_rate": 72.2
     },
     {
       "hour": 15,
       "delay_count": 78873,
       "avg_delay_min": 5.3,
-      "available_count": 56158,
-      "empty_count": 3532,
+      "available_count": 56311,
+      "empty_count": 3379,
       "no_port_count": 19183,
-      "available_rate": 71.2
+      "available_rate": 71.4
     },
     {
       "hour": 16,
       "delay_count": 99547,
       "avg_delay_min": 5.5,
-      "available_count": 69234,
-      "empty_count": 4643,
+      "available_count": 69428,
+      "empty_count": 4449,
       "no_port_count": 25670,
-      "available_rate": 69.5
+      "available_rate": 69.7
     },
     {
       "hour": 17,
       "delay_count": 127559,
       "avg_delay_min": 5.8,
-      "available_count": 88390,
-      "empty_count": 5414,
+      "available_count": 88511,
+      "empty_count": 5293,
       "no_port_count": 33755,
-      "available_rate": 69.3
+      "available_rate": 69.4
     },
     {
       "hour": 18,
       "delay_count": 105839,
       "avg_delay_min": 5.8,
-      "available_count": 72979,
-      "empty_count": 4496,
+      "available_count": 73146,
+      "empty_count": 4329,
       "no_port_count": 28364,
-      "available_rate": 69.0
+      "available_rate": 69.1
     },
     {
       "hour": 19,
       "delay_count": 51579,
       "avg_delay_min": 5.7,
-      "available_count": 36376,
-      "empty_count": 2060,
+      "available_count": 36442,
+      "empty_count": 1994,
       "no_port_count": 13143,
-      "available_rate": 70.5
+      "available_rate": 70.7
     },
     {
       "hour": 20,
       "delay_count": 29549,
       "avg_delay_min": 5.2,
-      "available_count": 21253,
-      "empty_count": 1046,
+      "available_count": 21294,
+      "empty_count": 1005,
       "no_port_count": 7250,
-      "available_rate": 71.9
+      "available_rate": 72.1
     },
     {
       "hour": 21,
       "delay_count": 21583,
       "avg_delay_min": 4.6,
-      "available_count": 15545,
-      "empty_count": 880,
+      "available_count": 15601,
+      "empty_count": 824,
       "no_port_count": 5158,
-      "available_rate": 72.0
+      "available_rate": 72.3
     },
     {
       "hour": 22,
       "delay_count": 12232,
       "avg_delay_min": 5.2,
-      "available_count": 8713,
-      "empty_count": 322,
+      "available_count": 8738,
+      "empty_count": 297,
       "no_port_count": 3197,
-      "available_rate": 71.2
+      "available_rate": 71.4
     },
     {
       "hour": 23,
       "delay_count": 1821,
       "avg_delay_min": 4.7,
-      "available_count": 1188,
-      "empty_count": 62,
+      "available_count": 1198,
+      "empty_count": 52,
       "no_port_count": 571,
-      "available_rate": 65.2
+      "available_rate": 65.8
     }
   ],
   "route_summary": [
@@ -30426,8 +30390,8 @@
       "route_name": "101系統",
       "delay_count": 55654,
       "avg_delay_min": 5.7,
-      "available_rate": 85.9,
-      "empty_rate": 4.7,
+      "available_rate": 86.2,
+      "empty_rate": 4.3,
       "no_port_rate": 9.4,
       "dest_eval_count": 33592,
       "dest_full_rate": 11.3,
@@ -30438,8 +30402,8 @@
       "route_name": "058系統",
       "delay_count": 43534,
       "avg_delay_min": 5.7,
-      "available_rate": 83.8,
-      "empty_rate": 2.1,
+      "available_rate": 84.2,
+      "empty_rate": 1.7,
       "no_port_rate": 14.1,
       "dest_eval_count": 38147,
       "dest_full_rate": 15.0,
@@ -30450,8 +30414,8 @@
       "route_name": "106系統",
       "delay_count": 41035,
       "avg_delay_min": 5.8,
-      "available_rate": 64.1,
-      "empty_rate": 2.3,
+      "available_rate": 64.4,
+      "empty_rate": 2.0,
       "no_port_rate": 33.6,
       "dest_eval_count": 9120,
       "dest_full_rate": 7.7,
@@ -30462,8 +30426,8 @@
       "route_name": "008系統",
       "delay_count": 35450,
       "avg_delay_min": 5.5,
-      "available_rate": 67.9,
-      "empty_rate": 1.1,
+      "available_rate": 68.7,
+      "empty_rate": 0.3,
       "no_port_rate": 31.0,
       "dest_eval_count": 13093,
       "dest_full_rate": 0.0,
@@ -30474,8 +30438,8 @@
       "route_name": "105系統",
       "delay_count": 34749,
       "avg_delay_min": 5.3,
-      "available_rate": 72.9,
-      "empty_rate": 3.4,
+      "available_rate": 73.7,
+      "empty_rate": 2.6,
       "no_port_rate": 23.7,
       "dest_eval_count": 14876,
       "dest_full_rate": 0.0,
@@ -30761,12 +30725,12 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-22 02:16:01",
+        "updated_at_jst": "2026-12-22 02:31:06",
         "date_range": "2026-11-25 〜 2026-12-22",
         "total_snapshots": 1868,
         "total_valid_delays": 1075166,
-        "overall_available_rate": 70.6,
-        "overall_empty_rate": 4.0,
+        "overall_available_rate": 70.7,
+        "overall_empty_rate": 3.8,
         "overall_no_port_rate": 25.4
       },
       "problem_stops": [
@@ -33505,24 +33469,6 @@
           "dest_eval_count": 1197,
           "dest_full_rate": 5.3,
           "dest_station_name": "鴨居駅前"
-        },
-        {
-          "stop_id": "5836_02",
-          "stop_name": "本牧原",
-          "lat": 35.4231536,
-          "lon": 139.6660031,
-          "delay_count": 3797,
-          "avg_delay_min": 5.6,
-          "available_count": 3210,
-          "empty_count": 587,
-          "no_port_count": 0,
-          "empty_rate": 15.5,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 232,
-          "issue_type": "empty",
-          "dest_eval_count": 1622,
-          "dest_full_rate": 18.9,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "0014_02",
@@ -36837,24 +36783,6 @@
           "dest_station_name": "上大岡駅前"
         },
         {
-          "stop_id": "5836_03",
-          "stop_name": "本牧原",
-          "lat": 35.4235756,
-          "lon": 139.666605,
-          "delay_count": 1429,
-          "avg_delay_min": 5.6,
-          "available_count": 1188,
-          "empty_count": 241,
-          "no_port_count": 0,
-          "empty_rate": 16.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 180,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
-        },
-        {
           "stop_id": "0242_02",
           "stop_name": "岩井町",
           "lat": 35.4439472,
@@ -37411,24 +37339,6 @@
           "dest_eval_count": 53,
           "dest_full_rate": 1.9,
           "dest_station_name": "センター南駅"
-        },
-        {
-          "stop_id": "5851_02",
-          "stop_name": "本牧宮原",
-          "lat": 35.4273903,
-          "lon": 139.6658184,
-          "delay_count": 4431,
-          "avg_delay_min": 5.5,
-          "available_count": 4221,
-          "empty_count": 210,
-          "no_port_count": 0,
-          "empty_rate": 4.7,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 91,
-          "issue_type": "empty",
-          "dest_eval_count": 1451,
-          "dest_full_rate": 18.2,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "2262_01",
@@ -38527,24 +38437,6 @@
           "dest_eval_count": 18,
           "dest_full_rate": 16.7,
           "dest_station_name": "磯子駅前"
-        },
-        {
-          "stop_id": "9007_04",
-          "stop_name": "和田山口",
-          "lat": 35.4255392,
-          "lon": 139.6661784,
-          "delay_count": 3363,
-          "avg_delay_min": 5.6,
-          "available_count": 3193,
-          "empty_count": 170,
-          "no_port_count": 0,
-          "empty_rate": 5.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 50,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
         },
         {
           "stop_id": "0030_01",
@@ -42885,24 +42777,6 @@
           "dest_station_name": "横浜駅西口"
         },
         {
-          "stop_id": "5836_01",
-          "stop_name": "本牧原",
-          "lat": 35.4238411,
-          "lon": 139.6659131,
-          "delay_count": 607,
-          "avg_delay_min": 5.7,
-          "available_count": 528,
-          "empty_count": 79,
-          "no_port_count": 0,
-          "empty_rate": 13.0,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 161,
-          "issue_type": "empty",
-          "dest_eval_count": 487,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "2262_02",
           "stop_name": "白幡",
           "lat": 35.5015461,
@@ -44145,21 +44019,21 @@
           "dest_station_name": null
         },
         {
-          "stop_id": "9007_03",
-          "stop_name": "和田山口",
-          "lat": 35.425352,
-          "lon": 139.6661847,
-          "delay_count": 1598,
-          "avg_delay_min": 5.4,
-          "available_count": 1536,
+          "stop_id": "5851_02",
+          "stop_name": "本牧宮原",
+          "lat": 35.4273903,
+          "lon": 139.6658184,
+          "delay_count": 4431,
+          "avg_delay_min": 5.5,
+          "available_count": 4369,
           "empty_count": 62,
           "no_port_count": 0,
-          "empty_rate": 3.9,
+          "empty_rate": 1.4,
           "no_port_rate": 0.0,
-          "nearest_port_dist_m": 37,
+          "nearest_port_dist_m": 91,
           "issue_type": "empty",
-          "dest_eval_count": 1585,
-          "dest_full_rate": 18.3,
+          "dest_eval_count": 1451,
+          "dest_full_rate": 18.2,
           "dest_station_name": "根岸駅前"
         },
         {
@@ -44251,6 +44125,24 @@
           "dest_eval_count": 27,
           "dest_full_rate": 3.7,
           "dest_station_name": "鴨居駅前"
+        },
+        {
+          "stop_id": "5836_02",
+          "stop_name": "本牧原",
+          "lat": 35.4231536,
+          "lon": 139.6660031,
+          "delay_count": 3797,
+          "avg_delay_min": 5.6,
+          "available_count": 3736,
+          "empty_count": 61,
+          "no_port_count": 0,
+          "empty_rate": 1.6,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 232,
+          "issue_type": "empty",
+          "dest_eval_count": 1622,
+          "dest_full_rate": 18.9,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "5232_01",
@@ -45007,6 +44899,24 @@
           "dest_eval_count": 52,
           "dest_full_rate": 9.6,
           "dest_station_name": "上大岡駅前"
+        },
+        {
+          "stop_id": "9007_04",
+          "stop_name": "和田山口",
+          "lat": 35.4255392,
+          "lon": 139.6661784,
+          "delay_count": 3363,
+          "avg_delay_min": 5.6,
+          "available_count": 3312,
+          "empty_count": 51,
+          "no_port_count": 0,
+          "empty_rate": 1.5,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 50,
+          "issue_type": "empty",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
         },
         {
           "stop_id": "1836_04",
@@ -47128,6 +47038,24 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 380,
           "issue_type": "no_port",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
+        },
+        {
+          "stop_id": "5836_03",
+          "stop_name": "本牧原",
+          "lat": 35.4235756,
+          "lon": 139.666605,
+          "delay_count": 1429,
+          "avg_delay_min": 5.6,
+          "available_count": 1394,
+          "empty_count": 35,
+          "no_port_count": 0,
+          "empty_rate": 2.4,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 180,
+          "issue_type": "empty",
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
@@ -50193,24 +50121,6 @@
           "dest_station_name": null
         },
         {
-          "stop_id": "9007_02",
-          "stop_name": "和田山口",
-          "lat": 35.4253584,
-          "lon": 139.6658459,
-          "delay_count": 515,
-          "avg_delay_min": 5.8,
-          "available_count": 495,
-          "empty_count": 20,
-          "no_port_count": 0,
-          "empty_rate": 3.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 66,
-          "issue_type": "empty",
-          "dest_eval_count": 421,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "6011_03",
           "stop_name": "又口橋",
           "lat": 35.5013428,
@@ -50965,6 +50875,24 @@
           "dest_eval_count": 12,
           "dest_full_rate": 0.0,
           "dest_station_name": "センター南駅"
+        },
+        {
+          "stop_id": "9007_03",
+          "stop_name": "和田山口",
+          "lat": 35.425352,
+          "lon": 139.6661847,
+          "delay_count": 1598,
+          "avg_delay_min": 5.4,
+          "available_count": 1581,
+          "empty_count": 17,
+          "no_port_count": 0,
+          "empty_rate": 1.1,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 37,
+          "issue_type": "empty",
+          "dest_eval_count": 1585,
+          "dest_full_rate": 18.3,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "0401_01",
@@ -53937,6 +53865,24 @@
           "dest_station_name": "港南台駅前"
         },
         {
+          "stop_id": "5836_01",
+          "stop_name": "本牧原",
+          "lat": 35.4238411,
+          "lon": 139.6659131,
+          "delay_count": 607,
+          "avg_delay_min": 5.7,
+          "available_count": 598,
+          "empty_count": 9,
+          "no_port_count": 0,
+          "empty_rate": 1.5,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 161,
+          "issue_type": "empty",
+          "dest_eval_count": 487,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "桜木町駅前"
+        },
+        {
           "stop_id": "2264_02",
           "stop_name": "篠原池",
           "lat": 35.496412,
@@ -54511,24 +54457,6 @@
           "dest_eval_count": 276,
           "dest_full_rate": 0.0,
           "dest_station_name": "伊勢佐木長者町駅前"
-        },
-        {
-          "stop_id": "9007_01",
-          "stop_name": "和田山口",
-          "lat": 35.4255334,
-          "lon": 139.6658414,
-          "delay_count": 231,
-          "avg_delay_min": 4.5,
-          "available_count": 223,
-          "empty_count": 8,
-          "no_port_count": 0,
-          "empty_rate": 3.5,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 74,
-          "issue_type": "empty",
-          "dest_eval_count": 154,
-          "dest_full_rate": 0.6,
-          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "0007_03",
@@ -55411,6 +55339,24 @@
           "dest_eval_count": 539,
           "dest_full_rate": 2.4,
           "dest_station_name": "センター南駅"
+        },
+        {
+          "stop_id": "9007_02",
+          "stop_name": "和田山口",
+          "lat": 35.4253584,
+          "lon": 139.6658459,
+          "delay_count": 515,
+          "avg_delay_min": 5.8,
+          "available_count": 509,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 1.2,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 66,
+          "issue_type": "empty",
+          "dest_eval_count": 421,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "3213_02",
@@ -56727,24 +56673,6 @@
           "dest_station_name": "星川駅"
         },
         {
-          "stop_id": "0813_01",
-          "stop_name": "大鳥中学校裏",
-          "lat": 35.426745,
-          "lon": 139.6691142,
-          "delay_count": 52,
-          "avg_delay_min": 4.7,
-          "available_count": 48,
-          "empty_count": 4,
-          "no_port_count": 0,
-          "empty_rate": 7.7,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 272,
-          "issue_type": "empty",
-          "dest_eval_count": 52,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "1616_02",
           "stop_name": "けやき公園",
           "lat": 35.4569956,
@@ -57497,24 +57425,6 @@
           "nearest_port_dist_m": 60,
           "issue_type": "empty",
           "dest_eval_count": 40,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅前"
-        },
-        {
-          "stop_id": "5852_01",
-          "stop_name": "本牧原南公園前",
-          "lat": 35.4232672,
-          "lon": 139.6674578,
-          "delay_count": 29,
-          "avg_delay_min": 6.2,
-          "available_count": 26,
-          "empty_count": 3,
-          "no_port_count": 0,
-          "empty_rate": 10.3,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 230,
-          "issue_type": "empty",
-          "dest_eval_count": 29,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅前"
         },
@@ -58345,6 +58255,24 @@
           "dest_eval_count": 296,
           "dest_full_rate": 20.6,
           "dest_station_name": "洋光台駅前"
+        },
+        {
+          "stop_id": "9007_01",
+          "stop_name": "和田山口",
+          "lat": 35.4255334,
+          "lon": 139.6658414,
+          "delay_count": 231,
+          "avg_delay_min": 4.5,
+          "available_count": 229,
+          "empty_count": 2,
+          "no_port_count": 0,
+          "empty_rate": 0.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 74,
+          "issue_type": "empty",
+          "dest_eval_count": 154,
+          "dest_full_rate": 0.6,
+          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "0826_03",
@@ -60998,17 +60926,17 @@
           "hour": 6,
           "delay_count": 12471,
           "avg_delay_min": 4.4,
-          "available_count": 8885,
-          "empty_count": 314,
+          "available_count": 8887,
+          "empty_count": 312,
           "no_port_count": 3272,
-          "available_rate": 71.2
+          "available_rate": 71.3
         },
         {
           "hour": 7,
           "delay_count": 46815,
           "avg_delay_min": 4.8,
-          "available_count": 30387,
-          "empty_count": 1080,
+          "available_count": 30394,
+          "empty_count": 1073,
           "no_port_count": 15348,
           "available_rate": 64.9
         },
@@ -61016,17 +60944,17 @@
           "hour": 8,
           "delay_count": 96102,
           "avg_delay_min": 5.6,
-          "available_count": 65941,
-          "empty_count": 2933,
+          "available_count": 65981,
+          "empty_count": 2893,
           "no_port_count": 27228,
-          "available_rate": 68.6
+          "available_rate": 68.7
         },
         {
           "hour": 9,
           "delay_count": 63480,
           "avg_delay_min": 5.3,
-          "available_count": 46153,
-          "empty_count": 2156,
+          "available_count": 46181,
+          "empty_count": 2128,
           "no_port_count": 15171,
           "available_rate": 72.7
         },
@@ -61034,8 +60962,8 @@
           "hour": 10,
           "delay_count": 62517,
           "avg_delay_min": 5.1,
-          "available_count": 45891,
-          "empty_count": 2427,
+          "available_count": 45910,
+          "empty_count": 2408,
           "no_port_count": 14199,
           "available_rate": 73.4
         },
@@ -61043,8 +60971,8 @@
           "hour": 11,
           "delay_count": 66803,
           "avg_delay_min": 5.2,
-          "available_count": 48683,
-          "empty_count": 2719,
+          "available_count": 48704,
+          "empty_count": 2698,
           "no_port_count": 15401,
           "available_rate": 72.9
         },
@@ -61052,109 +60980,109 @@
           "hour": 12,
           "delay_count": 68828,
           "avg_delay_min": 5.2,
-          "available_count": 49652,
-          "empty_count": 2886,
+          "available_count": 49684,
+          "empty_count": 2854,
           "no_port_count": 16290,
-          "available_rate": 72.1
+          "available_rate": 72.2
         },
         {
           "hour": 13,
           "delay_count": 64728,
           "avg_delay_min": 5.2,
-          "available_count": 47040,
-          "empty_count": 2709,
+          "available_count": 47097,
+          "empty_count": 2652,
           "no_port_count": 14979,
-          "available_rate": 72.7
+          "available_rate": 72.8
         },
         {
           "hour": 14,
           "delay_count": 64799,
           "avg_delay_min": 5.2,
-          "available_count": 46709,
-          "empty_count": 2831,
+          "available_count": 46811,
+          "empty_count": 2729,
           "no_port_count": 15259,
-          "available_rate": 72.1
+          "available_rate": 72.2
         },
         {
           "hour": 15,
           "delay_count": 78873,
           "avg_delay_min": 5.3,
-          "available_count": 56158,
-          "empty_count": 3532,
+          "available_count": 56311,
+          "empty_count": 3379,
           "no_port_count": 19183,
-          "available_rate": 71.2
+          "available_rate": 71.4
         },
         {
           "hour": 16,
           "delay_count": 99547,
           "avg_delay_min": 5.5,
-          "available_count": 69234,
-          "empty_count": 4643,
+          "available_count": 69428,
+          "empty_count": 4449,
           "no_port_count": 25670,
-          "available_rate": 69.5
+          "available_rate": 69.7
         },
         {
           "hour": 17,
           "delay_count": 127559,
           "avg_delay_min": 5.8,
-          "available_count": 88390,
-          "empty_count": 5414,
+          "available_count": 88511,
+          "empty_count": 5293,
           "no_port_count": 33755,
-          "available_rate": 69.3
+          "available_rate": 69.4
         },
         {
           "hour": 18,
           "delay_count": 105839,
           "avg_delay_min": 5.8,
-          "available_count": 72979,
-          "empty_count": 4496,
+          "available_count": 73146,
+          "empty_count": 4329,
           "no_port_count": 28364,
-          "available_rate": 69.0
+          "available_rate": 69.1
         },
         {
           "hour": 19,
           "delay_count": 51579,
           "avg_delay_min": 5.7,
-          "available_count": 36376,
-          "empty_count": 2060,
+          "available_count": 36442,
+          "empty_count": 1994,
           "no_port_count": 13143,
-          "available_rate": 70.5
+          "available_rate": 70.7
         },
         {
           "hour": 20,
           "delay_count": 29549,
           "avg_delay_min": 5.2,
-          "available_count": 21253,
-          "empty_count": 1046,
+          "available_count": 21294,
+          "empty_count": 1005,
           "no_port_count": 7250,
-          "available_rate": 71.9
+          "available_rate": 72.1
         },
         {
           "hour": 21,
           "delay_count": 21583,
           "avg_delay_min": 4.6,
-          "available_count": 15545,
-          "empty_count": 880,
+          "available_count": 15601,
+          "empty_count": 824,
           "no_port_count": 5158,
-          "available_rate": 72.0
+          "available_rate": 72.3
         },
         {
           "hour": 22,
           "delay_count": 12232,
           "avg_delay_min": 5.2,
-          "available_count": 8713,
-          "empty_count": 322,
+          "available_count": 8738,
+          "empty_count": 297,
           "no_port_count": 3197,
-          "available_rate": 71.2
+          "available_rate": 71.4
         },
         {
           "hour": 23,
           "delay_count": 1821,
           "avg_delay_min": 4.7,
-          "available_count": 1188,
-          "empty_count": 62,
+          "available_count": 1198,
+          "empty_count": 52,
           "no_port_count": 571,
-          "available_rate": 65.2
+          "available_rate": 65.8
         }
       ],
       "route_summary": [
@@ -61187,8 +61115,8 @@
           "route_name": "101系統",
           "delay_count": 55654,
           "avg_delay_min": 5.7,
-          "available_rate": 85.9,
-          "empty_rate": 4.7,
+          "available_rate": 86.2,
+          "empty_rate": 4.3,
           "no_port_rate": 9.4,
           "dest_eval_count": 33592,
           "dest_full_rate": 11.3,
@@ -61199,8 +61127,8 @@
           "route_name": "058系統",
           "delay_count": 43534,
           "avg_delay_min": 5.7,
-          "available_rate": 83.8,
-          "empty_rate": 2.1,
+          "available_rate": 84.2,
+          "empty_rate": 1.7,
           "no_port_rate": 14.1,
           "dest_eval_count": 38147,
           "dest_full_rate": 15.0,
@@ -61211,8 +61139,8 @@
           "route_name": "106系統",
           "delay_count": 41035,
           "avg_delay_min": 5.8,
-          "available_rate": 64.1,
-          "empty_rate": 2.3,
+          "available_rate": 64.4,
+          "empty_rate": 2.0,
           "no_port_rate": 33.6,
           "dest_eval_count": 9120,
           "dest_full_rate": 7.7,
@@ -61223,8 +61151,8 @@
           "route_name": "008系統",
           "delay_count": 35450,
           "avg_delay_min": 5.5,
-          "available_rate": 67.9,
-          "empty_rate": 1.1,
+          "available_rate": 68.7,
+          "empty_rate": 0.3,
           "no_port_rate": 31.0,
           "dest_eval_count": 13093,
           "dest_full_rate": 0.0,
@@ -61235,8 +61163,8 @@
           "route_name": "105系統",
           "delay_count": 34749,
           "avg_delay_min": 5.3,
-          "available_rate": 72.9,
-          "empty_rate": 3.4,
+          "available_rate": 73.7,
+          "empty_rate": 2.6,
           "no_port_rate": 23.7,
           "dest_eval_count": 14876,
           "dest_full_rate": 0.0,
@@ -61522,12 +61450,12 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-22 02:16:01",
+        "updated_at_jst": "2026-12-22 02:31:06",
         "date_range": "2026-11-25 〜 2026-12-22",
         "total_snapshots": 1304,
         "total_valid_delays": 818527,
-        "overall_available_rate": 69.6,
-        "overall_empty_rate": 4.2,
+        "overall_available_rate": 69.7,
+        "overall_empty_rate": 4.1,
         "overall_no_port_rate": 26.2
       },
       "problem_stops": [
@@ -64338,24 +64266,6 @@
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
-        },
-        {
-          "stop_id": "5836_02",
-          "stop_name": "本牧原",
-          "lat": 35.4231536,
-          "lon": 139.6660031,
-          "delay_count": 2720,
-          "avg_delay_min": 5.5,
-          "available_count": 2269,
-          "empty_count": 451,
-          "no_port_count": 0,
-          "empty_rate": 16.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 232,
-          "issue_type": "empty",
-          "dest_eval_count": 1098,
-          "dest_full_rate": 20.7,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "5858_01",
@@ -67580,24 +67490,6 @@
           "dest_station_name": "中山駅前"
         },
         {
-          "stop_id": "5836_03",
-          "stop_name": "本牧原",
-          "lat": 35.4235756,
-          "lon": 139.666605,
-          "delay_count": 1041,
-          "avg_delay_min": 5.6,
-          "available_count": 861,
-          "empty_count": 180,
-          "no_port_count": 0,
-          "empty_rate": 17.3,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 180,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
-        },
-        {
           "stop_id": "6406_01",
           "stop_name": "麦田町",
           "lat": 35.434142,
@@ -68640,24 +68532,6 @@
           "dest_eval_count": 152,
           "dest_full_rate": 2.6,
           "dest_station_name": "青葉台駅"
-        },
-        {
-          "stop_id": "5851_02",
-          "stop_name": "本牧宮原",
-          "lat": 35.4273903,
-          "lon": 139.6658184,
-          "delay_count": 3169,
-          "avg_delay_min": 5.4,
-          "available_count": 3018,
-          "empty_count": 151,
-          "no_port_count": 0,
-          "empty_rate": 4.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 91,
-          "issue_type": "empty",
-          "dest_eval_count": 976,
-          "dest_full_rate": 20.0,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "4223_01",
@@ -69990,24 +69864,6 @@
           "dest_eval_count": 122,
           "dest_full_rate": 32.0,
           "dest_station_name": "新子安駅西口"
-        },
-        {
-          "stop_id": "9007_04",
-          "stop_name": "和田山口",
-          "lat": 35.4255392,
-          "lon": 139.6661784,
-          "delay_count": 2485,
-          "avg_delay_min": 5.6,
-          "available_count": 2364,
-          "empty_count": 121,
-          "no_port_count": 0,
-          "empty_rate": 4.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 50,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
         },
         {
           "stop_id": "1848_02",
@@ -73196,24 +73052,6 @@
           "dest_station_name": "横浜駅西口"
         },
         {
-          "stop_id": "5836_01",
-          "stop_name": "本牧原",
-          "lat": 35.4238411,
-          "lon": 139.6659131,
-          "delay_count": 472,
-          "avg_delay_min": 6.0,
-          "available_count": 404,
-          "empty_count": 68,
-          "no_port_count": 0,
-          "empty_rate": 14.4,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 161,
-          "issue_type": "empty",
-          "dest_eval_count": 372,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "0028_01",
           "stop_name": "安善橋",
           "lat": 35.4963625,
@@ -73752,6 +73590,42 @@
           "dest_eval_count": 63,
           "dest_full_rate": 7.9,
           "dest_station_name": "上大岡駅前"
+        },
+        {
+          "stop_id": "5851_02",
+          "stop_name": "本牧宮原",
+          "lat": 35.4273903,
+          "lon": 139.6658184,
+          "delay_count": 3169,
+          "avg_delay_min": 5.4,
+          "available_count": 3107,
+          "empty_count": 62,
+          "no_port_count": 0,
+          "empty_rate": 2.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 91,
+          "issue_type": "empty",
+          "dest_eval_count": 976,
+          "dest_full_rate": 20.0,
+          "dest_station_name": "根岸駅前"
+        },
+        {
+          "stop_id": "5836_02",
+          "stop_name": "本牧原",
+          "lat": 35.4231536,
+          "lon": 139.6660031,
+          "delay_count": 2720,
+          "avg_delay_min": 5.5,
+          "available_count": 2659,
+          "empty_count": 61,
+          "no_port_count": 0,
+          "empty_rate": 2.2,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 232,
+          "issue_type": "empty",
+          "dest_eval_count": 1098,
+          "dest_full_rate": 20.7,
+          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "2038_04",
@@ -74688,6 +74562,24 @@
           "dest_eval_count": 51,
           "dest_full_rate": 5.9,
           "dest_station_name": "中山駅北口"
+        },
+        {
+          "stop_id": "9007_04",
+          "stop_name": "和田山口",
+          "lat": 35.4255392,
+          "lon": 139.6661784,
+          "delay_count": 2485,
+          "avg_delay_min": 5.6,
+          "available_count": 2434,
+          "empty_count": 51,
+          "no_port_count": 0,
+          "empty_rate": 2.1,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 50,
+          "issue_type": "empty",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
         },
         {
           "stop_id": "0014_01",
@@ -75860,24 +75752,6 @@
           "dest_station_name": "根岸駅前"
         },
         {
-          "stop_id": "9007_03",
-          "stop_name": "和田山口",
-          "lat": 35.425352,
-          "lon": 139.6661847,
-          "delay_count": 1085,
-          "avg_delay_min": 5.2,
-          "available_count": 1043,
-          "empty_count": 42,
-          "no_port_count": 0,
-          "empty_rate": 3.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 37,
-          "issue_type": "empty",
-          "dest_eval_count": 1076,
-          "dest_full_rate": 19.9,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "6210_01",
           "stop_name": "三ツ沢下町駅前",
           "lat": 35.4765781,
@@ -76650,6 +76524,24 @@
           "dest_eval_count": 36,
           "dest_full_rate": 5.6,
           "dest_station_name": "洋光台駅前"
+        },
+        {
+          "stop_id": "5836_03",
+          "stop_name": "本牧原",
+          "lat": 35.4235756,
+          "lon": 139.666605,
+          "delay_count": 1041,
+          "avg_delay_min": 5.6,
+          "available_count": 1006,
+          "empty_count": 35,
+          "no_port_count": 0,
+          "empty_rate": 3.4,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 180,
+          "issue_type": "empty",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
         },
         {
           "stop_id": "2611_01",
@@ -80306,6 +80198,24 @@
           "dest_station_name": "鶴見駅西口"
         },
         {
+          "stop_id": "9007_03",
+          "stop_name": "和田山口",
+          "lat": 35.425352,
+          "lon": 139.6661847,
+          "delay_count": 1085,
+          "avg_delay_min": 5.2,
+          "available_count": 1068,
+          "empty_count": 17,
+          "no_port_count": 0,
+          "empty_rate": 1.6,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 37,
+          "issue_type": "empty",
+          "dest_eval_count": 1076,
+          "dest_full_rate": 19.9,
+          "dest_station_name": "根岸駅前"
+        },
+        {
           "stop_id": "5023_01",
           "stop_name": "浜松町",
           "lat": 35.4549859,
@@ -81204,24 +81114,6 @@
           "dest_eval_count": 178,
           "dest_full_rate": 0.0,
           "dest_station_name": "横浜駅西口"
-        },
-        {
-          "stop_id": "9007_02",
-          "stop_name": "和田山口",
-          "lat": 35.4253584,
-          "lon": 139.6658459,
-          "delay_count": 412,
-          "avg_delay_min": 6.1,
-          "available_count": 397,
-          "empty_count": 15,
-          "no_port_count": 0,
-          "empty_rate": 3.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 66,
-          "issue_type": "empty",
-          "dest_eval_count": 328,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "2266_01",
@@ -83582,6 +83474,24 @@
           "dest_station_name": "新横浜駅前"
         },
         {
+          "stop_id": "5836_01",
+          "stop_name": "本牧原",
+          "lat": 35.4238411,
+          "lon": 139.6659131,
+          "delay_count": 472,
+          "avg_delay_min": 6.0,
+          "available_count": 463,
+          "empty_count": 9,
+          "no_port_count": 0,
+          "empty_rate": 1.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 161,
+          "issue_type": "empty",
+          "dest_eval_count": 372,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "桜木町駅前"
+        },
+        {
           "stop_id": "3211_03",
           "stop_name": "長者町１丁目",
           "lat": 35.4380331,
@@ -84608,24 +84518,6 @@
           "dest_station_name": "横浜駅前"
         },
         {
-          "stop_id": "9007_01",
-          "stop_name": "和田山口",
-          "lat": 35.4255334,
-          "lon": 139.6658414,
-          "delay_count": 183,
-          "avg_delay_min": 4.7,
-          "available_count": 176,
-          "empty_count": 7,
-          "no_port_count": 0,
-          "empty_rate": 3.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 74,
-          "issue_type": "empty",
-          "dest_eval_count": 123,
-          "dest_full_rate": 0.8,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "7810_02",
           "stop_name": "横浜橋",
           "lat": 35.4393761,
@@ -85146,6 +85038,24 @@
           "dest_eval_count": 469,
           "dest_full_rate": 0.0,
           "dest_station_name": "港南台駅前"
+        },
+        {
+          "stop_id": "9007_02",
+          "stop_name": "和田山口",
+          "lat": 35.4253584,
+          "lon": 139.6658459,
+          "delay_count": 412,
+          "avg_delay_min": 6.1,
+          "available_count": 406,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 1.5,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 66,
+          "issue_type": "empty",
+          "dest_eval_count": 328,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "3213_02",
@@ -86624,24 +86534,6 @@
           "dest_station_name": "星川駅"
         },
         {
-          "stop_id": "0813_01",
-          "stop_name": "大鳥中学校裏",
-          "lat": 35.426745,
-          "lon": 139.6691142,
-          "delay_count": 51,
-          "avg_delay_min": 4.8,
-          "available_count": 47,
-          "empty_count": 4,
-          "no_port_count": 0,
-          "empty_rate": 7.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 272,
-          "issue_type": "empty",
-          "dest_eval_count": 51,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "1616_01",
           "stop_name": "けやき公園",
           "lat": 35.4561642,
@@ -87542,24 +87434,6 @@
           "dest_station_name": "桜木町駅前"
         },
         {
-          "stop_id": "5852_01",
-          "stop_name": "本牧原南公園前",
-          "lat": 35.4232672,
-          "lon": 139.6674578,
-          "delay_count": 20,
-          "avg_delay_min": 7.0,
-          "available_count": 17,
-          "empty_count": 3,
-          "no_port_count": 0,
-          "empty_rate": 15.0,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 230,
-          "issue_type": "empty",
-          "dest_eval_count": 20,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "横浜駅前"
-        },
-        {
           "stop_id": "2256_01",
           "stop_name": "白根不動入口",
           "lat": 35.4790353,
@@ -88206,6 +88080,24 @@
           "dest_eval_count": 301,
           "dest_full_rate": 2.0,
           "dest_station_name": "新横浜駅前"
+        },
+        {
+          "stop_id": "9007_01",
+          "stop_name": "和田山口",
+          "lat": 35.4255334,
+          "lon": 139.6658414,
+          "delay_count": 183,
+          "avg_delay_min": 4.7,
+          "available_count": 181,
+          "empty_count": 2,
+          "no_port_count": 0,
+          "empty_rate": 1.1,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 74,
+          "issue_type": "empty",
+          "dest_eval_count": 123,
+          "dest_full_rate": 0.8,
+          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "1836_03",
@@ -90985,17 +90877,17 @@
           "hour": 6,
           "delay_count": 10721,
           "avg_delay_min": 4.4,
-          "available_count": 7563,
-          "empty_count": 260,
+          "available_count": 7565,
+          "empty_count": 258,
           "no_port_count": 2898,
-          "available_rate": 70.5
+          "available_rate": 70.6
         },
         {
           "hour": 7,
           "delay_count": 43419,
           "avg_delay_min": 4.9,
-          "available_count": 27793,
-          "empty_count": 1026,
+          "available_count": 27799,
+          "empty_count": 1020,
           "no_port_count": 14600,
           "available_rate": 64.0
         },
@@ -91003,44 +90895,44 @@
           "hour": 8,
           "delay_count": 88619,
           "avg_delay_min": 5.7,
-          "available_count": 60456,
-          "empty_count": 2746,
+          "available_count": 60496,
+          "empty_count": 2706,
           "no_port_count": 25417,
-          "available_rate": 68.2
+          "available_rate": 68.3
         },
         {
           "hour": 9,
           "delay_count": 52563,
           "avg_delay_min": 5.5,
-          "available_count": 37757,
-          "empty_count": 1837,
+          "available_count": 37785,
+          "empty_count": 1809,
           "no_port_count": 12969,
-          "available_rate": 71.8
+          "available_rate": 71.9
         },
         {
           "hour": 10,
           "delay_count": 44864,
           "avg_delay_min": 5.1,
-          "available_count": 32542,
-          "empty_count": 1983,
+          "available_count": 32561,
+          "empty_count": 1964,
           "no_port_count": 10339,
-          "available_rate": 72.5
+          "available_rate": 72.6
         },
         {
           "hour": 11,
           "delay_count": 45836,
           "avg_delay_min": 5.1,
-          "available_count": 32923,
-          "empty_count": 2127,
+          "available_count": 32944,
+          "empty_count": 2106,
           "no_port_count": 10786,
-          "available_rate": 71.8
+          "available_rate": 71.9
         },
         {
           "hour": 12,
           "delay_count": 45766,
           "avg_delay_min": 5.1,
-          "available_count": 32563,
-          "empty_count": 2076,
+          "available_count": 32584,
+          "empty_count": 2055,
           "no_port_count": 11127,
           "available_rate": 71.2
         },
@@ -91048,8 +90940,8 @@
           "hour": 13,
           "delay_count": 41358,
           "avg_delay_min": 5.0,
-          "available_count": 29679,
-          "empty_count": 1883,
+          "available_count": 29697,
+          "empty_count": 1865,
           "no_port_count": 9796,
           "available_rate": 71.8
         },
@@ -91057,53 +90949,53 @@
           "hour": 14,
           "delay_count": 41237,
           "avg_delay_min": 5.0,
-          "available_count": 29418,
-          "empty_count": 1936,
+          "available_count": 29470,
+          "empty_count": 1884,
           "no_port_count": 9883,
-          "available_rate": 71.3
+          "available_rate": 71.5
         },
         {
           "hour": 15,
           "delay_count": 54996,
           "avg_delay_min": 5.2,
-          "available_count": 38660,
-          "empty_count": 2677,
+          "available_count": 38759,
+          "empty_count": 2578,
           "no_port_count": 13659,
-          "available_rate": 70.3
+          "available_rate": 70.5
         },
         {
           "hour": 16,
           "delay_count": 71943,
           "avg_delay_min": 5.4,
-          "available_count": 49150,
-          "empty_count": 3656,
+          "available_count": 49308,
+          "empty_count": 3498,
           "no_port_count": 19137,
-          "available_rate": 68.3
+          "available_rate": 68.5
         },
         {
           "hour": 17,
           "delay_count": 95493,
           "avg_delay_min": 5.6,
-          "available_count": 65104,
-          "empty_count": 4226,
+          "available_count": 65214,
+          "empty_count": 4116,
           "no_port_count": 26163,
-          "available_rate": 68.2
+          "available_rate": 68.3
         },
         {
           "hour": 18,
           "delay_count": 87415,
           "avg_delay_min": 5.8,
-          "available_count": 59705,
-          "empty_count": 3811,
+          "available_count": 59809,
+          "empty_count": 3707,
           "no_port_count": 23899,
-          "available_rate": 68.3
+          "available_rate": 68.4
         },
         {
           "hour": 19,
           "delay_count": 42600,
           "avg_delay_min": 5.8,
-          "available_count": 29929,
-          "empty_count": 1835,
+          "available_count": 29968,
+          "empty_count": 1796,
           "no_port_count": 10836,
           "available_rate": 70.3
         },
@@ -91111,8 +91003,8 @@
           "hour": 20,
           "delay_count": 23925,
           "avg_delay_min": 5.4,
-          "available_count": 17146,
-          "empty_count": 894,
+          "available_count": 17165,
+          "empty_count": 875,
           "no_port_count": 5885,
           "available_rate": 71.7
         },
@@ -91120,28 +91012,28 @@
           "hour": 21,
           "delay_count": 16769,
           "avg_delay_min": 4.7,
-          "available_count": 12046,
-          "empty_count": 740,
+          "available_count": 12080,
+          "empty_count": 706,
           "no_port_count": 3983,
-          "available_rate": 71.8
+          "available_rate": 72.0
         },
         {
           "hour": 22,
           "delay_count": 9544,
           "avg_delay_min": 5.3,
-          "available_count": 6725,
-          "empty_count": 255,
+          "available_count": 6744,
+          "empty_count": 236,
           "no_port_count": 2564,
-          "available_rate": 70.5
+          "available_rate": 70.7
         },
         {
           "hour": 23,
           "delay_count": 1436,
           "avg_delay_min": 4.7,
-          "available_count": 922,
-          "empty_count": 49,
+          "available_count": 932,
+          "empty_count": 39,
           "no_port_count": 465,
-          "available_rate": 64.2
+          "available_rate": 64.9
         }
       ],
       "route_summary": [
@@ -91174,8 +91066,8 @@
           "route_name": "101系統",
           "delay_count": 38917,
           "avg_delay_min": 5.6,
-          "available_rate": 86.0,
-          "empty_rate": 4.7,
+          "available_rate": 86.3,
+          "empty_rate": 4.4,
           "no_port_rate": 9.3,
           "dest_eval_count": 22760,
           "dest_full_rate": 10.9,
@@ -91186,8 +91078,8 @@
           "route_name": "106系統",
           "delay_count": 33675,
           "avg_delay_min": 5.9,
-          "available_rate": 63.7,
-          "empty_rate": 2.4,
+          "available_rate": 64.1,
+          "empty_rate": 2.1,
           "no_port_rate": 33.8,
           "dest_eval_count": 6592,
           "dest_full_rate": 8.1,
@@ -91198,8 +91090,8 @@
           "route_name": "058系統",
           "delay_count": 32507,
           "avg_delay_min": 5.8,
-          "available_rate": 83.8,
-          "empty_rate": 2.1,
+          "available_rate": 84.2,
+          "empty_rate": 1.8,
           "no_port_rate": 14.1,
           "dest_eval_count": 28336,
           "dest_full_rate": 17.1,
@@ -91222,8 +91114,8 @@
           "route_name": "008系統",
           "delay_count": 25313,
           "avg_delay_min": 5.4,
-          "available_rate": 68.3,
-          "empty_rate": 1.2,
+          "available_rate": 69.1,
+          "empty_rate": 0.4,
           "no_port_rate": 30.5,
           "dest_eval_count": 9731,
           "dest_full_rate": 0.0,
@@ -91246,8 +91138,8 @@
           "route_name": "105系統",
           "delay_count": 25045,
           "avg_delay_min": 5.3,
-          "available_rate": 72.6,
-          "empty_rate": 3.6,
+          "available_rate": 73.4,
+          "empty_rate": 2.8,
           "no_port_rate": 23.7,
           "dest_eval_count": 10808,
           "dest_full_rate": 0.0,
@@ -91509,12 +91401,12 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-22 02:16:01",
+        "updated_at_jst": "2026-12-22 02:31:06",
         "date_range": "2026-11-28 〜 2026-12-20",
         "total_snapshots": 564,
         "total_valid_delays": 256639,
-        "overall_available_rate": 73.7,
-        "overall_empty_rate": 3.3,
+        "overall_available_rate": 73.8,
+        "overall_empty_rate": 3.2,
         "overall_no_port_rate": 23.0
       },
       "problem_stops": [
@@ -93803,24 +93695,6 @@
           "dest_eval_count": 137,
           "dest_full_rate": 0.0,
           "dest_station_name": "新横浜駅前"
-        },
-        {
-          "stop_id": "5836_02",
-          "stop_name": "本牧原",
-          "lat": 35.4231536,
-          "lon": 139.6660031,
-          "delay_count": 1077,
-          "avg_delay_min": 5.9,
-          "available_count": 941,
-          "empty_count": 136,
-          "no_port_count": 0,
-          "empty_rate": 12.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 232,
-          "issue_type": "empty",
-          "dest_eval_count": 524,
-          "dest_full_rate": 15.1,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "6001_02",
@@ -96469,24 +96343,6 @@
           "dest_station_name": "青葉台駅"
         },
         {
-          "stop_id": "5836_03",
-          "stop_name": "本牧原",
-          "lat": 35.4235756,
-          "lon": 139.666605,
-          "delay_count": 388,
-          "avg_delay_min": 5.5,
-          "available_count": 327,
-          "empty_count": 61,
-          "no_port_count": 0,
-          "empty_rate": 15.7,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 180,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
-        },
-        {
           "stop_id": "5026_02",
           "stop_name": "白山坂上",
           "lat": 35.5005567,
@@ -96629,24 +96485,6 @@
           "dest_eval_count": 10,
           "dest_full_rate": 0.0,
           "dest_station_name": "センター南駅"
-        },
-        {
-          "stop_id": "5851_02",
-          "stop_name": "本牧宮原",
-          "lat": 35.4273903,
-          "lon": 139.6658184,
-          "delay_count": 1262,
-          "avg_delay_min": 5.6,
-          "available_count": 1203,
-          "empty_count": 59,
-          "no_port_count": 0,
-          "empty_rate": 4.7,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 91,
-          "issue_type": "empty",
-          "dest_eval_count": 475,
-          "dest_full_rate": 14.5,
-          "dest_station_name": "根岸駅前"
         },
         {
           "stop_id": "0030_01",
@@ -97367,24 +97205,6 @@
           "dest_eval_count": 9,
           "dest_full_rate": 0.0,
           "dest_station_name": "磯子駅前"
-        },
-        {
-          "stop_id": "9007_04",
-          "stop_name": "和田山口",
-          "lat": 35.4255392,
-          "lon": 139.6661784,
-          "delay_count": 878,
-          "avg_delay_min": 5.6,
-          "available_count": 829,
-          "empty_count": 49,
-          "no_port_count": 0,
-          "empty_rate": 5.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 50,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
         },
         {
           "stop_id": "0412_02",
@@ -101599,24 +101419,6 @@
           "dest_station_name": "鶴ケ峰駅"
         },
         {
-          "stop_id": "9007_03",
-          "stop_name": "和田山口",
-          "lat": 35.425352,
-          "lon": 139.6661847,
-          "delay_count": 513,
-          "avg_delay_min": 5.8,
-          "available_count": 493,
-          "empty_count": 20,
-          "no_port_count": 0,
-          "empty_rate": 3.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 37,
-          "issue_type": "empty",
-          "dest_eval_count": 509,
-          "dest_full_rate": 14.9,
-          "dest_station_name": "根岸駅前"
-        },
-        {
           "stop_id": "3018_03",
           "stop_name": "高島町",
           "lat": 35.4574975,
@@ -104279,24 +104081,6 @@
           "dest_eval_count": 147,
           "dest_full_rate": 0.0,
           "dest_station_name": "新横浜駅前"
-        },
-        {
-          "stop_id": "5836_01",
-          "stop_name": "本牧原",
-          "lat": 35.4238411,
-          "lon": 139.6659131,
-          "delay_count": 135,
-          "avg_delay_min": 4.5,
-          "available_count": 124,
-          "empty_count": 11,
-          "no_port_count": 0,
-          "empty_rate": 8.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 161,
-          "issue_type": "empty",
-          "dest_eval_count": 115,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "2230_03",
@@ -107825,24 +107609,6 @@
           "dest_eval_count": 129,
           "dest_full_rate": 0.0,
           "dest_station_name": "川崎駅西口"
-        },
-        {
-          "stop_id": "9007_02",
-          "stop_name": "和田山口",
-          "lat": 35.4253584,
-          "lon": 139.6658459,
-          "delay_count": 103,
-          "avg_delay_min": 4.7,
-          "available_count": 98,
-          "empty_count": 5,
-          "no_port_count": 0,
-          "empty_rate": 4.9,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 66,
-          "issue_type": "empty",
-          "dest_eval_count": 93,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
         },
         {
           "stop_id": "5222_01",
@@ -112507,24 +112273,6 @@
           "dest_station_name": "桜木町駅前"
         },
         {
-          "stop_id": "9007_01",
-          "stop_name": "和田山口",
-          "lat": 35.4255334,
-          "lon": 139.6658414,
-          "delay_count": 48,
-          "avg_delay_min": 4.0,
-          "available_count": 47,
-          "empty_count": 1,
-          "no_port_count": 0,
-          "empty_rate": 2.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 74,
-          "issue_type": "empty",
-          "dest_eval_count": 31,
-          "dest_full_rate": 0.0,
-          "dest_station_name": "桜木町駅前"
-        },
-        {
           "stop_id": "3444_02",
           "stop_name": "都筑ふれあいの丘駅",
           "lat": 35.5371303,
@@ -114285,8 +114033,8 @@
           "hour": 7,
           "delay_count": 3396,
           "avg_delay_min": 4.2,
-          "available_count": 2594,
-          "empty_count": 54,
+          "available_count": 2595,
+          "empty_count": 53,
           "no_port_count": 748,
           "available_rate": 76.4
         },
@@ -114330,8 +114078,8 @@
           "hour": 12,
           "delay_count": 23062,
           "avg_delay_min": 5.4,
-          "available_count": 17089,
-          "empty_count": 810,
+          "available_count": 17100,
+          "empty_count": 799,
           "no_port_count": 5163,
           "available_rate": 74.1
         },
@@ -114339,91 +114087,91 @@
           "hour": 13,
           "delay_count": 23370,
           "avg_delay_min": 5.5,
-          "available_count": 17361,
-          "empty_count": 826,
+          "available_count": 17400,
+          "empty_count": 787,
           "no_port_count": 5183,
-          "available_rate": 74.3
+          "available_rate": 74.5
         },
         {
           "hour": 14,
           "delay_count": 23562,
           "avg_delay_min": 5.6,
-          "available_count": 17291,
-          "empty_count": 895,
+          "available_count": 17341,
+          "empty_count": 845,
           "no_port_count": 5376,
-          "available_rate": 73.4
+          "available_rate": 73.6
         },
         {
           "hour": 15,
           "delay_count": 23877,
           "avg_delay_min": 5.8,
-          "available_count": 17498,
-          "empty_count": 855,
+          "available_count": 17552,
+          "empty_count": 801,
           "no_port_count": 5524,
-          "available_rate": 73.3
+          "available_rate": 73.5
         },
         {
           "hour": 16,
           "delay_count": 27604,
           "avg_delay_min": 5.9,
-          "available_count": 20084,
-          "empty_count": 987,
+          "available_count": 20120,
+          "empty_count": 951,
           "no_port_count": 6533,
-          "available_rate": 72.8
+          "available_rate": 72.9
         },
         {
           "hour": 17,
           "delay_count": 32066,
           "avg_delay_min": 6.2,
-          "available_count": 23286,
-          "empty_count": 1188,
+          "available_count": 23297,
+          "empty_count": 1177,
           "no_port_count": 7592,
-          "available_rate": 72.6
+          "available_rate": 72.7
         },
         {
           "hour": 18,
           "delay_count": 18424,
           "avg_delay_min": 6.1,
-          "available_count": 13274,
-          "empty_count": 685,
+          "available_count": 13337,
+          "empty_count": 622,
           "no_port_count": 4465,
-          "available_rate": 72.0
+          "available_rate": 72.4
         },
         {
           "hour": 19,
           "delay_count": 8979,
           "avg_delay_min": 5.1,
-          "available_count": 6447,
-          "empty_count": 225,
+          "available_count": 6474,
+          "empty_count": 198,
           "no_port_count": 2307,
-          "available_rate": 71.8
+          "available_rate": 72.1
         },
         {
           "hour": 20,
           "delay_count": 5624,
           "avg_delay_min": 4.5,
-          "available_count": 4107,
-          "empty_count": 152,
+          "available_count": 4129,
+          "empty_count": 130,
           "no_port_count": 1365,
-          "available_rate": 73.0
+          "available_rate": 73.4
         },
         {
           "hour": 21,
           "delay_count": 4814,
           "avg_delay_min": 4.5,
-          "available_count": 3499,
-          "empty_count": 140,
+          "available_count": 3521,
+          "empty_count": 118,
           "no_port_count": 1175,
-          "available_rate": 72.7
+          "available_rate": 73.1
         },
         {
           "hour": 22,
           "delay_count": 2688,
           "avg_delay_min": 4.8,
-          "available_count": 1988,
-          "empty_count": 67,
+          "available_count": 1994,
+          "empty_count": 61,
           "no_port_count": 633,
-          "available_rate": 74.0
+          "available_rate": 74.2
         },
         {
           "hour": 23,
@@ -114453,8 +114201,8 @@
           "route_name": "101系統",
           "delay_count": 16737,
           "avg_delay_min": 6.0,
-          "available_rate": 85.6,
-          "empty_rate": 4.6,
+          "available_rate": 86.0,
+          "empty_rate": 4.2,
           "no_port_rate": 9.9,
           "dest_eval_count": 10832,
           "dest_full_rate": 12.0,
@@ -114477,8 +114225,8 @@
           "route_name": "058系統",
           "delay_count": 11027,
           "avg_delay_min": 5.4,
-          "available_rate": 83.8,
-          "empty_rate": 1.9,
+          "available_rate": 84.2,
+          "empty_rate": 1.4,
           "no_port_rate": 14.3,
           "dest_eval_count": 9811,
           "dest_full_rate": 8.9,
@@ -114489,8 +114237,8 @@
           "route_name": "008系統",
           "delay_count": 10137,
           "avg_delay_min": 5.7,
-          "available_rate": 66.8,
-          "empty_rate": 1.0,
+          "available_rate": 67.6,
+          "empty_rate": 0.2,
           "no_port_rate": 32.2,
           "dest_eval_count": 3362,
           "dest_full_rate": 0.0,
@@ -114501,8 +114249,8 @@
           "route_name": "105系統",
           "delay_count": 9704,
           "avg_delay_min": 5.3,
-          "available_rate": 73.5,
-          "empty_rate": 2.9,
+          "available_rate": 74.6,
+          "empty_rate": 1.9,
           "no_port_rate": 23.5,
           "dest_eval_count": 4068,
           "dest_full_rate": 0.0,
@@ -114537,8 +114285,8 @@
           "route_name": "106系統",
           "delay_count": 7360,
           "avg_delay_min": 5.5,
-          "available_rate": 65.6,
-          "empty_rate": 1.9,
+          "available_rate": 66.0,
+          "empty_rate": 1.5,
           "no_port_rate": 32.5,
           "dest_eval_count": 2528,
           "dest_full_rate": 6.8,
