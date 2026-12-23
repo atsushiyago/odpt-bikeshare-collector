@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-24 01:45:57",
+    "updated_at_jst": "2026-12-24 02:00:47",
     "date_range": "2026-11-25 〜 2026-12-24",
     "total_snapshots": 2011,
     "total_valid_delays": 1190323,
@@ -24958,6 +24958,24 @@
       "dest_station_name": null
     },
     {
+      "stop_id": "0226_02",
+      "stop_name": "一の瀬",
+      "lat": 35.5312289,
+      "lon": 139.6486217,
+      "delay_count": 733,
+      "avg_delay_min": 4.5,
+      "available_count": 727,
+      "empty_count": 6,
+      "no_port_count": 0,
+      "empty_rate": 0.8,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 192,
+      "issue_type": "empty",
+      "dest_eval_count": 391,
+      "dest_full_rate": 0.3,
+      "dest_station_name": "綱島駅入口"
+    },
+    {
       "stop_id": "1041_01",
       "stop_name": "上中里橋",
       "lat": 35.3769928,
@@ -30777,8 +30795,8 @@
       "hour": 16,
       "delay_count": 109311,
       "avg_delay_min": 5.6,
-      "available_count": 76273,
-      "empty_count": 5021,
+      "available_count": 76272,
+      "empty_count": 5022,
       "no_port_count": 28017,
       "available_rate": 69.8
     },
@@ -30786,8 +30804,8 @@
       "hour": 17,
       "delay_count": 140467,
       "avg_delay_min": 5.8,
-      "available_count": 97409,
-      "empty_count": 5953,
+      "available_count": 97404,
+      "empty_count": 5958,
       "no_port_count": 37105,
       "available_rate": 69.3
     },
@@ -30984,7 +31002,7 @@
       "route_name": "013系統",
       "delay_count": 24596,
       "avg_delay_min": 5.0,
-      "available_rate": 74.6,
+      "available_rate": 74.5,
       "empty_rate": 10.9,
       "no_port_rate": 14.5,
       "dest_eval_count": 19617,
@@ -31211,7 +31229,7 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-24 01:45:57",
+        "updated_at_jst": "2026-12-24 02:00:47",
         "date_range": "2026-11-25 〜 2026-12-24",
         "total_snapshots": 2011,
         "total_valid_delays": 1190323,
@@ -56169,6 +56187,24 @@
           "dest_station_name": null
         },
         {
+          "stop_id": "0226_02",
+          "stop_name": "一の瀬",
+          "lat": 35.5312289,
+          "lon": 139.6486217,
+          "delay_count": 733,
+          "avg_delay_min": 4.5,
+          "available_count": 727,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 0.8,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 192,
+          "issue_type": "empty",
+          "dest_eval_count": 391,
+          "dest_full_rate": 0.3,
+          "dest_station_name": "綱島駅入口"
+        },
+        {
           "stop_id": "1041_01",
           "stop_name": "上中里橋",
           "lat": 35.3769928,
@@ -61988,8 +62024,8 @@
           "hour": 16,
           "delay_count": 109311,
           "avg_delay_min": 5.6,
-          "available_count": 76273,
-          "empty_count": 5021,
+          "available_count": 76272,
+          "empty_count": 5022,
           "no_port_count": 28017,
           "available_rate": 69.8
         },
@@ -61997,8 +62033,8 @@
           "hour": 17,
           "delay_count": 140467,
           "avg_delay_min": 5.8,
-          "available_count": 97409,
-          "empty_count": 5953,
+          "available_count": 97404,
+          "empty_count": 5958,
           "no_port_count": 37105,
           "available_rate": 69.3
         },
@@ -62195,7 +62231,7 @@
           "route_name": "013系統",
           "delay_count": 24596,
           "avg_delay_min": 5.0,
-          "available_rate": 74.6,
+          "available_rate": 74.5,
           "empty_rate": 10.9,
           "no_port_rate": 14.5,
           "dest_eval_count": 19617,
@@ -62422,7 +62458,7 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-24 01:45:57",
+        "updated_at_jst": "2026-12-24 02:00:47",
         "date_range": "2026-11-25 〜 2026-12-24",
         "total_snapshots": 1447,
         "total_valid_delays": 933684,
@@ -86552,6 +86588,24 @@
           "dest_station_name": "洋光台駅前"
         },
         {
+          "stop_id": "0226_02",
+          "stop_name": "一の瀬",
+          "lat": 35.5312289,
+          "lon": 139.6486217,
+          "delay_count": 583,
+          "avg_delay_min": 4.5,
+          "available_count": 577,
+          "empty_count": 6,
+          "no_port_count": 0,
+          "empty_rate": 1.0,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 192,
+          "issue_type": "empty",
+          "dest_eval_count": 303,
+          "dest_full_rate": 0.0,
+          "dest_station_name": "綱島駅入口"
+        },
+        {
           "stop_id": "1847_02",
           "stop_name": "港南台中央",
           "lat": 35.3737786,
@@ -92551,8 +92605,8 @@
           "hour": 16,
           "delay_count": 81707,
           "avg_delay_min": 5.4,
-          "available_count": 56153,
-          "empty_count": 4055,
+          "available_count": 56152,
+          "empty_count": 4056,
           "no_port_count": 21499,
           "available_rate": 68.7
         },
@@ -92560,8 +92614,8 @@
           "hour": 17,
           "delay_count": 108401,
           "avg_delay_min": 5.7,
-          "available_count": 74112,
-          "empty_count": 4755,
+          "available_count": 74107,
+          "empty_count": 4760,
           "no_port_count": 29534,
           "available_rate": 68.4
         },
@@ -92985,7 +93039,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-24 01:45:57",
+        "updated_at_jst": "2026-12-24 02:00:47",
         "date_range": "2026-11-28 〜 2026-12-20",
         "total_snapshots": 564,
         "total_valid_delays": 256639,
