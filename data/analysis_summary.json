@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updated_at_jst": "2026-12-24 23:00:59",
+    "updated_at_jst": "2026-12-24 23:16:00",
     "date_range": "2026-11-25 〜 2026-12-24",
-    "total_snapshots": 2080,
-    "total_valid_delays": 1246648,
+    "total_snapshots": 2081,
+    "total_valid_delays": 1246665,
     "overall_available_rate": 70.7,
     "overall_empty_rate": 4.0,
     "overall_no_port_rate": 25.4
@@ -185,8 +185,8 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 385,
       "issue_type": "no_port",
-      "dest_eval_count": 2657,
-      "dest_full_rate": 10.7,
+      "dest_eval_count": 2660,
+      "dest_full_rate": 10.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -221,8 +221,8 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 325,
       "issue_type": "no_port",
-      "dest_eval_count": 2578,
-      "dest_full_rate": 10.8,
+      "dest_eval_count": 2581,
+      "dest_full_rate": 10.5,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -653,8 +653,8 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 365,
       "issue_type": "no_port",
-      "dest_eval_count": 1596,
-      "dest_full_rate": 10.9,
+      "dest_eval_count": 1597,
+      "dest_full_rate": 10.5,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -842,11 +842,11 @@
       "stop_name": "大竹",
       "lat": 35.523982,
       "lon": 139.6033797,
-      "delay_count": 1368,
+      "delay_count": 1369,
       "avg_delay_min": 5.8,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1368,
+      "no_port_count": 1369,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 651,
@@ -896,16 +896,16 @@
       "stop_name": "太尾西住宅",
       "lat": 35.5284561,
       "lon": 139.6192159,
-      "delay_count": 1321,
+      "delay_count": 1322,
       "avg_delay_min": 5.8,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1321,
+      "no_port_count": 1322,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 468,
       "issue_type": "no_port",
-      "dest_eval_count": 1321,
+      "dest_eval_count": 1322,
       "dest_full_rate": 1.5,
       "dest_station_name": "新羽駅"
     },
@@ -914,16 +914,16 @@
       "stop_name": "太尾堤",
       "lat": 35.5270498,
       "lon": 139.6216182,
-      "delay_count": 1315,
+      "delay_count": 1316,
       "avg_delay_min": 5.7,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1315,
+      "no_port_count": 1316,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 611,
       "issue_type": "no_port",
-      "dest_eval_count": 1315,
+      "dest_eval_count": 1316,
       "dest_full_rate": 2.1,
       "dest_station_name": "新羽駅"
     },
@@ -1112,16 +1112,16 @@
       "stop_name": "太尾神社前",
       "lat": 35.5255989,
       "lon": 139.6237975,
-      "delay_count": 1177,
+      "delay_count": 1178,
       "avg_delay_min": 5.7,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 1177,
+      "no_port_count": 1178,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 368,
       "issue_type": "no_port",
-      "dest_eval_count": 1177,
+      "dest_eval_count": 1178,
       "dest_full_rate": 2.1,
       "dest_station_name": "新羽駅"
     },
@@ -1158,7 +1158,7 @@
       "nearest_port_dist_m": 88,
       "issue_type": "empty",
       "dest_eval_count": 4174,
-      "dest_full_rate": 4.9,
+      "dest_full_rate": 4.8,
       "dest_station_name": "鶴見駅前"
     },
     {
@@ -1356,7 +1356,7 @@
       "nearest_port_dist_m": 745,
       "issue_type": "no_port",
       "dest_eval_count": 682,
-      "dest_full_rate": 7.8,
+      "dest_full_rate": 7.6,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -1500,7 +1500,7 @@
       "nearest_port_dist_m": 343,
       "issue_type": "no_port",
       "dest_eval_count": 1025,
-      "dest_full_rate": 7.9,
+      "dest_full_rate": 7.6,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -1994,11 +1994,11 @@
       "stop_name": "川向町折返場",
       "lat": 35.5159036,
       "lon": 139.580825,
-      "delay_count": 865,
+      "delay_count": 866,
       "avg_delay_min": 6.5,
       "available_count": 0,
       "empty_count": 0,
-      "no_port_count": 865,
+      "no_port_count": 866,
       "empty_rate": 0.0,
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 499,
@@ -2166,7 +2166,7 @@
       "nearest_port_dist_m": 360,
       "issue_type": "no_port",
       "dest_eval_count": 831,
-      "dest_full_rate": 7.5,
+      "dest_full_rate": 7.1,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -2382,7 +2382,7 @@
       "nearest_port_dist_m": 383,
       "issue_type": "no_port",
       "dest_eval_count": 774,
-      "dest_full_rate": 6.3,
+      "dest_full_rate": 5.9,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -2472,7 +2472,7 @@
       "nearest_port_dist_m": 611,
       "issue_type": "no_port",
       "dest_eval_count": 736,
-      "dest_full_rate": 7.5,
+      "dest_full_rate": 7.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -2544,7 +2544,7 @@
       "nearest_port_dist_m": 223,
       "issue_type": "empty",
       "dest_eval_count": 3597,
-      "dest_full_rate": 4.9,
+      "dest_full_rate": 4.8,
       "dest_station_name": "鶴見駅前"
     },
     {
@@ -2616,7 +2616,7 @@
       "nearest_port_dist_m": 618,
       "issue_type": "no_port",
       "dest_eval_count": 710,
-      "dest_full_rate": 6.3,
+      "dest_full_rate": 5.9,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -2724,7 +2724,7 @@
       "nearest_port_dist_m": 584,
       "issue_type": "no_port",
       "dest_eval_count": 694,
-      "dest_full_rate": 2.4,
+      "dest_full_rate": 2.2,
       "dest_station_name": "新羽駅"
     },
     {
@@ -3624,7 +3624,7 @@
       "nearest_port_dist_m": 272,
       "issue_type": "empty",
       "dest_eval_count": 767,
-      "dest_full_rate": 7.4,
+      "dest_full_rate": 7.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -3722,12 +3722,12 @@
       "stop_name": "大熊町",
       "lat": 35.522237,
       "lon": 139.5979764,
-      "delay_count": 1432,
+      "delay_count": 1433,
       "avg_delay_min": 5.9,
       "available_count": 943,
-      "empty_count": 489,
+      "empty_count": 490,
       "no_port_count": 0,
-      "empty_rate": 34.1,
+      "empty_rate": 34.2,
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 275,
       "issue_type": "empty",
@@ -4092,7 +4092,7 @@
       "nearest_port_dist_m": 321,
       "issue_type": "no_port",
       "dest_eval_count": 444,
-      "dest_full_rate": 9.0,
+      "dest_full_rate": 8.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -4938,7 +4938,7 @@
       "nearest_port_dist_m": 468,
       "issue_type": "no_port",
       "dest_eval_count": 369,
-      "dest_full_rate": 6.5,
+      "dest_full_rate": 5.7,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -5639,8 +5639,8 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 324,
       "issue_type": "no_port",
-      "dest_eval_count": 317,
-      "dest_full_rate": 4.1,
+      "dest_eval_count": 318,
+      "dest_full_rate": 3.8,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -5747,8 +5747,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 205,
       "issue_type": "empty",
-      "dest_eval_count": 1520,
-      "dest_full_rate": 11.2,
+      "dest_eval_count": 1521,
+      "dest_full_rate": 10.8,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -6575,8 +6575,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 150,
       "issue_type": "empty",
-      "dest_eval_count": 1201,
-      "dest_full_rate": 10.9,
+      "dest_eval_count": 1202,
+      "dest_full_rate": 10.5,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -6935,8 +6935,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 232,
       "issue_type": "empty",
-      "dest_eval_count": 1677,
-      "dest_full_rate": 10.6,
+      "dest_eval_count": 1678,
+      "dest_full_rate": 10.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -6990,7 +6990,7 @@
       "nearest_port_dist_m": 177,
       "issue_type": "empty",
       "dest_eval_count": 1193,
-      "dest_full_rate": 8.3,
+      "dest_full_rate": 8.0,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -7205,8 +7205,8 @@
       "no_port_rate": 100.0,
       "nearest_port_dist_m": 387,
       "issue_type": "no_port",
-      "dest_eval_count": 219,
-      "dest_full_rate": 4.6,
+      "dest_eval_count": 220,
+      "dest_full_rate": 4.5,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -7277,8 +7277,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 22,
       "issue_type": "empty",
-      "dest_eval_count": 1950,
-      "dest_full_rate": 11.2,
+      "dest_eval_count": 1952,
+      "dest_full_rate": 11.0,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -7349,8 +7349,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 210,
       "issue_type": "empty",
-      "dest_eval_count": 1882,
-      "dest_full_rate": 11.1,
+      "dest_eval_count": 1884,
+      "dest_full_rate": 10.8,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -7620,7 +7620,7 @@
       "nearest_port_dist_m": 451,
       "issue_type": "no_port",
       "dest_eval_count": 26,
-      "dest_full_rate": 11.5,
+      "dest_full_rate": 7.7,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -8034,7 +8034,7 @@
       "nearest_port_dist_m": 280,
       "issue_type": "empty",
       "dest_eval_count": 626,
-      "dest_full_rate": 1.6,
+      "dest_full_rate": 1.4,
       "dest_station_name": "新羽駅"
     },
     {
@@ -8627,8 +8627,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 194,
       "issue_type": "empty",
-      "dest_eval_count": 1819,
-      "dest_full_rate": 11.1,
+      "dest_eval_count": 1821,
+      "dest_full_rate": 10.9,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -8735,8 +8735,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 282,
       "issue_type": "empty",
-      "dest_eval_count": 2912,
-      "dest_full_rate": 10.7,
+      "dest_eval_count": 2915,
+      "dest_full_rate": 10.4,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -9294,7 +9294,7 @@
       "nearest_port_dist_m": 36,
       "issue_type": "empty",
       "dest_eval_count": 3468,
-      "dest_full_rate": 4.9,
+      "dest_full_rate": 4.8,
       "dest_station_name": "鶴見駅前"
     },
     {
@@ -9370,6 +9370,24 @@
       "dest_station_name": "根岸駅前"
     },
     {
+      "stop_id": "2266_02",
+      "stop_name": "新開橋",
+      "lat": 35.5212664,
+      "lon": 139.5927759,
+      "delay_count": 1500,
+      "avg_delay_min": 5.9,
+      "available_count": 1348,
+      "empty_count": 152,
+      "no_port_count": 0,
+      "empty_rate": 10.1,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 295,
+      "issue_type": "empty",
+      "dest_eval_count": 424,
+      "dest_full_rate": 11.8,
+      "dest_station_name": "中山駅北口"
+    },
+    {
       "stop_id": "2007_02",
       "stop_name": "坂下（磯子区）",
       "lat": 35.3698211,
@@ -9386,24 +9404,6 @@
       "dest_eval_count": 0,
       "dest_full_rate": null,
       "dest_station_name": null
-    },
-    {
-      "stop_id": "2266_02",
-      "stop_name": "新開橋",
-      "lat": 35.5212664,
-      "lon": 139.5927759,
-      "delay_count": 1499,
-      "avg_delay_min": 5.9,
-      "available_count": 1348,
-      "empty_count": 151,
-      "no_port_count": 0,
-      "empty_rate": 10.1,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 295,
-      "issue_type": "empty",
-      "dest_eval_count": 424,
-      "dest_full_rate": 11.8,
-      "dest_station_name": "中山駅北口"
     },
     {
       "stop_id": "1848_02",
@@ -9456,7 +9456,7 @@
       "nearest_port_dist_m": 30,
       "issue_type": "empty",
       "dest_eval_count": 1283,
-      "dest_full_rate": 8.8,
+      "dest_full_rate": 8.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -9586,6 +9586,24 @@
       "dest_station_name": "新横浜駅前"
     },
     {
+      "stop_id": "0834_02",
+      "stop_name": "折本町",
+      "lat": 35.5206256,
+      "lon": 139.5893492,
+      "delay_count": 1492,
+      "avg_delay_min": 5.9,
+      "available_count": 1345,
+      "empty_count": 147,
+      "no_port_count": 0,
+      "empty_rate": 9.9,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 37,
+      "issue_type": "empty",
+      "dest_eval_count": 451,
+      "dest_full_rate": 11.3,
+      "dest_station_name": "中山駅北口"
+    },
+    {
       "stop_id": "0423_01",
       "stop_name": "海づり公園入口",
       "lat": 35.4531578,
@@ -9602,24 +9620,6 @@
       "dest_eval_count": 146,
       "dest_full_rate": 3.4,
       "dest_station_name": "鶴見駅前"
-    },
-    {
-      "stop_id": "0834_02",
-      "stop_name": "折本町",
-      "lat": 35.5206256,
-      "lon": 139.5893492,
-      "delay_count": 1491,
-      "avg_delay_min": 5.9,
-      "available_count": 1345,
-      "empty_count": 146,
-      "no_port_count": 0,
-      "empty_rate": 9.8,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 37,
-      "issue_type": "empty",
-      "dest_eval_count": 451,
-      "dest_full_rate": 11.3,
-      "dest_station_name": "中山駅北口"
     },
     {
       "stop_id": "5006_02",
@@ -9986,9 +9986,9 @@
       "stop_name": "東方町",
       "lat": 35.5194584,
       "lon": 139.5833686,
-      "delay_count": 1536,
+      "delay_count": 1537,
       "avg_delay_min": 6.0,
-      "available_count": 1401,
+      "available_count": 1402,
       "empty_count": 135,
       "no_port_count": 0,
       "empty_rate": 8.8,
@@ -10374,7 +10374,7 @@
       "nearest_port_dist_m": 182,
       "issue_type": "empty",
       "dest_eval_count": 1087,
-      "dest_full_rate": 10.8,
+      "dest_full_rate": 10.2,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -10662,7 +10662,7 @@
       "nearest_port_dist_m": 260,
       "issue_type": "empty",
       "dest_eval_count": 856,
-      "dest_full_rate": 5.4,
+      "dest_full_rate": 5.0,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -11246,16 +11246,16 @@
       "stop_name": "大倉山駅前",
       "lat": 35.5216164,
       "lon": 139.6298078,
-      "delay_count": 976,
+      "delay_count": 977,
       "avg_delay_min": 5.4,
-      "available_count": 869,
+      "available_count": 870,
       "empty_count": 107,
       "no_port_count": 0,
       "empty_rate": 11.0,
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 249,
       "issue_type": "empty",
-      "dest_eval_count": 976,
+      "dest_eval_count": 977,
       "dest_full_rate": 1.7,
       "dest_station_name": "新羽駅"
     },
@@ -12857,8 +12857,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 235,
       "issue_type": "empty",
-      "dest_eval_count": 631,
-      "dest_full_rate": 2.7,
+      "dest_eval_count": 632,
+      "dest_full_rate": 2.5,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -13631,8 +13631,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 43,
       "issue_type": "empty",
-      "dest_eval_count": 541,
-      "dest_full_rate": 2.8,
+      "dest_eval_count": 542,
+      "dest_full_rate": 2.6,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -14154,7 +14154,7 @@
       "nearest_port_dist_m": 215,
       "issue_type": "empty",
       "dest_eval_count": 1305,
-      "dest_full_rate": 7.8,
+      "dest_full_rate": 7.6,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -14316,7 +14316,7 @@
       "nearest_port_dist_m": 141,
       "issue_type": "empty",
       "dest_eval_count": 309,
-      "dest_full_rate": 12.9,
+      "dest_full_rate": 12.6,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -14801,8 +14801,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 161,
       "issue_type": "empty",
-      "dest_eval_count": 739,
-      "dest_full_rate": 2.4,
+      "dest_eval_count": 740,
+      "dest_full_rate": 2.3,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -16404,7 +16404,7 @@
       "nearest_port_dist_m": 57,
       "issue_type": "empty",
       "dest_eval_count": 1151,
-      "dest_full_rate": 8.7,
+      "dest_full_rate": 8.2,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -16728,7 +16728,7 @@
       "nearest_port_dist_m": 256,
       "issue_type": "empty",
       "dest_eval_count": 436,
-      "dest_full_rate": 1.4,
+      "dest_full_rate": 1.1,
       "dest_station_name": "新羽駅"
     },
     {
@@ -16908,7 +16908,7 @@
       "nearest_port_dist_m": 57,
       "issue_type": "empty",
       "dest_eval_count": 994,
-      "dest_full_rate": 8.4,
+      "dest_full_rate": 7.8,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -17250,7 +17250,7 @@
       "nearest_port_dist_m": 34,
       "issue_type": "empty",
       "dest_eval_count": 397,
-      "dest_full_rate": 1.5,
+      "dest_full_rate": 1.3,
       "dest_station_name": "新羽駅"
     },
     {
@@ -17394,7 +17394,7 @@
       "nearest_port_dist_m": 110,
       "issue_type": "empty",
       "dest_eval_count": 481,
-      "dest_full_rate": 1.5,
+      "dest_full_rate": 1.2,
       "dest_station_name": "新羽駅"
     },
     {
@@ -18114,7 +18114,7 @@
       "nearest_port_dist_m": 147,
       "issue_type": "empty",
       "dest_eval_count": 285,
-      "dest_full_rate": 13.3,
+      "dest_full_rate": 13.0,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -21210,7 +21210,7 @@
       "nearest_port_dist_m": 88,
       "issue_type": "empty",
       "dest_eval_count": 1398,
-      "dest_full_rate": 3.6,
+      "dest_full_rate": 3.4,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -21282,7 +21282,7 @@
       "nearest_port_dist_m": 245,
       "issue_type": "empty",
       "dest_eval_count": 546,
-      "dest_full_rate": 1.5,
+      "dest_full_rate": 1.3,
       "dest_station_name": "新羽駅"
     },
     {
@@ -21894,7 +21894,7 @@
       "nearest_port_dist_m": 215,
       "issue_type": "empty",
       "dest_eval_count": 914,
-      "dest_full_rate": 8.6,
+      "dest_full_rate": 8.0,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -23316,7 +23316,7 @@
       "nearest_port_dist_m": 210,
       "issue_type": "empty",
       "dest_eval_count": 616,
-      "dest_full_rate": 8.3,
+      "dest_full_rate": 8.1,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -23590,24 +23590,6 @@
       "dest_station_name": "センター南駅"
     },
     {
-      "stop_id": "3418_08",
-      "stop_name": "鶴見駅西口",
-      "lat": 35.5082764,
-      "lon": 139.6749939,
-      "delay_count": 2650,
-      "avg_delay_min": 6.2,
-      "available_count": 2641,
-      "empty_count": 9,
-      "no_port_count": 0,
-      "empty_rate": 0.3,
-      "no_port_rate": 0.0,
-      "nearest_port_dist_m": 111,
-      "issue_type": "empty",
-      "dest_eval_count": 0,
-      "dest_full_rate": null,
-      "dest_station_name": null
-    },
-    {
       "stop_id": "2610_02",
       "stop_name": "浅間町車庫前",
       "lat": 35.4601372,
@@ -23819,8 +23801,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 22,
       "issue_type": "empty",
-      "dest_eval_count": 202,
-      "dest_full_rate": 10.9,
+      "dest_eval_count": 203,
+      "dest_full_rate": 10.3,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -24580,6 +24562,24 @@
       "dest_station_name": "横浜駅西口"
     },
     {
+      "stop_id": "3418_08",
+      "stop_name": "鶴見駅西口",
+      "lat": 35.5082764,
+      "lon": 139.6749939,
+      "delay_count": 2650,
+      "avg_delay_min": 6.2,
+      "available_count": 2643,
+      "empty_count": 7,
+      "no_port_count": 0,
+      "empty_rate": 0.3,
+      "no_port_rate": 0.0,
+      "nearest_port_dist_m": 111,
+      "issue_type": "empty",
+      "dest_eval_count": 0,
+      "dest_full_rate": null,
+      "dest_station_name": null
+    },
+    {
       "stop_id": "4230_02",
       "stop_name": "西谷駅前",
       "lat": 35.4784225,
@@ -24792,7 +24792,7 @@
       "nearest_port_dist_m": 106,
       "issue_type": "empty",
       "dest_eval_count": 263,
-      "dest_full_rate": 14.1,
+      "dest_full_rate": 13.7,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -24899,8 +24899,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 133,
       "issue_type": "empty",
-      "dest_eval_count": 109,
-      "dest_full_rate": 3.7,
+      "dest_eval_count": 110,
+      "dest_full_rate": 3.6,
       "dest_station_name": "新羽駅"
     },
     {
@@ -25403,7 +25403,7 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 295,
       "issue_type": "empty",
-      "dest_eval_count": 146,
+      "dest_eval_count": 147,
       "dest_full_rate": 3.4,
       "dest_station_name": "新横浜駅前"
     },
@@ -26240,16 +26240,16 @@
       "stop_name": "東急住宅前",
       "lat": 35.528197,
       "lon": 139.6133056,
-      "delay_count": 1326,
+      "delay_count": 1327,
       "avg_delay_min": 5.6,
-      "available_count": 1322,
+      "available_count": 1323,
       "empty_count": 4,
       "no_port_count": 0,
       "empty_rate": 0.3,
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 17,
       "issue_type": "empty",
-      "dest_eval_count": 1326,
+      "dest_eval_count": 1327,
       "dest_full_rate": 3.8,
       "dest_station_name": "新羽駅"
     },
@@ -26258,16 +26258,16 @@
       "stop_name": "新羽橋",
       "lat": 35.5283895,
       "lon": 139.6156192,
-      "delay_count": 1196,
+      "delay_count": 1197,
       "avg_delay_min": 5.5,
-      "available_count": 1192,
+      "available_count": 1193,
       "empty_count": 4,
       "no_port_count": 0,
       "empty_rate": 0.3,
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 224,
       "issue_type": "empty",
-      "dest_eval_count": 1196,
+      "dest_eval_count": 1197,
       "dest_full_rate": 3.3,
       "dest_station_name": "新羽駅"
     },
@@ -26429,8 +26429,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 298,
       "issue_type": "empty",
-      "dest_eval_count": 226,
-      "dest_full_rate": 10.2,
+      "dest_eval_count": 227,
+      "dest_full_rate": 9.7,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -26825,8 +26825,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 113,
       "issue_type": "empty",
-      "dest_eval_count": 3337,
-      "dest_full_rate": 10.7,
+      "dest_eval_count": 3340,
+      "dest_full_rate": 10.5,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -26870,9 +26870,9 @@
       "stop_name": "新羽町",
       "lat": 35.5279553,
       "lon": 139.6105895,
-      "delay_count": 1363,
+      "delay_count": 1364,
       "avg_delay_min": 5.8,
-      "available_count": 1360,
+      "available_count": 1361,
       "empty_count": 3,
       "no_port_count": 0,
       "empty_rate": 0.2,
@@ -26906,9 +26906,9 @@
       "stop_name": "新羽駅",
       "lat": 35.5277225,
       "lon": 139.61172,
-      "delay_count": 1307,
+      "delay_count": 1308,
       "avg_delay_min": 5.6,
-      "available_count": 1304,
+      "available_count": 1305,
       "empty_count": 3,
       "no_port_count": 0,
       "empty_rate": 0.2,
@@ -27671,8 +27671,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 189,
       "issue_type": "empty",
-      "dest_eval_count": 2067,
-      "dest_full_rate": 11.3,
+      "dest_eval_count": 2069,
+      "dest_full_rate": 11.0,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -27707,8 +27707,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 216,
       "issue_type": "empty",
-      "dest_eval_count": 1999,
-      "dest_full_rate": 11.4,
+      "dest_eval_count": 2001,
+      "dest_full_rate": 11.1,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -27780,7 +27780,7 @@
       "nearest_port_dist_m": 214,
       "issue_type": "empty",
       "dest_eval_count": 1134,
-      "dest_full_rate": 8.1,
+      "dest_full_rate": 7.8,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -27959,8 +27959,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 218,
       "issue_type": "empty",
-      "dest_eval_count": 440,
-      "dest_full_rate": 2.7,
+      "dest_eval_count": 441,
+      "dest_full_rate": 2.5,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -29003,8 +29003,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 158,
       "issue_type": "empty",
-      "dest_eval_count": 960,
-      "dest_full_rate": 3.5,
+      "dest_eval_count": 961,
+      "dest_full_rate": 3.4,
       "dest_station_name": "横浜駅前"
     },
     {
@@ -29057,8 +29057,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 31,
       "issue_type": "empty",
-      "dest_eval_count": 869,
-      "dest_full_rate": 3.6,
+      "dest_eval_count": 870,
+      "dest_full_rate": 3.4,
       "dest_station_name": "横浜駅前"
     },
     {
@@ -29273,8 +29273,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 162,
       "issue_type": "empty",
-      "dest_eval_count": 373,
-      "dest_full_rate": 2.9,
+      "dest_eval_count": 374,
+      "dest_full_rate": 2.7,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -29381,8 +29381,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 196,
       "issue_type": "empty",
-      "dest_eval_count": 271,
-      "dest_full_rate": 10.3,
+      "dest_eval_count": 272,
+      "dest_full_rate": 9.9,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -29417,8 +29417,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 113,
       "issue_type": "empty",
-      "dest_eval_count": 146,
-      "dest_full_rate": 5.5,
+      "dest_eval_count": 147,
+      "dest_full_rate": 6.1,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -29849,8 +29849,8 @@
       "no_port_rate": 0.0,
       "nearest_port_dist_m": 121,
       "issue_type": "empty",
-      "dest_eval_count": 77,
-      "dest_full_rate": 2.6,
+      "dest_eval_count": 78,
+      "dest_full_rate": 3.8,
       "dest_station_name": "新羽駅"
     },
     {
@@ -30957,19 +30957,19 @@
       "hour": 22,
       "delay_count": 13792,
       "avg_delay_min": 5.2,
-      "available_count": 9853,
-      "empty_count": 374,
+      "available_count": 9855,
+      "empty_count": 372,
       "no_port_count": 3565,
-      "available_rate": 71.4
+      "available_rate": 71.5
     },
     {
       "hour": 23,
-      "delay_count": 2070,
-      "avg_delay_min": 4.7,
-      "available_count": 1375,
-      "empty_count": 71,
-      "no_port_count": 624,
-      "available_rate": 66.4
+      "delay_count": 2087,
+      "avg_delay_min": 4.8,
+      "available_count": 1384,
+      "empty_count": 74,
+      "no_port_count": 629,
+      "available_rate": 66.3
     }
   ],
   "route_summary": [
@@ -30988,13 +30988,13 @@
     {
       "route_id": "041",
       "route_name": "041系統",
-      "delay_count": 91911,
+      "delay_count": 91928,
       "avg_delay_min": 6.0,
       "available_rate": 73.9,
-      "empty_rate": 4.5,
+      "empty_rate": 4.6,
       "no_port_rate": 21.5,
-      "dest_eval_count": 77755,
-      "dest_full_rate": 6.3,
+      "dest_eval_count": 77789,
+      "dest_full_rate": 6.1,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -31078,7 +31078,7 @@
       "empty_rate": 8.0,
       "no_port_rate": 18.1,
       "dest_eval_count": 30232,
-      "dest_full_rate": 4.4,
+      "dest_full_rate": 4.3,
       "dest_station_name": "新横浜駅前"
     },
     {
@@ -31173,8 +31173,8 @@
       "available_rate": 76.8,
       "empty_rate": 2.8,
       "no_port_rate": 20.4,
-      "dest_eval_count": 19794,
-      "dest_full_rate": 7.7,
+      "dest_eval_count": 19817,
+      "dest_full_rate": 7.5,
       "dest_station_name": "鶴見駅西口"
     },
     {
@@ -31337,10 +31337,10 @@
   "segments": {
     "all": {
       "meta": {
-        "updated_at_jst": "2026-12-24 23:00:59",
+        "updated_at_jst": "2026-12-24 23:16:00",
         "date_range": "2026-11-25 〜 2026-12-24",
-        "total_snapshots": 2080,
-        "total_valid_delays": 1246648,
+        "total_snapshots": 2081,
+        "total_valid_delays": 1246665,
         "overall_available_rate": 70.7,
         "overall_empty_rate": 4.0,
         "overall_no_port_rate": 25.4
@@ -31522,8 +31522,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 385,
           "issue_type": "no_port",
-          "dest_eval_count": 2657,
-          "dest_full_rate": 10.7,
+          "dest_eval_count": 2660,
+          "dest_full_rate": 10.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -31558,8 +31558,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 325,
           "issue_type": "no_port",
-          "dest_eval_count": 2578,
-          "dest_full_rate": 10.8,
+          "dest_eval_count": 2581,
+          "dest_full_rate": 10.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -31990,8 +31990,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 365,
           "issue_type": "no_port",
-          "dest_eval_count": 1596,
-          "dest_full_rate": 10.9,
+          "dest_eval_count": 1597,
+          "dest_full_rate": 10.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -32179,11 +32179,11 @@
           "stop_name": "大竹",
           "lat": 35.523982,
           "lon": 139.6033797,
-          "delay_count": 1368,
+          "delay_count": 1369,
           "avg_delay_min": 5.8,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1368,
+          "no_port_count": 1369,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 651,
@@ -32233,16 +32233,16 @@
           "stop_name": "太尾西住宅",
           "lat": 35.5284561,
           "lon": 139.6192159,
-          "delay_count": 1321,
+          "delay_count": 1322,
           "avg_delay_min": 5.8,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1321,
+          "no_port_count": 1322,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 468,
           "issue_type": "no_port",
-          "dest_eval_count": 1321,
+          "dest_eval_count": 1322,
           "dest_full_rate": 1.5,
           "dest_station_name": "新羽駅"
         },
@@ -32251,16 +32251,16 @@
           "stop_name": "太尾堤",
           "lat": 35.5270498,
           "lon": 139.6216182,
-          "delay_count": 1315,
+          "delay_count": 1316,
           "avg_delay_min": 5.7,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1315,
+          "no_port_count": 1316,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 611,
           "issue_type": "no_port",
-          "dest_eval_count": 1315,
+          "dest_eval_count": 1316,
           "dest_full_rate": 2.1,
           "dest_station_name": "新羽駅"
         },
@@ -32449,16 +32449,16 @@
           "stop_name": "太尾神社前",
           "lat": 35.5255989,
           "lon": 139.6237975,
-          "delay_count": 1177,
+          "delay_count": 1178,
           "avg_delay_min": 5.7,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1177,
+          "no_port_count": 1178,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 368,
           "issue_type": "no_port",
-          "dest_eval_count": 1177,
+          "dest_eval_count": 1178,
           "dest_full_rate": 2.1,
           "dest_station_name": "新羽駅"
         },
@@ -32495,7 +32495,7 @@
           "nearest_port_dist_m": 88,
           "issue_type": "empty",
           "dest_eval_count": 4174,
-          "dest_full_rate": 4.9,
+          "dest_full_rate": 4.8,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -32693,7 +32693,7 @@
           "nearest_port_dist_m": 745,
           "issue_type": "no_port",
           "dest_eval_count": 682,
-          "dest_full_rate": 7.8,
+          "dest_full_rate": 7.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -32837,7 +32837,7 @@
           "nearest_port_dist_m": 343,
           "issue_type": "no_port",
           "dest_eval_count": 1025,
-          "dest_full_rate": 7.9,
+          "dest_full_rate": 7.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -33331,11 +33331,11 @@
           "stop_name": "川向町折返場",
           "lat": 35.5159036,
           "lon": 139.580825,
-          "delay_count": 865,
+          "delay_count": 866,
           "avg_delay_min": 6.5,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 865,
+          "no_port_count": 866,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 499,
@@ -33503,7 +33503,7 @@
           "nearest_port_dist_m": 360,
           "issue_type": "no_port",
           "dest_eval_count": 831,
-          "dest_full_rate": 7.5,
+          "dest_full_rate": 7.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -33719,7 +33719,7 @@
           "nearest_port_dist_m": 383,
           "issue_type": "no_port",
           "dest_eval_count": 774,
-          "dest_full_rate": 6.3,
+          "dest_full_rate": 5.9,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -33809,7 +33809,7 @@
           "nearest_port_dist_m": 611,
           "issue_type": "no_port",
           "dest_eval_count": 736,
-          "dest_full_rate": 7.5,
+          "dest_full_rate": 7.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -33881,7 +33881,7 @@
           "nearest_port_dist_m": 223,
           "issue_type": "empty",
           "dest_eval_count": 3597,
-          "dest_full_rate": 4.9,
+          "dest_full_rate": 4.8,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -33953,7 +33953,7 @@
           "nearest_port_dist_m": 618,
           "issue_type": "no_port",
           "dest_eval_count": 710,
-          "dest_full_rate": 6.3,
+          "dest_full_rate": 5.9,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -34061,7 +34061,7 @@
           "nearest_port_dist_m": 584,
           "issue_type": "no_port",
           "dest_eval_count": 694,
-          "dest_full_rate": 2.4,
+          "dest_full_rate": 2.2,
           "dest_station_name": "新羽駅"
         },
         {
@@ -34961,7 +34961,7 @@
           "nearest_port_dist_m": 272,
           "issue_type": "empty",
           "dest_eval_count": 767,
-          "dest_full_rate": 7.4,
+          "dest_full_rate": 7.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -35059,12 +35059,12 @@
           "stop_name": "大熊町",
           "lat": 35.522237,
           "lon": 139.5979764,
-          "delay_count": 1432,
+          "delay_count": 1433,
           "avg_delay_min": 5.9,
           "available_count": 943,
-          "empty_count": 489,
+          "empty_count": 490,
           "no_port_count": 0,
-          "empty_rate": 34.1,
+          "empty_rate": 34.2,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 275,
           "issue_type": "empty",
@@ -35429,7 +35429,7 @@
           "nearest_port_dist_m": 321,
           "issue_type": "no_port",
           "dest_eval_count": 444,
-          "dest_full_rate": 9.0,
+          "dest_full_rate": 8.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -36275,7 +36275,7 @@
           "nearest_port_dist_m": 468,
           "issue_type": "no_port",
           "dest_eval_count": 369,
-          "dest_full_rate": 6.5,
+          "dest_full_rate": 5.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -36976,8 +36976,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 324,
           "issue_type": "no_port",
-          "dest_eval_count": 317,
-          "dest_full_rate": 4.1,
+          "dest_eval_count": 318,
+          "dest_full_rate": 3.8,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -37084,8 +37084,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 205,
           "issue_type": "empty",
-          "dest_eval_count": 1520,
-          "dest_full_rate": 11.2,
+          "dest_eval_count": 1521,
+          "dest_full_rate": 10.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -37912,8 +37912,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 150,
           "issue_type": "empty",
-          "dest_eval_count": 1201,
-          "dest_full_rate": 10.9,
+          "dest_eval_count": 1202,
+          "dest_full_rate": 10.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -38272,8 +38272,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 232,
           "issue_type": "empty",
-          "dest_eval_count": 1677,
-          "dest_full_rate": 10.6,
+          "dest_eval_count": 1678,
+          "dest_full_rate": 10.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -38327,7 +38327,7 @@
           "nearest_port_dist_m": 177,
           "issue_type": "empty",
           "dest_eval_count": 1193,
-          "dest_full_rate": 8.3,
+          "dest_full_rate": 8.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -38542,8 +38542,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 387,
           "issue_type": "no_port",
-          "dest_eval_count": 219,
-          "dest_full_rate": 4.6,
+          "dest_eval_count": 220,
+          "dest_full_rate": 4.5,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -38614,8 +38614,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 22,
           "issue_type": "empty",
-          "dest_eval_count": 1950,
-          "dest_full_rate": 11.2,
+          "dest_eval_count": 1952,
+          "dest_full_rate": 11.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -38686,8 +38686,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 210,
           "issue_type": "empty",
-          "dest_eval_count": 1882,
-          "dest_full_rate": 11.1,
+          "dest_eval_count": 1884,
+          "dest_full_rate": 10.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -38957,7 +38957,7 @@
           "nearest_port_dist_m": 451,
           "issue_type": "no_port",
           "dest_eval_count": 26,
-          "dest_full_rate": 11.5,
+          "dest_full_rate": 7.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -39371,7 +39371,7 @@
           "nearest_port_dist_m": 280,
           "issue_type": "empty",
           "dest_eval_count": 626,
-          "dest_full_rate": 1.6,
+          "dest_full_rate": 1.4,
           "dest_station_name": "新羽駅"
         },
         {
@@ -39964,8 +39964,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 194,
           "issue_type": "empty",
-          "dest_eval_count": 1819,
-          "dest_full_rate": 11.1,
+          "dest_eval_count": 1821,
+          "dest_full_rate": 10.9,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -40072,8 +40072,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 282,
           "issue_type": "empty",
-          "dest_eval_count": 2912,
-          "dest_full_rate": 10.7,
+          "dest_eval_count": 2915,
+          "dest_full_rate": 10.4,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -40631,7 +40631,7 @@
           "nearest_port_dist_m": 36,
           "issue_type": "empty",
           "dest_eval_count": 3468,
-          "dest_full_rate": 4.9,
+          "dest_full_rate": 4.8,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -40707,6 +40707,24 @@
           "dest_station_name": "根岸駅前"
         },
         {
+          "stop_id": "2266_02",
+          "stop_name": "新開橋",
+          "lat": 35.5212664,
+          "lon": 139.5927759,
+          "delay_count": 1500,
+          "avg_delay_min": 5.9,
+          "available_count": 1348,
+          "empty_count": 152,
+          "no_port_count": 0,
+          "empty_rate": 10.1,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 295,
+          "issue_type": "empty",
+          "dest_eval_count": 424,
+          "dest_full_rate": 11.8,
+          "dest_station_name": "中山駅北口"
+        },
+        {
           "stop_id": "2007_02",
           "stop_name": "坂下（磯子区）",
           "lat": 35.3698211,
@@ -40723,24 +40741,6 @@
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
-        },
-        {
-          "stop_id": "2266_02",
-          "stop_name": "新開橋",
-          "lat": 35.5212664,
-          "lon": 139.5927759,
-          "delay_count": 1499,
-          "avg_delay_min": 5.9,
-          "available_count": 1348,
-          "empty_count": 151,
-          "no_port_count": 0,
-          "empty_rate": 10.1,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 295,
-          "issue_type": "empty",
-          "dest_eval_count": 424,
-          "dest_full_rate": 11.8,
-          "dest_station_name": "中山駅北口"
         },
         {
           "stop_id": "1848_02",
@@ -40793,7 +40793,7 @@
           "nearest_port_dist_m": 30,
           "issue_type": "empty",
           "dest_eval_count": 1283,
-          "dest_full_rate": 8.8,
+          "dest_full_rate": 8.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -40923,6 +40923,24 @@
           "dest_station_name": "新横浜駅前"
         },
         {
+          "stop_id": "0834_02",
+          "stop_name": "折本町",
+          "lat": 35.5206256,
+          "lon": 139.5893492,
+          "delay_count": 1492,
+          "avg_delay_min": 5.9,
+          "available_count": 1345,
+          "empty_count": 147,
+          "no_port_count": 0,
+          "empty_rate": 9.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 37,
+          "issue_type": "empty",
+          "dest_eval_count": 451,
+          "dest_full_rate": 11.3,
+          "dest_station_name": "中山駅北口"
+        },
+        {
           "stop_id": "0423_01",
           "stop_name": "海づり公園入口",
           "lat": 35.4531578,
@@ -40939,24 +40957,6 @@
           "dest_eval_count": 146,
           "dest_full_rate": 3.4,
           "dest_station_name": "鶴見駅前"
-        },
-        {
-          "stop_id": "0834_02",
-          "stop_name": "折本町",
-          "lat": 35.5206256,
-          "lon": 139.5893492,
-          "delay_count": 1491,
-          "avg_delay_min": 5.9,
-          "available_count": 1345,
-          "empty_count": 146,
-          "no_port_count": 0,
-          "empty_rate": 9.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 37,
-          "issue_type": "empty",
-          "dest_eval_count": 451,
-          "dest_full_rate": 11.3,
-          "dest_station_name": "中山駅北口"
         },
         {
           "stop_id": "5006_02",
@@ -41323,9 +41323,9 @@
           "stop_name": "東方町",
           "lat": 35.5194584,
           "lon": 139.5833686,
-          "delay_count": 1536,
+          "delay_count": 1537,
           "avg_delay_min": 6.0,
-          "available_count": 1401,
+          "available_count": 1402,
           "empty_count": 135,
           "no_port_count": 0,
           "empty_rate": 8.8,
@@ -41711,7 +41711,7 @@
           "nearest_port_dist_m": 182,
           "issue_type": "empty",
           "dest_eval_count": 1087,
-          "dest_full_rate": 10.8,
+          "dest_full_rate": 10.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -41999,7 +41999,7 @@
           "nearest_port_dist_m": 260,
           "issue_type": "empty",
           "dest_eval_count": 856,
-          "dest_full_rate": 5.4,
+          "dest_full_rate": 5.0,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -42583,16 +42583,16 @@
           "stop_name": "大倉山駅前",
           "lat": 35.5216164,
           "lon": 139.6298078,
-          "delay_count": 976,
+          "delay_count": 977,
           "avg_delay_min": 5.4,
-          "available_count": 869,
+          "available_count": 870,
           "empty_count": 107,
           "no_port_count": 0,
           "empty_rate": 11.0,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 249,
           "issue_type": "empty",
-          "dest_eval_count": 976,
+          "dest_eval_count": 977,
           "dest_full_rate": 1.7,
           "dest_station_name": "新羽駅"
         },
@@ -44194,8 +44194,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 235,
           "issue_type": "empty",
-          "dest_eval_count": 631,
-          "dest_full_rate": 2.7,
+          "dest_eval_count": 632,
+          "dest_full_rate": 2.5,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -44968,8 +44968,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 43,
           "issue_type": "empty",
-          "dest_eval_count": 541,
-          "dest_full_rate": 2.8,
+          "dest_eval_count": 542,
+          "dest_full_rate": 2.6,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -45491,7 +45491,7 @@
           "nearest_port_dist_m": 215,
           "issue_type": "empty",
           "dest_eval_count": 1305,
-          "dest_full_rate": 7.8,
+          "dest_full_rate": 7.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -45653,7 +45653,7 @@
           "nearest_port_dist_m": 141,
           "issue_type": "empty",
           "dest_eval_count": 309,
-          "dest_full_rate": 12.9,
+          "dest_full_rate": 12.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -46138,8 +46138,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 161,
           "issue_type": "empty",
-          "dest_eval_count": 739,
-          "dest_full_rate": 2.4,
+          "dest_eval_count": 740,
+          "dest_full_rate": 2.3,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -47741,7 +47741,7 @@
           "nearest_port_dist_m": 57,
           "issue_type": "empty",
           "dest_eval_count": 1151,
-          "dest_full_rate": 8.7,
+          "dest_full_rate": 8.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -48065,7 +48065,7 @@
           "nearest_port_dist_m": 256,
           "issue_type": "empty",
           "dest_eval_count": 436,
-          "dest_full_rate": 1.4,
+          "dest_full_rate": 1.1,
           "dest_station_name": "新羽駅"
         },
         {
@@ -48245,7 +48245,7 @@
           "nearest_port_dist_m": 57,
           "issue_type": "empty",
           "dest_eval_count": 994,
-          "dest_full_rate": 8.4,
+          "dest_full_rate": 7.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -48587,7 +48587,7 @@
           "nearest_port_dist_m": 34,
           "issue_type": "empty",
           "dest_eval_count": 397,
-          "dest_full_rate": 1.5,
+          "dest_full_rate": 1.3,
           "dest_station_name": "新羽駅"
         },
         {
@@ -48731,7 +48731,7 @@
           "nearest_port_dist_m": 110,
           "issue_type": "empty",
           "dest_eval_count": 481,
-          "dest_full_rate": 1.5,
+          "dest_full_rate": 1.2,
           "dest_station_name": "新羽駅"
         },
         {
@@ -49451,7 +49451,7 @@
           "nearest_port_dist_m": 147,
           "issue_type": "empty",
           "dest_eval_count": 285,
-          "dest_full_rate": 13.3,
+          "dest_full_rate": 13.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -52547,7 +52547,7 @@
           "nearest_port_dist_m": 88,
           "issue_type": "empty",
           "dest_eval_count": 1398,
-          "dest_full_rate": 3.6,
+          "dest_full_rate": 3.4,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -52619,7 +52619,7 @@
           "nearest_port_dist_m": 245,
           "issue_type": "empty",
           "dest_eval_count": 546,
-          "dest_full_rate": 1.5,
+          "dest_full_rate": 1.3,
           "dest_station_name": "新羽駅"
         },
         {
@@ -53231,7 +53231,7 @@
           "nearest_port_dist_m": 215,
           "issue_type": "empty",
           "dest_eval_count": 914,
-          "dest_full_rate": 8.6,
+          "dest_full_rate": 8.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -54653,7 +54653,7 @@
           "nearest_port_dist_m": 210,
           "issue_type": "empty",
           "dest_eval_count": 616,
-          "dest_full_rate": 8.3,
+          "dest_full_rate": 8.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -54927,24 +54927,6 @@
           "dest_station_name": "センター南駅"
         },
         {
-          "stop_id": "3418_08",
-          "stop_name": "鶴見駅西口",
-          "lat": 35.5082764,
-          "lon": 139.6749939,
-          "delay_count": 2650,
-          "avg_delay_min": 6.2,
-          "available_count": 2641,
-          "empty_count": 9,
-          "no_port_count": 0,
-          "empty_rate": 0.3,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 111,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
-        },
-        {
           "stop_id": "2610_02",
           "stop_name": "浅間町車庫前",
           "lat": 35.4601372,
@@ -55156,8 +55138,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 22,
           "issue_type": "empty",
-          "dest_eval_count": 202,
-          "dest_full_rate": 10.9,
+          "dest_eval_count": 203,
+          "dest_full_rate": 10.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -55917,6 +55899,24 @@
           "dest_station_name": "横浜駅西口"
         },
         {
+          "stop_id": "3418_08",
+          "stop_name": "鶴見駅西口",
+          "lat": 35.5082764,
+          "lon": 139.6749939,
+          "delay_count": 2650,
+          "avg_delay_min": 6.2,
+          "available_count": 2643,
+          "empty_count": 7,
+          "no_port_count": 0,
+          "empty_rate": 0.3,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 111,
+          "issue_type": "empty",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
+        },
+        {
           "stop_id": "4230_02",
           "stop_name": "西谷駅前",
           "lat": 35.4784225,
@@ -56129,7 +56129,7 @@
           "nearest_port_dist_m": 106,
           "issue_type": "empty",
           "dest_eval_count": 263,
-          "dest_full_rate": 14.1,
+          "dest_full_rate": 13.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -56236,8 +56236,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 133,
           "issue_type": "empty",
-          "dest_eval_count": 109,
-          "dest_full_rate": 3.7,
+          "dest_eval_count": 110,
+          "dest_full_rate": 3.6,
           "dest_station_name": "新羽駅"
         },
         {
@@ -56740,7 +56740,7 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 295,
           "issue_type": "empty",
-          "dest_eval_count": 146,
+          "dest_eval_count": 147,
           "dest_full_rate": 3.4,
           "dest_station_name": "新横浜駅前"
         },
@@ -57577,16 +57577,16 @@
           "stop_name": "東急住宅前",
           "lat": 35.528197,
           "lon": 139.6133056,
-          "delay_count": 1326,
+          "delay_count": 1327,
           "avg_delay_min": 5.6,
-          "available_count": 1322,
+          "available_count": 1323,
           "empty_count": 4,
           "no_port_count": 0,
           "empty_rate": 0.3,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 17,
           "issue_type": "empty",
-          "dest_eval_count": 1326,
+          "dest_eval_count": 1327,
           "dest_full_rate": 3.8,
           "dest_station_name": "新羽駅"
         },
@@ -57595,16 +57595,16 @@
           "stop_name": "新羽橋",
           "lat": 35.5283895,
           "lon": 139.6156192,
-          "delay_count": 1196,
+          "delay_count": 1197,
           "avg_delay_min": 5.5,
-          "available_count": 1192,
+          "available_count": 1193,
           "empty_count": 4,
           "no_port_count": 0,
           "empty_rate": 0.3,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 224,
           "issue_type": "empty",
-          "dest_eval_count": 1196,
+          "dest_eval_count": 1197,
           "dest_full_rate": 3.3,
           "dest_station_name": "新羽駅"
         },
@@ -57766,8 +57766,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 298,
           "issue_type": "empty",
-          "dest_eval_count": 226,
-          "dest_full_rate": 10.2,
+          "dest_eval_count": 227,
+          "dest_full_rate": 9.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -58162,8 +58162,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 113,
           "issue_type": "empty",
-          "dest_eval_count": 3337,
-          "dest_full_rate": 10.7,
+          "dest_eval_count": 3340,
+          "dest_full_rate": 10.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -58207,9 +58207,9 @@
           "stop_name": "新羽町",
           "lat": 35.5279553,
           "lon": 139.6105895,
-          "delay_count": 1363,
+          "delay_count": 1364,
           "avg_delay_min": 5.8,
-          "available_count": 1360,
+          "available_count": 1361,
           "empty_count": 3,
           "no_port_count": 0,
           "empty_rate": 0.2,
@@ -58243,9 +58243,9 @@
           "stop_name": "新羽駅",
           "lat": 35.5277225,
           "lon": 139.61172,
-          "delay_count": 1307,
+          "delay_count": 1308,
           "avg_delay_min": 5.6,
-          "available_count": 1304,
+          "available_count": 1305,
           "empty_count": 3,
           "no_port_count": 0,
           "empty_rate": 0.2,
@@ -59008,8 +59008,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 189,
           "issue_type": "empty",
-          "dest_eval_count": 2067,
-          "dest_full_rate": 11.3,
+          "dest_eval_count": 2069,
+          "dest_full_rate": 11.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -59044,8 +59044,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 216,
           "issue_type": "empty",
-          "dest_eval_count": 1999,
-          "dest_full_rate": 11.4,
+          "dest_eval_count": 2001,
+          "dest_full_rate": 11.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -59117,7 +59117,7 @@
           "nearest_port_dist_m": 214,
           "issue_type": "empty",
           "dest_eval_count": 1134,
-          "dest_full_rate": 8.1,
+          "dest_full_rate": 7.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -59296,8 +59296,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 218,
           "issue_type": "empty",
-          "dest_eval_count": 440,
-          "dest_full_rate": 2.7,
+          "dest_eval_count": 441,
+          "dest_full_rate": 2.5,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -60340,8 +60340,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 158,
           "issue_type": "empty",
-          "dest_eval_count": 960,
-          "dest_full_rate": 3.5,
+          "dest_eval_count": 961,
+          "dest_full_rate": 3.4,
           "dest_station_name": "横浜駅前"
         },
         {
@@ -60394,8 +60394,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 31,
           "issue_type": "empty",
-          "dest_eval_count": 869,
-          "dest_full_rate": 3.6,
+          "dest_eval_count": 870,
+          "dest_full_rate": 3.4,
           "dest_station_name": "横浜駅前"
         },
         {
@@ -60610,8 +60610,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 162,
           "issue_type": "empty",
-          "dest_eval_count": 373,
-          "dest_full_rate": 2.9,
+          "dest_eval_count": 374,
+          "dest_full_rate": 2.7,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -60718,8 +60718,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 196,
           "issue_type": "empty",
-          "dest_eval_count": 271,
-          "dest_full_rate": 10.3,
+          "dest_eval_count": 272,
+          "dest_full_rate": 9.9,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -60754,8 +60754,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 113,
           "issue_type": "empty",
-          "dest_eval_count": 146,
-          "dest_full_rate": 5.5,
+          "dest_eval_count": 147,
+          "dest_full_rate": 6.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -61186,8 +61186,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 121,
           "issue_type": "empty",
-          "dest_eval_count": 77,
-          "dest_full_rate": 2.6,
+          "dest_eval_count": 78,
+          "dest_full_rate": 3.8,
           "dest_station_name": "新羽駅"
         },
         {
@@ -62294,19 +62294,19 @@
           "hour": 22,
           "delay_count": 13792,
           "avg_delay_min": 5.2,
-          "available_count": 9853,
-          "empty_count": 374,
+          "available_count": 9855,
+          "empty_count": 372,
           "no_port_count": 3565,
-          "available_rate": 71.4
+          "available_rate": 71.5
         },
         {
           "hour": 23,
-          "delay_count": 2070,
-          "avg_delay_min": 4.7,
-          "available_count": 1375,
-          "empty_count": 71,
-          "no_port_count": 624,
-          "available_rate": 66.4
+          "delay_count": 2087,
+          "avg_delay_min": 4.8,
+          "available_count": 1384,
+          "empty_count": 74,
+          "no_port_count": 629,
+          "available_rate": 66.3
         }
       ],
       "route_summary": [
@@ -62325,13 +62325,13 @@
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 91911,
+          "delay_count": 91928,
           "avg_delay_min": 6.0,
           "available_rate": 73.9,
-          "empty_rate": 4.5,
+          "empty_rate": 4.6,
           "no_port_rate": 21.5,
-          "dest_eval_count": 77755,
-          "dest_full_rate": 6.3,
+          "dest_eval_count": 77789,
+          "dest_full_rate": 6.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -62415,7 +62415,7 @@
           "empty_rate": 8.0,
           "no_port_rate": 18.1,
           "dest_eval_count": 30232,
-          "dest_full_rate": 4.4,
+          "dest_full_rate": 4.3,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -62510,8 +62510,8 @@
           "available_rate": 76.8,
           "empty_rate": 2.8,
           "no_port_rate": 20.4,
-          "dest_eval_count": 19794,
-          "dest_full_rate": 7.7,
+          "dest_eval_count": 19817,
+          "dest_full_rate": 7.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -62674,10 +62674,10 @@
     },
     "weekday": {
       "meta": {
-        "updated_at_jst": "2026-12-24 23:00:59",
+        "updated_at_jst": "2026-12-24 23:16:00",
         "date_range": "2026-11-25 〜 2026-12-24",
-        "total_snapshots": 1516,
-        "total_valid_delays": 990009,
+        "total_snapshots": 1517,
+        "total_valid_delays": 990026,
         "overall_available_rate": 69.8,
         "overall_empty_rate": 4.2,
         "overall_no_port_rate": 26.0
@@ -62841,8 +62841,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 385,
           "issue_type": "no_port",
-          "dest_eval_count": 2080,
-          "dest_full_rate": 12.0,
+          "dest_eval_count": 2083,
+          "dest_full_rate": 11.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -62895,8 +62895,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 325,
           "issue_type": "no_port",
-          "dest_eval_count": 2019,
-          "dest_full_rate": 12.0,
+          "dest_eval_count": 2022,
+          "dest_full_rate": 11.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -63381,8 +63381,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 365,
           "issue_type": "no_port",
-          "dest_eval_count": 1246,
-          "dest_full_rate": 12.1,
+          "dest_eval_count": 1247,
+          "dest_full_rate": 11.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -63498,11 +63498,11 @@
           "stop_name": "大竹",
           "lat": 35.523982,
           "lon": 139.6033797,
-          "delay_count": 1119,
+          "delay_count": 1120,
           "avg_delay_min": 5.9,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1119,
+          "no_port_count": 1120,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 651,
@@ -63624,16 +63624,16 @@
           "stop_name": "太尾西住宅",
           "lat": 35.5284561,
           "lon": 139.6192159,
-          "delay_count": 1077,
+          "delay_count": 1078,
           "avg_delay_min": 5.6,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1077,
+          "no_port_count": 1078,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 468,
           "issue_type": "no_port",
-          "dest_eval_count": 1077,
+          "dest_eval_count": 1078,
           "dest_full_rate": 1.4,
           "dest_station_name": "新羽駅"
         },
@@ -63696,16 +63696,16 @@
           "stop_name": "太尾堤",
           "lat": 35.5270498,
           "lon": 139.6216182,
-          "delay_count": 1049,
-          "avg_delay_min": 5.5,
+          "delay_count": 1050,
+          "avg_delay_min": 5.6,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 1049,
+          "no_port_count": 1050,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 611,
           "issue_type": "no_port",
-          "dest_eval_count": 1049,
+          "dest_eval_count": 1050,
           "dest_full_rate": 2.6,
           "dest_station_name": "新羽駅"
         },
@@ -64020,16 +64020,16 @@
           "stop_name": "太尾神社前",
           "lat": 35.5255989,
           "lon": 139.6237975,
-          "delay_count": 932,
+          "delay_count": 933,
           "avg_delay_min": 5.5,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 932,
+          "no_port_count": 933,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 368,
           "issue_type": "no_port",
-          "dest_eval_count": 932,
+          "dest_eval_count": 933,
           "dest_full_rate": 2.7,
           "dest_station_name": "新羽駅"
         },
@@ -64084,7 +64084,7 @@
           "nearest_port_dist_m": 88,
           "issue_type": "empty",
           "dest_eval_count": 3274,
-          "dest_full_rate": 5.3,
+          "dest_full_rate": 5.2,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -64182,11 +64182,11 @@
           "stop_name": "川向町折返場",
           "lat": 35.5159036,
           "lon": 139.580825,
-          "delay_count": 865,
+          "delay_count": 866,
           "avg_delay_min": 6.5,
           "available_count": 0,
           "empty_count": 0,
-          "no_port_count": 865,
+          "no_port_count": 866,
           "empty_rate": 0.0,
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 499,
@@ -64336,7 +64336,7 @@
           "nearest_port_dist_m": 745,
           "issue_type": "no_port",
           "dest_eval_count": 486,
-          "dest_full_rate": 9.1,
+          "dest_full_rate": 8.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -64408,7 +64408,7 @@
           "nearest_port_dist_m": 48,
           "issue_type": "empty",
           "dest_eval_count": 2895,
-          "dest_full_rate": 5.3,
+          "dest_full_rate": 5.1,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -64498,7 +64498,7 @@
           "nearest_port_dist_m": 343,
           "issue_type": "no_port",
           "dest_eval_count": 776,
-          "dest_full_rate": 8.5,
+          "dest_full_rate": 8.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -64948,7 +64948,7 @@
           "nearest_port_dist_m": 383,
           "issue_type": "no_port",
           "dest_eval_count": 674,
-          "dest_full_rate": 5.3,
+          "dest_full_rate": 4.9,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -65164,7 +65164,7 @@
           "nearest_port_dist_m": 618,
           "issue_type": "no_port",
           "dest_eval_count": 619,
-          "dest_full_rate": 5.5,
+          "dest_full_rate": 5.0,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -65236,7 +65236,7 @@
           "nearest_port_dist_m": 360,
           "issue_type": "no_port",
           "dest_eval_count": 602,
-          "dest_full_rate": 8.3,
+          "dest_full_rate": 7.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -65308,7 +65308,7 @@
           "nearest_port_dist_m": 584,
           "issue_type": "no_port",
           "dest_eval_count": 588,
-          "dest_full_rate": 2.7,
+          "dest_full_rate": 2.4,
           "dest_station_name": "新羽駅"
         },
         {
@@ -65704,7 +65704,7 @@
           "nearest_port_dist_m": 611,
           "issue_type": "no_port",
           "dest_eval_count": 521,
-          "dest_full_rate": 8.4,
+          "dest_full_rate": 8.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -65776,7 +65776,7 @@
           "nearest_port_dist_m": 223,
           "issue_type": "empty",
           "dest_eval_count": 2832,
-          "dest_full_rate": 5.3,
+          "dest_full_rate": 5.2,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -66378,10 +66378,10 @@
           "stop_name": "大熊町",
           "lat": 35.522237,
           "lon": 139.5979764,
-          "delay_count": 1180,
+          "delay_count": 1181,
           "avg_delay_min": 6.0,
           "available_count": 779,
-          "empty_count": 401,
+          "empty_count": 402,
           "no_port_count": 0,
           "empty_rate": 34.0,
           "no_port_rate": 0.0,
@@ -66784,7 +66784,7 @@
           "nearest_port_dist_m": 272,
           "issue_type": "empty",
           "dest_eval_count": 549,
-          "dest_full_rate": 8.4,
+          "dest_full_rate": 8.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -67000,7 +67000,7 @@
           "nearest_port_dist_m": 468,
           "issue_type": "no_port",
           "dest_eval_count": 335,
-          "dest_full_rate": 6.6,
+          "dest_full_rate": 5.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -67162,7 +67162,7 @@
           "nearest_port_dist_m": 321,
           "issue_type": "no_port",
           "dest_eval_count": 326,
-          "dest_full_rate": 11.0,
+          "dest_full_rate": 10.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -68061,8 +68061,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 205,
           "issue_type": "empty",
-          "dest_eval_count": 1192,
-          "dest_full_rate": 12.6,
+          "dest_eval_count": 1193,
+          "dest_full_rate": 12.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -68205,8 +68205,8 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 324,
           "issue_type": "no_port",
-          "dest_eval_count": 268,
-          "dest_full_rate": 4.9,
+          "dest_eval_count": 269,
+          "dest_full_rate": 4.5,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -68655,8 +68655,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 150,
           "issue_type": "empty",
-          "dest_eval_count": 970,
-          "dest_full_rate": 11.6,
+          "dest_eval_count": 971,
+          "dest_full_rate": 11.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -69573,7 +69573,7 @@
           "no_port_rate": 100.0,
           "nearest_port_dist_m": 387,
           "issue_type": "no_port",
-          "dest_eval_count": 189,
+          "dest_eval_count": 190,
           "dest_full_rate": 5.3,
           "dest_station_name": "新横浜駅前"
         },
@@ -69699,8 +69699,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 232,
           "issue_type": "empty",
-          "dest_eval_count": 1311,
-          "dest_full_rate": 11.8,
+          "dest_eval_count": 1312,
+          "dest_full_rate": 11.4,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -69718,7 +69718,7 @@
           "nearest_port_dist_m": 177,
           "issue_type": "empty",
           "dest_eval_count": 933,
-          "dest_full_rate": 9.0,
+          "dest_full_rate": 8.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -70077,8 +70077,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 22,
           "issue_type": "empty",
-          "dest_eval_count": 1539,
-          "dest_full_rate": 12.4,
+          "dest_eval_count": 1541,
+          "dest_full_rate": 12.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -70131,8 +70131,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 210,
           "issue_type": "empty",
-          "dest_eval_count": 1479,
-          "dest_full_rate": 12.2,
+          "dest_eval_count": 1481,
+          "dest_full_rate": 12.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -70366,7 +70366,7 @@
           "nearest_port_dist_m": 280,
           "issue_type": "empty",
           "dest_eval_count": 524,
-          "dest_full_rate": 1.7,
+          "dest_full_rate": 1.5,
           "dest_station_name": "新羽駅"
         },
         {
@@ -71068,7 +71068,7 @@
           "nearest_port_dist_m": 30,
           "issue_type": "empty",
           "dest_eval_count": 1033,
-          "dest_full_rate": 9.4,
+          "dest_full_rate": 8.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -71162,6 +71162,24 @@
           "dest_station_name": "新子安駅西口"
         },
         {
+          "stop_id": "2266_02",
+          "stop_name": "新開橋",
+          "lat": 35.5212664,
+          "lon": 139.5927759,
+          "delay_count": 1242,
+          "avg_delay_min": 5.9,
+          "available_count": 1094,
+          "empty_count": 148,
+          "no_port_count": 0,
+          "empty_rate": 11.9,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 295,
+          "issue_type": "empty",
+          "dest_eval_count": 345,
+          "dest_full_rate": 13.9,
+          "dest_station_name": "中山駅北口"
+        },
+        {
           "stop_id": "1822_02",
           "stop_name": "港南台入口",
           "lat": 35.3797972,
@@ -71196,24 +71214,6 @@
           "dest_eval_count": 148,
           "dest_full_rate": 3.4,
           "dest_station_name": "鶴見駅前"
-        },
-        {
-          "stop_id": "2266_02",
-          "stop_name": "新開橋",
-          "lat": 35.5212664,
-          "lon": 139.5927759,
-          "delay_count": 1241,
-          "avg_delay_min": 5.9,
-          "available_count": 1094,
-          "empty_count": 147,
-          "no_port_count": 0,
-          "empty_rate": 11.8,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 295,
-          "issue_type": "empty",
-          "dest_eval_count": 345,
-          "dest_full_rate": 13.9,
-          "dest_station_name": "中山駅北口"
         },
         {
           "stop_id": "6026_02",
@@ -71288,6 +71288,24 @@
           "dest_station_name": "上大岡駅前"
         },
         {
+          "stop_id": "0834_02",
+          "stop_name": "折本町",
+          "lat": 35.5206256,
+          "lon": 139.5893492,
+          "delay_count": 1233,
+          "avg_delay_min": 6.0,
+          "available_count": 1089,
+          "empty_count": 144,
+          "no_port_count": 0,
+          "empty_rate": 11.7,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 37,
+          "issue_type": "empty",
+          "dest_eval_count": 371,
+          "dest_full_rate": 13.2,
+          "dest_station_name": "中山駅北口"
+        },
+        {
           "stop_id": "5901_02",
           "stop_name": "本牧緑ヶ丘",
           "lat": 35.4258972,
@@ -71304,24 +71322,6 @@
           "dest_eval_count": 0,
           "dest_full_rate": null,
           "dest_station_name": null
-        },
-        {
-          "stop_id": "0834_02",
-          "stop_name": "折本町",
-          "lat": 35.5206256,
-          "lon": 139.5893492,
-          "delay_count": 1232,
-          "avg_delay_min": 6.0,
-          "available_count": 1089,
-          "empty_count": 143,
-          "no_port_count": 0,
-          "empty_rate": 11.6,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 37,
-          "issue_type": "empty",
-          "dest_eval_count": 371,
-          "dest_full_rate": 13.2,
-          "dest_station_name": "中山駅北口"
         },
         {
           "stop_id": "3431_02",
@@ -72094,7 +72094,7 @@
           "nearest_port_dist_m": 182,
           "issue_type": "empty",
           "dest_eval_count": 877,
-          "dest_full_rate": 11.4,
+          "dest_full_rate": 10.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -72400,7 +72400,7 @@
           "nearest_port_dist_m": 36,
           "issue_type": "empty",
           "dest_eval_count": 2727,
-          "dest_full_rate": 5.3,
+          "dest_full_rate": 5.2,
           "dest_station_name": "鶴見駅前"
         },
         {
@@ -72472,7 +72472,7 @@
           "nearest_port_dist_m": 260,
           "issue_type": "empty",
           "dest_eval_count": 739,
-          "dest_full_rate": 5.4,
+          "dest_full_rate": 5.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -72777,8 +72777,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 282,
           "issue_type": "empty",
-          "dest_eval_count": 2293,
-          "dest_full_rate": 12.2,
+          "dest_eval_count": 2296,
+          "dest_full_rate": 11.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -73101,8 +73101,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 194,
           "issue_type": "empty",
-          "dest_eval_count": 1430,
-          "dest_full_rate": 12.2,
+          "dest_eval_count": 1432,
+          "dest_full_rate": 11.9,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -73146,16 +73146,16 @@
           "stop_name": "大倉山駅前",
           "lat": 35.5216164,
           "lon": 139.6298078,
-          "delay_count": 763,
+          "delay_count": 764,
           "avg_delay_min": 5.3,
-          "available_count": 657,
+          "available_count": 658,
           "empty_count": 106,
           "no_port_count": 0,
           "empty_rate": 13.9,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 249,
           "issue_type": "empty",
-          "dest_eval_count": 763,
+          "dest_eval_count": 764,
           "dest_full_rate": 2.2,
           "dest_station_name": "新羽駅"
         },
@@ -73614,9 +73614,9 @@
           "stop_name": "東方町",
           "lat": 35.5194584,
           "lon": 139.5833686,
-          "delay_count": 1261,
+          "delay_count": 1262,
           "avg_delay_min": 6.1,
-          "available_count": 1164,
+          "available_count": 1165,
           "empty_count": 97,
           "no_port_count": 0,
           "empty_rate": 7.7,
@@ -75405,8 +75405,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 235,
           "issue_type": "empty",
-          "dest_eval_count": 534,
-          "dest_full_rate": 3.2,
+          "dest_eval_count": 535,
+          "dest_full_rate": 3.0,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -76287,8 +76287,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 43,
           "issue_type": "empty",
-          "dest_eval_count": 461,
-          "dest_full_rate": 3.3,
+          "dest_eval_count": 462,
+          "dest_full_rate": 3.0,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -76900,7 +76900,7 @@
           "nearest_port_dist_m": 141,
           "issue_type": "empty",
           "dest_eval_count": 210,
-          "dest_full_rate": 14.8,
+          "dest_full_rate": 14.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -77494,7 +77494,7 @@
           "nearest_port_dist_m": 215,
           "issue_type": "empty",
           "dest_eval_count": 998,
-          "dest_full_rate": 8.5,
+          "dest_full_rate": 8.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -78375,8 +78375,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 161,
           "issue_type": "empty",
-          "dest_eval_count": 627,
-          "dest_full_rate": 2.9,
+          "dest_eval_count": 628,
+          "dest_full_rate": 2.7,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -78484,7 +78484,7 @@
           "nearest_port_dist_m": 57,
           "issue_type": "empty",
           "dest_eval_count": 936,
-          "dest_full_rate": 9.5,
+          "dest_full_rate": 8.9,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -78952,7 +78952,7 @@
           "nearest_port_dist_m": 110,
           "issue_type": "empty",
           "dest_eval_count": 392,
-          "dest_full_rate": 1.8,
+          "dest_full_rate": 1.5,
           "dest_station_name": "新羽駅"
         },
         {
@@ -79060,7 +79060,7 @@
           "nearest_port_dist_m": 57,
           "issue_type": "empty",
           "dest_eval_count": 817,
-          "dest_full_rate": 8.9,
+          "dest_full_rate": 8.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -79276,7 +79276,7 @@
           "nearest_port_dist_m": 256,
           "issue_type": "empty",
           "dest_eval_count": 359,
-          "dest_full_rate": 1.7,
+          "dest_full_rate": 1.4,
           "dest_station_name": "新羽駅"
         },
         {
@@ -79546,7 +79546,7 @@
           "nearest_port_dist_m": 34,
           "issue_type": "empty",
           "dest_eval_count": 324,
-          "dest_full_rate": 1.9,
+          "dest_full_rate": 1.5,
           "dest_station_name": "新羽駅"
         },
         {
@@ -79834,7 +79834,7 @@
           "nearest_port_dist_m": 147,
           "issue_type": "empty",
           "dest_eval_count": 198,
-          "dest_full_rate": 14.6,
+          "dest_full_rate": 14.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -82102,7 +82102,7 @@
           "nearest_port_dist_m": 451,
           "issue_type": "no_port",
           "dest_eval_count": 20,
-          "dest_full_rate": 10.0,
+          "dest_full_rate": 5.0,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -82984,7 +82984,7 @@
           "nearest_port_dist_m": 88,
           "issue_type": "empty",
           "dest_eval_count": 1180,
-          "dest_full_rate": 3.6,
+          "dest_full_rate": 3.4,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -83074,7 +83074,7 @@
           "nearest_port_dist_m": 245,
           "issue_type": "empty",
           "dest_eval_count": 450,
-          "dest_full_rate": 1.8,
+          "dest_full_rate": 1.6,
           "dest_station_name": "新羽駅"
         },
         {
@@ -83596,7 +83596,7 @@
           "nearest_port_dist_m": 215,
           "issue_type": "empty",
           "dest_eval_count": 759,
-          "dest_full_rate": 9.2,
+          "dest_full_rate": 8.4,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -85000,7 +85000,7 @@
           "nearest_port_dist_m": 210,
           "issue_type": "empty",
           "dest_eval_count": 452,
-          "dest_full_rate": 9.3,
+          "dest_full_rate": 9.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -85454,24 +85454,6 @@
           "dest_station_name": null
         },
         {
-          "stop_id": "3418_08",
-          "stop_name": "鶴見駅西口",
-          "lat": 35.5082764,
-          "lon": 139.6749939,
-          "delay_count": 2650,
-          "avg_delay_min": 6.2,
-          "available_count": 2641,
-          "empty_count": 9,
-          "no_port_count": 0,
-          "empty_rate": 0.3,
-          "no_port_rate": 0.0,
-          "nearest_port_dist_m": 111,
-          "issue_type": "empty",
-          "dest_eval_count": 0,
-          "dest_full_rate": null,
-          "dest_station_name": null
-        },
-        {
           "stop_id": "2610_02",
           "stop_name": "浅間町車庫前",
           "lat": 35.4601372,
@@ -85683,8 +85665,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 22,
           "issue_type": "empty",
-          "dest_eval_count": 186,
-          "dest_full_rate": 11.8,
+          "dest_eval_count": 187,
+          "dest_full_rate": 11.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -86498,6 +86480,24 @@
           "dest_station_name": "横浜駅西口"
         },
         {
+          "stop_id": "3418_08",
+          "stop_name": "鶴見駅西口",
+          "lat": 35.5082764,
+          "lon": 139.6749939,
+          "delay_count": 2650,
+          "avg_delay_min": 6.2,
+          "available_count": 2643,
+          "empty_count": 7,
+          "no_port_count": 0,
+          "empty_rate": 0.3,
+          "no_port_rate": 0.0,
+          "nearest_port_dist_m": 111,
+          "issue_type": "empty",
+          "dest_eval_count": 0,
+          "dest_full_rate": null,
+          "dest_station_name": null
+        },
+        {
           "stop_id": "4230_02",
           "stop_name": "西谷駅前",
           "lat": 35.4784225,
@@ -86674,7 +86674,7 @@
           "nearest_port_dist_m": 106,
           "issue_type": "empty",
           "dest_eval_count": 186,
-          "dest_full_rate": 15.1,
+          "dest_full_rate": 14.5,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -86763,8 +86763,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 133,
           "issue_type": "empty",
-          "dest_eval_count": 98,
-          "dest_full_rate": 4.1,
+          "dest_eval_count": 99,
+          "dest_full_rate": 4.0,
           "dest_station_name": "新羽駅"
         },
         {
@@ -87609,8 +87609,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 295,
           "issue_type": "empty",
-          "dest_eval_count": 129,
-          "dest_full_rate": 3.9,
+          "dest_eval_count": 130,
+          "dest_full_rate": 3.8,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -88194,16 +88194,16 @@
           "stop_name": "東急住宅前",
           "lat": 35.528197,
           "lon": 139.6133056,
-          "delay_count": 1095,
+          "delay_count": 1096,
           "avg_delay_min": 5.6,
-          "available_count": 1091,
+          "available_count": 1092,
           "empty_count": 4,
           "no_port_count": 0,
           "empty_rate": 0.4,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 17,
           "issue_type": "empty",
-          "dest_eval_count": 1095,
+          "dest_eval_count": 1096,
           "dest_full_rate": 4.5,
           "dest_station_name": "新羽駅"
         },
@@ -88248,16 +88248,16 @@
           "stop_name": "新羽橋",
           "lat": 35.5283895,
           "lon": 139.6156192,
-          "delay_count": 996,
+          "delay_count": 997,
           "avg_delay_min": 5.5,
-          "available_count": 992,
+          "available_count": 993,
           "empty_count": 4,
           "no_port_count": 0,
           "empty_rate": 0.4,
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 224,
           "issue_type": "empty",
-          "dest_eval_count": 996,
+          "dest_eval_count": 997,
           "dest_full_rate": 3.9,
           "dest_station_name": "新羽駅"
         },
@@ -88779,8 +88779,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 113,
           "issue_type": "empty",
-          "dest_eval_count": 2648,
-          "dest_full_rate": 12.1,
+          "dest_eval_count": 2651,
+          "dest_full_rate": 11.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -88824,9 +88824,9 @@
           "stop_name": "新羽町",
           "lat": 35.5279553,
           "lon": 139.6105895,
-          "delay_count": 1117,
+          "delay_count": 1118,
           "avg_delay_min": 5.8,
-          "available_count": 1114,
+          "available_count": 1115,
           "empty_count": 3,
           "no_port_count": 0,
           "empty_rate": 0.3,
@@ -88860,9 +88860,9 @@
           "stop_name": "新羽駅",
           "lat": 35.5277225,
           "lon": 139.61172,
-          "delay_count": 1071,
-          "avg_delay_min": 5.6,
-          "available_count": 1068,
+          "delay_count": 1072,
+          "avg_delay_min": 5.7,
+          "available_count": 1069,
           "empty_count": 3,
           "no_port_count": 0,
           "empty_rate": 0.3,
@@ -89625,8 +89625,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 189,
           "issue_type": "empty",
-          "dest_eval_count": 1618,
-          "dest_full_rate": 12.7,
+          "dest_eval_count": 1620,
+          "dest_full_rate": 12.3,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -89643,8 +89643,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 216,
           "issue_type": "empty",
-          "dest_eval_count": 1571,
-          "dest_full_rate": 12.7,
+          "dest_eval_count": 1573,
+          "dest_full_rate": 12.4,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -89734,7 +89734,7 @@
           "nearest_port_dist_m": 214,
           "issue_type": "empty",
           "dest_eval_count": 876,
-          "dest_full_rate": 8.8,
+          "dest_full_rate": 8.4,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -89877,8 +89877,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 218,
           "issue_type": "empty",
-          "dest_eval_count": 373,
-          "dest_full_rate": 3.2,
+          "dest_eval_count": 374,
+          "dest_full_rate": 2.9,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -90903,8 +90903,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 158,
           "issue_type": "empty",
-          "dest_eval_count": 763,
-          "dest_full_rate": 4.2,
+          "dest_eval_count": 764,
+          "dest_full_rate": 4.1,
           "dest_station_name": "横浜駅前"
         },
         {
@@ -90957,8 +90957,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 31,
           "issue_type": "empty",
-          "dest_eval_count": 693,
-          "dest_full_rate": 4.2,
+          "dest_eval_count": 694,
+          "dest_full_rate": 4.0,
           "dest_station_name": "横浜駅前"
         },
         {
@@ -91227,8 +91227,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 162,
           "issue_type": "empty",
-          "dest_eval_count": 313,
-          "dest_full_rate": 3.5,
+          "dest_eval_count": 314,
+          "dest_full_rate": 3.2,
           "dest_station_name": "新横浜駅前"
         },
         {
@@ -91389,8 +91389,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 196,
           "issue_type": "empty",
-          "dest_eval_count": 231,
-          "dest_full_rate": 11.7,
+          "dest_eval_count": 232,
+          "dest_full_rate": 11.2,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -91425,8 +91425,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 298,
           "issue_type": "empty",
-          "dest_eval_count": 202,
-          "dest_full_rate": 11.4,
+          "dest_eval_count": 203,
+          "dest_full_rate": 10.8,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -91803,8 +91803,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 121,
           "issue_type": "empty",
-          "dest_eval_count": 70,
-          "dest_full_rate": 2.9,
+          "dest_eval_count": 71,
+          "dest_full_rate": 4.2,
           "dest_station_name": "新羽駅"
         },
         {
@@ -92253,8 +92253,8 @@
           "no_port_rate": 0.0,
           "nearest_port_dist_m": 113,
           "issue_type": "empty",
-          "dest_eval_count": 17,
-          "dest_full_rate": 5.9,
+          "dest_eval_count": 18,
+          "dest_full_rate": 11.1,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -93055,32 +93055,32 @@
           "hour": 22,
           "delay_count": 11104,
           "avg_delay_min": 5.3,
-          "available_count": 7859,
-          "empty_count": 305,
+          "available_count": 7861,
+          "empty_count": 303,
           "no_port_count": 2940,
           "available_rate": 70.8
         },
         {
           "hour": 23,
-          "delay_count": 1685,
-          "avg_delay_min": 4.8,
-          "available_count": 1109,
-          "empty_count": 56,
-          "no_port_count": 520,
-          "available_rate": 65.8
+          "delay_count": 1702,
+          "avg_delay_min": 4.9,
+          "available_count": 1118,
+          "empty_count": 59,
+          "no_port_count": 525,
+          "available_rate": 65.7
         }
       ],
       "route_summary": [
         {
           "route_id": "041",
           "route_name": "041系統",
-          "delay_count": 75208,
+          "delay_count": 75225,
           "avg_delay_min": 6.1,
           "available_rate": 73.6,
           "empty_rate": 4.9,
           "no_port_rate": 21.6,
-          "dest_eval_count": 63533,
-          "dest_full_rate": 6.9,
+          "dest_eval_count": 63567,
+          "dest_full_rate": 6.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -93188,7 +93188,7 @@
           "empty_rate": 8.1,
           "no_port_rate": 18.0,
           "dest_eval_count": 22891,
-          "dest_full_rate": 4.9,
+          "dest_full_rate": 4.7,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -93271,8 +93271,8 @@
           "available_rate": 77.1,
           "empty_rate": 3.0,
           "no_port_rate": 19.9,
-          "dest_eval_count": 15525,
-          "dest_full_rate": 8.9,
+          "dest_eval_count": 15548,
+          "dest_full_rate": 8.6,
           "dest_station_name": "鶴見駅西口"
         },
         {
@@ -93435,7 +93435,7 @@
     },
     "holiday": {
       "meta": {
-        "updated_at_jst": "2026-12-24 23:00:59",
+        "updated_at_jst": "2026-12-24 23:16:00",
         "date_range": "2026-11-28 〜 2026-12-20",
         "total_snapshots": 564,
         "total_valid_delays": 256639,
